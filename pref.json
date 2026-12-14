@@ -523,5 +523,8 @@
     "an":  "anat",
     "bt":  "biotec",
     "bro":  "broma",
-    "tox":  "tox"
+    "tox":  "tox",
+    "eje":  "ejerc",
+    "est":  "bioest",
+    "ana1":  "analitica1"
 }
