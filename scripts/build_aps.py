@@ -1,0 +1,86 @@
+"""Introducción Farmacéutica a la APS: banco a partir de «choices 2 parcial.pdf» (opciones completas)
+y «choices para el final.pdf» (respuestas marcadas), ambos del rejunte de Aracama en el Drive."""
+import json
+S2 = "Rejunte de segundos parciales de APS (Aracama)"
+SF = "Choices para el final de APS (Aracama)"
+I = []
+def mc(t, q, o, c, w=None, src=S2, ojo=None):
+    I.append(dict(k="mc", t=t, q=q, o=o, c=c, a=o[c], w=w, src=src, ojo=ojo))
+def ms(t, q, o, c, w=None, src=SF, ojo=None):
+    I.append(dict(k="ms", t=t, q=q, o=o, c=c, a="; ".join(o[i] for i in c), w=w, src=src, ojo=ojo))
+def op(t, q, a, kp=None, src=SF):
+    I.append(dict(k="open", t=t, q=q, a=a, kp=kp, src=src))
+
+DER, ECO, MED, EPI, ORG, SIS, APS, IND = ("Derecho a la salud", "Economía de la salud", "Medicamentos y farmacoepidemiología",
+  "Epidemiología y vigilancia", "Organización y administración", "Sistemas de salud", "APS y promoción de la salud", "Indicadores de salud")
+
+# ---- Segundo parcial (opciones completas; respuesta del archivo de final)
+mc(DER, "El consentimiento informado debe hacerse en todos los casos, salvo (queda exceptuado):", ["Situaciones de emergencia", "Grave peligro para la salud pública", "Cuando el costo del tratamiento es elevado", "Cuando el paciente lo pide (renuncia a ser informado)"], 3,
+   "Según el rejunte, el caso exceptuado es cuando el paciente pide no ser informado. La ley también exceptúa emergencias y grave peligro para la salud pública.",
+   ojo="En el final aparece otra versión donde las correctas son «grave peligro para la salud pública» y «urgencia». Leé bien qué te piden.")
+mc(ECO, "El perjuicio que se causa a un tercero como consecuencia de la producción o el consumo de un bien sanitario es:", ["Costo-efectividad", "Externalidad positiva", "Selectividad", "Ninguna es correcta"], 3, "Es una externalidad negativa (falla de mercado), que no figura entre las opciones.")
+mc(ECO, "Equidad horizontal significa:", ["Ante necesidades iguales, todos los ciudadanos deben recibir lo mismo", "Ante necesidades distintas, recibir distinto", "Que todos paguen lo mismo", "Que el gasto se reparta por región"], 0, "La equidad vertical es la otra cara: necesidades distintas, trato distinto.", ojo="Las opciones b a d se reconstruyeron: en el archivo original estaban incompletas.")
+mc(DER, "Funciones esenciales de la salud pública:", ["Seguimiento, evaluación y análisis de la situación de salud", "Desarrollo de recursos humanos y capacitación", "Desarrollo de políticas y capacidad institucional de salud pública", "Vigilancia de la salud pública", "Todas son correctas"], 4, "Todas forman parte de las 11 FESP de la OPS.")
+mc(ECO, "Los bienes cuyo consumo es considerado prioritario por las autoridades, independientemente de las valoraciones individuales, son:", ["Bienes meritorios o tutelares", "Bienes con los que los individuos buscan su interés personal", "Los que intervienen en la economía de libre mercado", "Todas son correctas", "Ninguna es correcta"], 0, "Por eso no se deja su provisión solo al mercado.")
+mc(ECO, "Los bienes meritorios o preferentes:", ["Su provisión está garantizada por el mercado", "Se brindan solo a personas pobres que no pueden obtenerlos", "Son una obligación a cubrir por el PMO", "Dependen de las valoraciones individuales", "Ninguna es correcta"], 4, "Se definen por la valoración de la autoridad, no del individuo ni del mercado.")
+mc(DER, "El PMO es una herramienta que:", ["El Estado establece para garantizar las prestaciones mínimas obligatorias", "Garantiza el derecho de acceso a la salud", "Obliga a las prepagas a brindar las mismas prestaciones mínimas", "Si no se brinda, los beneficiarios pueden reclamar", "a y b son correctas", "Todas son correctas"], 5, "Programa Médico Obligatorio: piso de prestaciones exigible a obras sociales y prepagas.", ojo="Respuesta resuelta por Claude: el archivo no la marcaba.")
+mc(DER, "El derecho a la salud está garantizado por:", ["Las obras sociales para todo ciudadano", "El Estado nacional mediante la Constitución Nacional", "Pactos internacionales a los que Argentina adhirió", "El PMO en exclusividad", "La Superintendencia de Servicios de Salud", "b y c son correctas"], 5, "Constitución Nacional y tratados con jerarquía constitucional (art. 75 inc. 22).")
+mc(MED, "La Ley 25.649 de prescripción por nombre genérico establece:", ["Que el farmacéutico dispensa sin importar cómo esté prescripto", "Que el médico debe prescribir por DCI (denominación común internacional)", "Que la receta no prescripta por DCI se tendrá por no escrita", "Que solo se refiere a fármacos bajo farmacovigilancia", "b y c son correctas", "a y b son correctas"], 4,
+   "La ley obliga a prescribir por DCI y establece que lo no escrito por DCI se tiene por no escrito; el farmacéutico puede sustituir.", ojo="Respuesta resuelta por Claude: el archivo no la marcaba.")
+mc(DER, "Para evaluar el derecho a la salud en un contexto determinado hay que considerar:", ["Accesibilidad de los servicios", "Disponibilidad de los servicios", "Aceptabilidad por parte de los usuarios", "Calidad de los servicios", "Todas son correctas"], 4, "Son los cuatro elementos (disponibilidad, accesibilidad, aceptabilidad, calidad) del Comité DESC.")
+mc(MED, "Funciones del farmacéutico como agente de salud:", ["Farmacovigilancia", "Promoción educativa y social", "Optimizar la salud de la población", "Todas son correctas"], 3, ojo="Respuesta resuelta por Claude: el archivo no la marcaba.")
+mc(ORG, "Las consignas clave de los equipos de trabajo son (las 5 C):", ["Causalidad", "Compromiso y confianza", "Comunicación y coordinación", "Competencia", "Complementariedad", "b, c y e son correctas"], 5, "Las 5 C: complementariedad, coordinación, comunicación, confianza y compromiso.")
+mc(MED, "En farmacovigilancia corresponde:", ["Evaluar la causalidad", "Evaluar la información", "Detectar RAM y PRM", "Todas son correctas"], 3, "Detecta, evalúa y previene reacciones adversas y problemas relacionados con medicamentos.", ojo="Respuesta resuelta por Claude: el archivo no la marcaba.")
+mc(MED, "¿Qué factores NO favorecen el uso racional del medicamento (URM)?", ["La presencia del farmacéutico al momento de la dispensa", "La trivialización del medicamento", "La falta de fiscalización", "La diversificación de los canales de distribución", "b, c y d son correctas"], 4, "La presencia del farmacéutico favorece el URM; las otras tres lo perjudican.")
+mc(MED, "Estudios de utilización de medicamentos (EUM):", ["En los cuantitativos la fuente son las unidades vendidas", "Sirven para estimar la prevalencia de enfermedades", "a y b son correctas", "Ninguna es correcta"], 2, "Los EUM cuantitativos usan datos de consumo (unidades, DDD) y permiten inferir prevalencia.", ojo="Opciones c y d reconstruidas: en el archivo original estaban incompletas.")
+mc(EPI, "Enfermedad de notificación inmediata ante caso sospechoso (sistema de vigilancia):", ["Síndrome agudo respiratorio severo", "Tuberculosis", "Varicela", "Diarreas"], 0)
+mc(EPI, "¿Qué estudio harías para una enfermedad de baja prevalencia?", ["Casos y controles", "Corte transversal", "Reporte de casos y serie de casos"], 2,
+   "Así lo marca el rejunte de la cátedra.", ojo="En epidemiología general, para enfermedades raras se recomienda el estudio de casos y controles. Si el enunciado habla de describir casos, va serie de casos.")
+mc(EPI, "Circuito de vigilancia clínica:", ["Notificación – análisis – difusión", "Solo notificación", "Implementación de acciones y evaluación", "a y c son correctas"], 3)
+mc(ORG, "Equipo de trabajo:", ["Las jerarquías se disuelven", "Responden en conjunto por el trabajo", "Mantienen autonomía", "a y b son correctas"], 3)
+mc(ORG, "Utilidad de los organigramas:", ["Brindan la imagen formal de la organización", "No constituyen fuente de consulta oficial", "Facilitan el conocimiento de la empresa y sus relaciones de jerarquía", "Son un elemento técnico valioso para el análisis organizacional", "a, c y d son correctas", "Todas son correctas"], 4)
+mc(ORG, "Características de la administración pública:", ["Unidad temporal y jerárquica", "Centralización y orden", "Estabilidad e iniciativa", "Universalidad y especificidad", "a y d", "b y c"], 4)
+mc(ORG, "La organización lineal se caracteriza porque:", ["Las decisiones las toma un cuerpo de personas que se reúnen y deliberan", "La actividad decisional se concentra en una sola persona con la responsabilidad del mando", "No fomenta la especialización", "a y c", "b y c"], 4, "La opción a describe la organización por comité.")
+mc(ORG, "Fayol estableció cuatro deberes de la administración:", ["Planeación – disciplina – autoridad – jerarquía", "Planeación – coordinación – orden – control", "Planeación – dirección – coordinación – control", "Planeación – iniciativa – jerarquía – control"], 2)
+mc(APS, "En el caso «Gerónima», Gerónima sufrió por parte de los agentes sanitarios:", ["Hospitalismo", "Transculturación", "Empatía", "a y b son correctas"], 3, "El caso muestra el choque cultural y el efecto negativo de la internación.", ojo="Respuesta resuelta por Claude: el archivo no la marcaba.")
+mc(DER, "¿En qué casos se puede divulgar el secreto profesional?", ["Por pedido del paciente", "Cuando la justicia lo demande", "Ante enfermedades de notificación (riesgo para terceros)", "Todas son correctas"], 3, ojo="Respuesta resuelta por Claude: el archivo no la marcaba.")
+
+# ---- Final (respuestas marcadas; opciones reconstruidas o recall)
+mc(SIS, "Dentro de los actores de un sistema de salud encontramos:", ["Solo el Estado", "Población, proveedores e intermediarios", "Solo prestadores privados", "Ninguna es correcta"], 1, src=SF)
+mc(SIS, "En los modelos de financiamiento, el modelo universalista se caracteriza por:", ["Financiarse con primas voluntarias", "Financiarse con recursos fiscales y contribuciones sociales", "Financiarse solo con pago de bolsillo", "Ninguna es correcta"], 1, src=SF)
+op(SIS, "¿Qué caracteriza al modelo de Bismarck?", "Seguro obligatorio por rama de actividad, contributivo (aportes de trabajadores y empleadores), administración autónoma, planificación centralizada y libre elección de prestadores.", ["Obligatorio por rama de actividad", "Contributivo", "Administración autónoma", "Libre elección de prestadores"])
+ms(APS, "Atributos de la participación comunitaria:", ["Autorresponsabilidad", "Participación activa", "Capacidad de anticipación", "Empoderamiento"], [0, 1, 2, 3], "La salud se genera desde la comunidad: todas son atributos.")
+ms(APS, "Determinantes de la salud según Lalonde:", ["Estilos de vida", "Biología humana", "Sistema de asistencia sanitaria", "Medio ambiente"], [0, 1, 2, 3], "Son los cuatro determinantes del informe Lalonde (1974); el que más pesa es el estilo de vida.")
+ms(EPI, "Componentes del análisis de situación de salud (ASIS):", ["Situación socioeconómica y cultural del territorio", "Caracterización sociodemográfica de la población", "Identificación de riesgos comunitarios, familiares e individuales", "Descripción de los servicios de salud existentes"], [0, 1, 2, 3])
+ms(EPI, "Enfermedades de notificación individual ante caso sospechoso (SNVS):", ["Dengue", "Tétanos", "Fiebre hemorrágica", "Leishmaniasis"], [0, 1, 2, 3])
+op(IND, "¿Cómo se calcula la tasa de natalidad?", "Nacidos vivos en un área y período determinados ÷ población de esa área a mitad del período × 1000.", ["Numerador: nacidos vivos", "Denominador: población a mitad de período", "Por 1000 habitantes"])
+op(IND, "¿Qué va en el numerador de la tasa de mortalidad infantil?", "Las defunciones de menores de 1 año en un lugar y período determinados (el denominador son los nacidos vivos del mismo período, × 1000).")
+op(IND, "¿Qué va en el denominador de la tasa de mortalidad materna?", "Los nacidos vivos del mismo lugar y período (se expresa por 10.000 o 100.000 nacidos vivos).")
+op(IND, "¿Qué edades abarca la tasa de mortalidad postneonatal?", "Desde los 28 días hasta antes del año de vida; forma parte de la tasa de mortalidad infantil.")
+mc(EPI, "Una encuesta para saber cuántos enfermos de sida hay en una población en un momento dado es un ejemplo de:", ["Estudio de cohorte", "Estudio transversal de prevalencia", "Ensayo clínico", "Casos y controles"], 1, "Mide en un único momento: prevalencia.", src=SF)
+mc(EPI, "Una de las principales ventajas de los estudios de cohorte es:", ["Son baratos y rápidos", "Permiten estudiar varios eventos simultáneamente", "Sirven para enfermedades muy raras", "No tienen pérdidas de seguimiento"], 1, src=SF)
+ms(ORG, "Jerarquía de necesidades de Maslow, en orden de base a cima:", ["Fisiológicas", "Seguridad", "Sociales (afiliación)", "Reconocimiento (estima)", "Autorrealización"], [0, 1, 2, 3, 4], "Se satisfacen de la base a la cima.")
+ms(ORG, "Ventajas de la organización lineal o militar:", ["La disciplina es fácil de mantener", "No hay conflictos de autoridad ni fugas de responsabilidad", "Fomenta la especialización", "Decisiones colegiadas"], [0, 1], ojo="El archivo original decía «la disciplina es difícil de mantener», que es un error de tipeo: es fácil de mantener.")
+op(ORG, "Desventaja típica de la organización por comité:", "Las decisiones son lentas porque las deliberaciones demoran.")
+ms(APS, "Según Alma-Ata, la APS es asistencia sanitaria esencial:", ["Con plena participación de la comunidad", "Puesta al alcance de todos los individuos y familias", "Con espíritu de autorresponsabilidad y autodeterminación", "Brindada solo en hospitales de alta complejidad"], [0, 1, 2])
+ms(SIS, "El modelo de atención de salud define:", ["Cómo prestar el servicio", "Dónde prestarlo", "A quién cubrir", "Qué prestaciones cubrir"], [0, 1, 2, 3])
+ms(APS, "Áreas de acción de la Carta de Ottawa (1986):", ["Reforzar la acción comunitaria", "Crear ambientes que favorezcan la salud", "Elaborar políticas públicas saludables", "Desarrollar aptitudes personales", "Reorientar los servicios de salud"], [0, 1, 2, 3, 4], ojo="El archivo dice 1976; la Carta de Ottawa es de 1986.")
+ms(SIS, "El PMO incluye:", ["Atención primaria ambulatoria", "Atención secundaria, internación y alta complejidad", "Plan materno infantil", "Prótesis", "Medicamentos"], [0, 1, 2, 3, 4])
+ms(MED, "La farmacovigilancia:", ["Detecta reacciones adversas y problemas relacionados con los medicamentos", "Colabora con el uso adecuado de los medicamentos", "Reemplaza a los ensayos clínicos", "Solo actúa antes de la comercialización"], [0, 1])
+ms(MED, "Farmacoepidemiología:", ["Promueve el uso racional del medicamento", "Evalúa efectos indirectos e impacto económico", "Promueve mejoras en prescripción, uso y selección de medicamentos", "Se limita a ensayos de fase I"], [0, 1, 2], src="Primer parcial APS 2017 (Aracama)")
+ms(MED, "La selección de medicamentos esenciales es importante porque:", ["Se relaciona con el conocimiento epidemiológico", "Identifica criterios de utilización", "Es el punto de partida de listas y formularios terapéuticos", "Permite evaluaciones farmacoeconómicas"], [0, 1, 2, 3], src="Segundo parcial APS (Aracama)")
+ms(MED, "Medidas regulatorias para promover el acceso a medicamentos:", ["Prescripción por nombre genérico", "Precios de referencia", "Eliminar la receta", "Prohibir la sustitución en farmacia"], [0, 1])
+op(MED, "En un estudio de prescripción-indicación, ¿qué se describe y para qué sirve?", "Describe en qué indicaciones se prescribe un fármaco; sirve para detectar uso inadecuado, como la infrautilización de una terapia indicada (por ejemplo, anticoagulación en tromboembolias).")
+ms(EPI, "La epidemiología descriptiva:", ["Estudia situaciones en condiciones naturales", "Describe la distribución de variables", "Genera hipótesis de trabajo", "Prueba hipótesis causales con intervención"], [0, 1, 2], src="Primer parcial APS 2017 (Aracama)")
+ms(SIS, "Modelo de Evans (fallas del mercado en salud):", ["Asimetría de información médico-paciente", "Monopolio médico", "Competencia perfecta", "Consumidor plenamente informado"], [0, 1], src="Primer parcial APS 2017 (Aracama)")
+ms(SIS, "Medicaid (EE. UU.):", ["Cada estado determina tipo, cantidad, duración y alcance de los servicios", "Los estados deben cumplir requisitos para recibir fondos federales", "Es un seguro privado voluntario", "Cubre solo a mayores de 65 años"], [0, 1], src="Primer parcial APS 2017 (Aracama)")
+op(SIS, "Colombia: ¿cómo se corresponden sus regímenes con el sistema argentino?", "El régimen contributivo equivale al subsistema de seguridad social (obras sociales) y el régimen subsidiado al subsistema público. El contributivo financia parcialmente al subsidiado.")
+ms(ECO, "Para evaluar el derecho a la salud se consideran:", ["Disponibilidad", "Accesibilidad", "Aceptabilidad", "Calidad"], [0, 1, 2, 3], src="Segundo parcial APS (Aracama)")
+
+out = []
+for n, x in enumerate(I, 1):
+    d = {"id": f"aps-{n:03d}", "m": "aps"}
+    d.update({k: v for k, v in x.items() if v is not None})
+    out.append(d)
+json.dump({"key": "aps", "items": out, "teoria": [], "exams": [], "lessons": {}}, open("/home/claude/build/site/data/aps.json", "w"), ensure_ascii=False, separators=(",", ":"))
+print(len(out), {k: sum(1 for q in out if q["k"] == k) for k in ("mc", "ms", "open")})
