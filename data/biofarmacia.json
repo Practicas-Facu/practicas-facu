@@ -1,4 +1,4 @@
-{
+﻿{
     "key":  "biofarmacia",
     "items":  [
                   {
@@ -9051,6 +9051,175 @@
                       "m":  "biofarmacia",
                       "ojo":  "El archivo no marca la respuesta; la resolvió Claude.",
                       "t0":  "Dosis múltiples y pautas"
+                  },
+                  {
+                      "id":  "BF-N01",
+                      "m":  "biofarmacia",
+                      "t":  "Disposición ANMAT 7204/2026 y Marco Regulatorio de Bioequivalencia",
+                      "ex":  [
+                                 "P2",
+                                 "F"
+                             ],
+                      "src":  "Clase Disposición ANMAT 7204/2026 (Biofarmacia y Farmacocinética 2026) · Compendio 2.º parcial v6/v8",
+                      "k":  "mc",
+                      "q":  "¿Qué norma regula actualmente la demostración de bioequivalencia y equivalencia terapéutica de especialidades medicinales de síntesis química en la Argentina?",
+                      "o":  [
+                                "Disposición ANMAT 3185/99 y sus normas complementarias",
+                                "Disposición ANMAT 7204/2026 (publicada el 11/11/2026), con sus cuatro anexos y guías ICH adoptadas",
+                                "Disposición ANMAT 758/2009 exclusivamente",
+                                "Disposición ANMAT 2814/2002"
+                            ],
+                      "c":  1,
+                      "a":  "b) Disposición ANMAT 7204/2026 (publicada el 11/11/2026), con sus cuatro anexos y guías ICH adoptadas",
+                      "w":  "La Disposición ANMAT 7204/2026 unificó el marco regulatorio derogando 36 normas anteriores (entre ellas la 3185/99, 2814/2002 y 758/2009) y adoptando las guías internacionales ICH M9, M10, M13A y M13B.",
+                      "wn":  "Las opciones a, c y d corresponden a disposiciones derogadas por el artículo 1° de la 7204/2026.",
+                      "x":  "Antes había 36 normas sueltas acumuladas desde 1999. La Disposición 7204/2026 las derogó y concentró todo en un único marco con 4 anexos y guías internacionales ICH."
+                  },
+                  {
+                      "id":  "BF-N02",
+                      "m":  "biofarmacia",
+                      "t":  "Disposición ANMAT 7204/2026 y Marco Regulatorio de Bioequivalencia",
+                      "ex":  [
+                                 "P2",
+                                 "F"
+                             ],
+                      "src":  "Clase Disposición ANMAT 7204/2026 (Biofarmacia y Farmacocinética 2026)",
+                      "k":  "vf",
+                      "q":  "La Disposición ANMAT 3185/99 sigue vigente hasta noviembre de 2031 para los productos ya registrados.",
+                      "c":  false,
+                      "a":  "Falso.",
+                      "w":  "El artículo 1° de la Disposición ANMAT 7204/2026 derogó expresamente la Disposición 3185/99 desde su entrada en vigencia. El plazo de 5 años (hasta noviembre de 2031) es un período de transición para que los productos ya registrados o en trámite demuestren su equivalencia terapéutica bajo el nuevo marco.",
+                      "x":  "La 3185/99 ya está derogada. Lo que dura 5 años es el plazo de adecuación para los medicamentos ya aprobados que figuran en el Anexo II."
+                  },
+                  {
+                      "id":  "BF-N03",
+                      "m":  "biofarmacia",
+                      "t":  "Disposición ANMAT 7204/2026 y Marco Regulatorio de Bioequivalencia",
+                      "ex":  [
+                                 "P2",
+                                 "F"
+                             ],
+                      "src":  "Clase Disposición ANMAT 7204/2026 (Biofarmacia y Farmacocinética 2026) · Anexo III (ICH M9)",
+                      "k":  "mc",
+                      "q":  "Según el Anexo III (Guía ICH M9) de la Disposición ANMAT 7204/2026, ¿qué clases del Sistema de Clasificación Biofarmacéutica (SCB) pueden solicitar bioexención para sólidos orales de liberación inmediata?",
+                      "o":  [
+                                "Clases I y II del SCB",
+                                "Únicamente Clase I del SCB",
+                                "Clases I y III del SCB (excluyendo fármacos de margen terapéutico estrecho)",
+                                "Todas las clases del SCB si f2 ≥ 50"
+                            ],
+                      "c":  2,
+                      "a":  "c) Clases I y III del SCB (excluyendo fármacos de margen terapéutico estrecho)",
+                      "w":  "La guía ICH M9 admite bioexención para Clase I (alta solubilidad y alta permeabilidad, con disolución rápida ≤ 30 min o muy rápida ≤ 15 min) y Clase III (alta solubilidad y baja permeabilidad, exigiendo disolución muy rápida ≤ 15 min y excipientes cualitativamente iguales y cuantitativamente similares). Quedan excluidas las clases II y IV y los fármacos de margen terapéutico estrecho.",
+                      "wn":  "Las clases II y IV tienen baja solubilidad y no califican para bioexención por SCB.",
+                      "x":  "Solo entran los muy solubles: Clase I (con disolución rápida o muy rápida) y Clase III (con disolución muy rápida y exactamente los mismos excipientes en cantidades similares), nunca los de margen estrecho."
+                  },
+                  {
+                      "id":  "BF-N04",
+                      "m":  "biofarmacia",
+                      "t":  "Disposición ANMAT 7204/2026 y Marco Regulatorio de Bioequivalencia",
+                      "ex":  [
+                                 "P2",
+                                 "F"
+                             ],
+                      "src":  "Clase Disposición ANMAT 7204/2026 (Biofarmacia y Farmacocinética 2026) · Anexo I",
+                      "k":  "vf",
+                      "q":  "Según el Anexo I de la Disposición ANMAT 7204/2026, un gel tópico queda exento automáticamente de realizar estudios de equivalencia.",
+                      "c":  false,
+                      "a":  "Falso.",
+                      "w":  "El Anexo I (capítulo II, inciso f) exime de estudios de equivalencia únicamente a los medicamentos tópicos en solución acuosa con excipientes iguales o similares; expresamente excluye de la exención automática a geles, emulsiones y suspensiones.",
+                      "x":  "Solo los tópicos en solución acuosa quedan exentos; los geles, cremas/emulsiones y suspensiones no tienen exención automática."
+                  },
+                  {
+                      "id":  "BF-N05",
+                      "m":  "biofarmacia",
+                      "t":  "Disposición ANMAT 7204/2026 y Marco Regulatorio de Bioequivalencia",
+                      "ex":  [
+                                 "P2",
+                                 "F"
+                             ],
+                      "src":  "Clase Disposición ANMAT 7204/2026 (Biofarmacia y Farmacocinética 2026) · Anexo I cap. III",
+                      "k":  "mc",
+                      "q":  "De acuerdo con el orden de prioridad establecido en el Anexo I de la Disposición ANMAT 7204/2026, ¿cuál es la primera opción para seleccionar el producto de referencia en un estudio de bioequivalencia?",
+                      "o":  [
+                                "Cualquier especialidad local con más de 5 años en el mercado",
+                                "El producto innovador autorizado y comercializado en la Argentina",
+                                "Un producto designado por la Comisión Asesora de Bioequivalencia",
+                                "Cualquier genérico comercializado en países del Mercosur"
+                            ],
+                      "c":  1,
+                      "a":  "b) El producto innovador autorizado y comercializado en la Argentina",
+                      "w":  "El Anexo I fija un orden estricto: 1° innovador autorizado y comercializado en Argentina; 2° innovador autorizado por autoridad regulatoria de referencia reconocida por ANMAT; 3° especialidad local con BE demostrada frente al innovador; 4° especialidad local con \u003e 5 años de comercialización continua sin antecedentes.",
+                      "wn":  "La comisión asesora de las Disp. 4540/2020 y 4827/2020 quedó derogada.",
+                      "x":  "Siempre se compara primero contra el innovador comercializado en el país; solo si no existe se recurre al innovador extranjero de referencia o a un bioequivalente probado."
+                  },
+                  {
+                      "id":  "BF-N06",
+                      "m":  "biofarmacia",
+                      "t":  "Disposición ANMAT 7204/2026 y Marco Regulatorio de Bioequivalencia",
+                      "ex":  [
+                                 "P2",
+                                 "F"
+                             ],
+                      "src":  "Clase Disposición ANMAT 7204/2026 (Biofarmacia y Farmacocinética 2026) · Anexo IV (ICH M13A)",
+                      "k":  "mc",
+                      "q":  "En un estudio de bioequivalencia según la Guía ICH M13A (Anexo IV de la Disp. ANMAT 7204/2026), el intervalo de confianza del 90 % (IC 90 %) de la razón de medias geométricas test/referencia resulta 98,0 % a 127,0 % para Cmax y 92,0 % a 108,0 % para AUC. ¿Se demuestra bioequivalencia?",
+                      "o":  [
+                                "Sí, porque la estimación puntual (media) está dentro de 80–125 %",
+                                "Sí, porque el AUC cumple y la Cmax solo excede en 2 %",
+                                "No, porque el límite superior del IC 90 % de Cmax supera el 125,00 %",
+                                "Sí, porque el criterio vigente admite ± 20 % sobre la media"
+                            ],
+                      "c":  2,
+                      "a":  "c) No, porque el límite superior del IC 90 % de Cmax supera el 125,00 %",
+                      "w":  "El criterio de aceptación exige que TODO el intervalo de confianza del 90 % de la razón de medias geométricas (test/referencia), tanto para AUC como para Cmax, quede comprendido entre 80,00 % y 125,00 %.",
+                      "wn":  "No basta con que el promedio caiga dentro del rango ni se aplica el criterio antiguo de ± 20 %.",
+                      "x":  "Todo el intervalo de confianza del 90 % tiene que entrar entre 80,00 % y 125,00 %. Como 127,0 % se pasa del techo, el estudio no demuestra bioequivalencia."
+                  },
+                  {
+                      "id":  "BF-N07",
+                      "m":  "biofarmacia",
+                      "t":  "Disposición ANMAT 7204/2026 y Marco Regulatorio de Bioequivalencia",
+                      "ex":  [
+                                 "P2",
+                                 "F"
+                             ],
+                      "src":  "Clase Disposición ANMAT 7204/2026 (Biofarmacia y Farmacocinética 2026) · Anexo III (ICH M9)",
+                      "k":  "mc",
+                      "q":  "En los ensayos de disolución comparativos para bioexención según la Guía ICH M9 (Anexo III de la Disp. ANMAT 7204/2026), ¿qué velocidades de agitación se establecen para el aparato de paleta (USP II) y el de canastillo (USP I)?",
+                      "o":  [
+                                "Paleta a 75 rpm y canastillo a 100 rpm",
+                                "Paleta a 50 rpm y canastillo a 100 rpm (en ≤ 900 mL, a 37 ± 1 °C, pH 1,2; 4,5 y 6,8)",
+                                "Paleta a 100 rpm y canastillo a 50 rpm",
+                                "Paleta a 50 rpm y canastillo a 50 rpm"
+                            ],
+                      "c":  1,
+                      "a":  "b) Paleta a 50 rpm y canastillo a 100 rpm (en ≤ 900 mL, a 37 ± 1 °C, pH 1,2; 4,5 y 6,8)",
+                      "w":  "La guía ICH M9 fija 50 rpm para el aparato de paleta y 100 rpm para el de canastillo en un volumen ≤ 900 mL con al menos 12 unidades por producto, modificando las 75 rpm que se usaban en el régimen nacional anterior.",
+                      "wn":  "75 rpm era el criterio de la normativa derogada (Disp. 758/2009).",
+                      "x":  "Con la norma nueva (ICH M9) la paleta gira a 50 rpm y el canastillo a 100 rpm; las 75 rpm eran del régimen viejo."
+                  },
+                  {
+                      "id":  "BF-N08",
+                      "m":  "biofarmacia",
+                      "t":  "Disposición ANMAT 7204/2026 y Marco Regulatorio de Bioequivalencia",
+                      "ex":  [
+                                 "P2",
+                                 "F"
+                             ],
+                      "src":  "Clase Disposición ANMAT 7204/2026 (Biofarmacia y Farmacocinética 2026)",
+                      "k":  "mc",
+                      "q":  "¿Qué guía ICH adoptada por el artículo 5° de la Disposición ANMAT 7204/2026 establece los requisitos para la validación de los métodos bioanalíticos utilizados para medir concentraciones plasmáticas en estudios de bioequivalencia?",
+                      "o":  [
+                                "ICH M9",
+                                "ICH M10",
+                                "ICH M13A",
+                                "ICH M13C"
+                            ],
+                      "c":  1,
+                      "a":  "b) ICH M10",
+                      "w":  "El artículo 5° adopta cuatro guías: ICH M9 (bioexención por SCB, Anexo III), ICH M10 (validación de métodos bioanalíticos, adoptada sin anexar), ICH M13A (estudios de BE de liberación inmediata, Anexo IV) e ICH M13B (bioexención de concentraciones adicionales). La ICH M13C aún no fue adoptada.",
+                      "x":  "M10 regula la validación bioanalítica en laboratorio; M9 es bioexención por SCB y M13A es el diseño del ensayo clínico de bioequivalencia."
                   }
               ],
     "teoria":  [
@@ -10102,6 +10271,49 @@
                                  "Sistema de clasificación biofarmacéutica (SCB/BCS): clase I alta solubilidad y alta permeabilidad (candidatos a bioexención), II baja solubilidad y alta permeabilidad (la disolución limita la absorción), III alta solubilidad y baja permeabilidad, IV baja y baja. Alta solubilidad: la dosis máxima se disuelve en ≤ 250 mL en el rango de pH 1,2-6,8.",
                                  "Variables que afectan la disolución: tamaño de partícula y polimorfismo del activo, excipientes (lubricantes hidrófobos como estearato de magnesio la retrasan; disgregantes la aceleran), fuerza de compresión, recubrimiento, condiciones del ensayo (hidrodinámica, desgasificación, conos en el fondo del vaso con la paleta) y la calibración mecánica del equipo."
                              ]
+                   },
+                   {
+                       "t":  "Disposición ANMAT 7204/2026 y Marco Regulatorio de Bioequivalencia",
+                       "tit":  "El nuevo marco regulatorio de bioequivalencia en Argentina (Disposición ANMAT 7204/2026)",
+                       "p":  [
+                                 "La Disposición ANMAT 7204/2026 (publicada el 11/11/2026) unifica el régimen de demostración de equivalencia terapéutica para especialidades medicinales de síntesis química de uso humano. Su artículo 1° deroga 36 normas anteriores dispersas (34 disposiciones y 2 circulares, incluidas la 3185/99, 2814/2002, 758/2009, 4326/12, 1918/13, 4540/2020, 4827/2020, 10990/2024, 6559/2025 y 47/2026) y adopta guías internacionales armonizadas ICH: M9 (bioexención por SCB, Anexo III), M10 (validación bioanalítica), M13A (estudios de bioequivalencia en sólidos orales de liberación inmediata, Anexo IV) y M13B (concentraciones adicionales).",
+                                 "Alcance y exenciones (Anexo I): aplica a las especialidades de síntesis química comprendidas en los 20 grupos terapéuticos del Anexo II (antirretrovirales, antiepilépticos, inmunosupresores, antidiabéticos, antipsicóticos, cardiovasculares, levotiroxina, teofilina, etc.), productos registrados que indique la ANMAT y modificaciones posregistro que afecten el desempeño biofarmacéutico. Quedan excluidos biológicos, biotecnológicos, radiofármacos y terapias avanzadas. Están exentos de estudios in vivo —siempre que se demuestre similitud cuali y cuantitativa de excipientes— los parenterales en solución acuosa (o mismo vehículo oleoso), soluciones orales, polvos para reconstituir, gases, óticos/oftálmicos en solución acuosa, tópicos exclusivamente en solución acuosa (no aplica a geles, emulsiones ni suspensiones) y soluciones acuosas para nebulizar o gotas nasales en solución con dispositivo equivalente.",
+                                 "Producto de referencia (Anexo I, cap. III): se establece un orden de prioridad fijo sin requerir intervención de comisión asesora: a) innovador autorizado y comercializado en Argentina; b) innovador autorizado por una autoridad regulatoria de referencia reconocida por ANMAT; c) especialidad local que haya demostrado BE frente al innovador; d) especialidad local con más de 5 años de comercialización continua sin antecedentes relevantes de calidad, seguridad o eficacia.",
+                                 "Bioexención por Sistema de Clasificación Biofarmacéutica — ICH M9 (Anexo III): aplica únicamente a sólidos orales de liberación inmediata de Clase I (alta solubilidad en ≤ 250 mL entre pH 1,2 y 6,8 a 37 ± 1 °C y alta permeabilidad ≥ 85 %) con disolución rápida (≥ 85 % en 30 min) o muy rápida (≥ 85 % en 15 min) y similitud f2 ≥ 50, y a Clase III (alta solubilidad y baja permeabilidad) solo si presentan disolución muy rápida (≥ 85 % en 15 min) y excipientes cualitativamente iguales y cuantitativamente similares. Quedan excluidos las clases II y IV y los fármacos de margen terapéutico estrecho. El ensayo de disolución vigente usa aparato II (paleta) a 50 rpm o aparato I (canastillo) a 100 rpm en ≤ 900 mL (pH 1,2; 4,5 y 6,8; ≥ 12 unidades), reemplazando las 75 rpm del régimen anterior.",
+                                 "Estudio de bioequivalencia in vivo — ICH M13A (Anexo IV) y plazos: diseño aleatorizado, cruzado, de dosis única en voluntarios sanos (≥ 12 sujetos evaluables) con la mayor concentración a comercializar y lavado ≥ 5 semividas. El criterio de aceptación exige que el intervalo de confianza del 90 % (IC 90 %) de la razón de medias geométricas test/referencia de AUC y Cmax esté íntegramente comprendido entre 80,00 % y 125,00 % (descartando el criterio antiguo de ± 20 %). Rige a los 120 días para registros nuevos (marzo 2027) y otorga 5 años (hasta noviembre 2031) para productos ya registrados o en trámite."
+                             ],
+                       "an":  "Antes había 36 normas sueltas y criterios locales; la 7204/2026 reemplaza todo por un código único con reglas internacionales (ICH): si se disuelve rápido y cumple las reglas de excipientes va por laboratorio (bioexención M9); si no, va a voluntarios sanos con el margen 80,00–125,00 % (M13A).",
+                       "ej":  "Un gel tópico con un principio activo del Anexo II NO queda exento de demostrar equivalencia bajo la 7204/2026, porque la exención tópica del Anexo I alcanza únicamente a soluciones acuosas; tampoco califica a bioexención la levotiroxina por ser de margen terapéutico estrecho.",
+                       "gl":  [
+                                  [
+                                      "Disposición ANMAT 7204/2026",
+                                      "Norma vigente (11/11/2026) que unifica los requisitos de equivalencia terapéutica para síntesis química en Argentina."
+                                  ],
+                                  [
+                                      "Anexo II (Disp. 7204/2026)",
+                                      "Listado único de 20 grupos terapéuticos de riesgo sanitario que requieren demostrar bioequivalencia."
+                                  ],
+                                  [
+                                      "Guía ICH M9 (Anexo III)",
+                                      "Criterios internacionales de bioexención basada en el Sistema de Clasificación Biofarmacéutica (Clases I y III)."
+                                  ],
+                                  [
+                                      "Guía ICH M13A (Anexo IV)",
+                                      "Diseño y evaluación estadística de estudios de bioequivalencia de dosis única en sólidos orales de liberación inmediata."
+                                  ],
+                                  [
+                                      "Guía ICH M10",
+                                      "Directriz adoptada para la validación de métodos bioanalíticos de cuantificación en fluidos biológicos."
+                                  ],
+                                  [
+                                      "Criterio 80,00–125,00 %",
+                                      "Rango en el que debe caer todo el IC 90 % de la razón de medias geométricas (T/R) de AUC y Cmax."
+                                  ],
+                                  [
+                                      "Disolución muy rápida",
+                                      "Disolución ≥ 85 % del principio activo en 15 minutos o menos a pH 1,2; 4,5 y 6,8 (paleta 50 rpm o canastillo 100 rpm)."
+                                  ]
+                              ]
                    }
                ],
     "exams":  [
