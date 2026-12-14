@@ -1,65 +1,90 @@
-{
-  "key": "analitica1",
-  "name": "Química Analítica I",
-  "plan": 14,
-  "questions": [
-    {
-      "id": "ana1-001",
-      "t": "Volumetría Ácido-Base y Selección de Indicadores",
-      "tipo": "mc",
-      "q": "Al titular un ácido débil monoprótico (pKa = 4,8) con una base fuerte (NaOH 0,1 N), el pH en el punto de equivalencia se ubica alrededor de 8,7. ¿Qué indicador visual es el más adecuado para minimizar el error de titulación?",
-      "opts": [
-        "Heliantina o naranja de metilo (zona de viraje pH 3,1–4,4).",
-        "Fenolftaleína (zona de viraje pH 8,2–10,0).",
-        "Azul de timol en su primer viraje ácido (pH 1,2–2,8).",
-        "Eriocromo negro T."
-      ],
-      "ans": 1,
-      "why": "En la titulación de un ácido débil con una base fuerte se forma la base conjugada hidrolizable, por lo que el punto de equivalencia es alcalino (pH > 7). Debe elegirse un indicador cuyo intervalo de viraje coincida con el salto brusco de pH alrededor de 8,7, como la fenolftaleína.",
-      "fuente": "Preguntas de práctica · Química Analítica I (v47)",
-      "ojo": "Pregunta de práctica redactada según el programa de Química Analítica I."
-    },
-    {
-      "id": "ana1-002",
-      "t": "Volumetría de Precipitación (Argentometría) y Complejometría (EDTA)",
-      "tipo": "mc",
-      "q": "En las valoraciones argentométricas de cloruros con AgNO₃ estándar, ¿en qué se diferencian los métodos de Mohr, Volhard y Fajans?",
-      "opts": [
-        "Mohr utiliza cromato de potasio (K₂CrO₄) como indicador en medio neutro/ligeramente alcalino (precipitado rojo ladrillo de Ag₂CrO₄); Volhard es una retrotitulación en medio ácido con tiocianato usando Fe³⁺ como indicador; Fajans emplea indicadores de adsorción (fluoresceína).",
-        "Mohr se realiza en medio fuertemente ácido (pH 1) y Volhard en medio fuertemente alcalino (pH 12).",
-        "Los tres métodos requieren calentamiento a ebullición con EDTA disódico.",
-        "Volhard mide exclusivamente cationes alcalinotérreos mediante electrodo de vidrio."
-      ],
-      "ans": 0,
-      "why": "Los tres métodos clásicos de argentometría detectan el punto final por mecanismos distintos: formación de segundo precipitado coloreado (Mohr, pH 6,5–9), formación de complejo soluble rojo [Fe(SCN)]²⁺ en medio ácido nítrico (Volhard) y adsorción superficial sobre el precipitado coloidal de AgCl (Fajans).",
-      "fuente": "Preguntas de práctica · Química Analítica I (v47)",
-      "ojo": "Pregunta de práctica redactada según el programa de Química Analítica I."
-    },
-    {
-      "id": "ana1-003",
-      "t": "Volumetría Ácido-Base y Selección de Indicadores",
-      "tipo": "num",
-      "q": "Una muestra de 100,0 mL de agua natural se titula con HCl 0,0200 N: consumiendo 2,10 mL en presencia de fenolftaleína (Vf) y un volumen total acumulado de 41,00 mL en presencia de naranja de metilo (Vm). Determine qué especies alcalinas están presentes (OH⁻, CO₃²⁻, HCO₃⁻) y calcule la concentración en ppm (mg/L) de Na₂CO₃ (PM = 106 g/mol).",
-      "ans": "Mezcla de CO₃²⁻ y HCO₃⁻; 44,5 ppm de Na₂CO₃",
-      "steps": [
-        "1. Comparar Vf (2,10 mL) con la mitad de Vm (41,00 / 2 = 20,50 mL): como 0 < Vf < ½ Vm, la muestra contiene una mezcla de carbonato (CO₃²⁻) y bicarbonato (HCO₃⁻).",
-        "2. El volumen de ácido que neutraliza el CO₃²⁻ hasta HCO₃⁻ es Vf = 2,10 mL; por lo tanto, el volumen total equivalente de CO₃²⁻ hasta H₂CO₃ es 2 × Vf = 4,20 mL.",
-        "3. Calcular los miliequivalentes de Na₂CO₃ en 100,0 mL: 4,20 mL × 0,0200 meq/mL = 0,0840 meq.",
-        "4. Convertir a mg en 100 mL (peso equivalente Na₂CO₃ = 106 / 2 = 53 mg/meq): 0,0840 meq × 53 mg/meq = 4,452 mg en 100 mL = 44,52 mg/L (44,5 ppm)."
-      ],
-      "why": "Con 0 < Vf < Vm/2 coexisten CO₃²⁻ y HCO₃⁻; el volumen consumido por el carbonato es 2·Vf = 4,20 mL de HCl 0,0200 N, equivalentes a 44,5 ppm de Na₂CO₃.",
-      "fuente": "Preguntas de práctica · Problemas Repaso Analítica (v47)",
-      "ojo": "Problema numérico basado en el Problema 2 de alcalinidad del Drive."
-    }
-  ],
-  "theory": [
-    {
-      "t": "Equilibrio Ácido-Base, Soluciones Reguladoras y Volumetría de Neutralización",
-      "c": "Las volumetrías ácido-base se basan en la reacción estequiométrica entre un analito ácido o básico y un titulante patrón de concentración exactamente conocida (estandarizado frente a un patrón primario como Na₂CO₃ o biftalato de potasio).\n\n• Soluciones buffer (amortiguadoras): formadas por un ácido débil y su base conjugada (ecuación de Henderson-Hasselbalch: pH = pKa + log([A⁻]/[HA])), presentan máxima capacidad reguladora cuando pH = pKa ± 1.\n• Curvas de titulación e indicadores: el punto de equivalencia depende de la fuerza del analito (ácido fuerte + base fuerte → pH 7; ácido débil + base fuerte → pH > 7; base débil + ácido fuerte → pH < 7). En mezclas alcalinas (método de Warder con fenolftaleína Vf y heliantina Vm): si Vf = Vm solo hay OH⁻; si Vf = ½ Vm solo hay CO₃²⁻; si Vf = 0 solo hay HCO₃⁻; si Vf > ½ Vm hay OH⁻ + CO₃²⁻; y si 0 < Vf < ½ Vm hay CO₃²⁻ + HCO₃⁻."
-    },
-    {
-      "t": "Volumetrías de Precipitación, Complejometría con EDTA y Óxido-Reducción",
-      "c": "Además de las neutralizaciones, el análisis volumétrico clásico abarca tres grandes equilibrios:\n\n• Volumetría de precipitación (argentometría): titulación de halogenuros con AgNO₃ mediante método de Mohr (indicador K₂CrO₄, pH neutro), método de Volhard (retrotitulación con KSCN e indicador Fe³⁺ en medio HNO₃) y método de Fajans (indicadores de adsorción).\n• Volumetría de formación de complejos (complejometría): empleo del ácido etilendiaminotetraacético (EDTA), ligando hexadentado que forma quelatos 1:1 muy estables con cationes polivalentes (Ca²⁺, Mg²⁺, Zn²⁺, Cr³⁺) utilizando indicadores metalocrómicos como Negro de Eriocromo T (NET) o murexida a pH tamponado.\n• Volumetrías redox: basadas en transferencia de electrones con titulantes oxidantes como KMnO₄ (autoindicador en medio ácido), K₂Cr₂O₇, Ce(IV) o yodo/tiosulfato (yodometría con indicador almidón)."
-    }
-  ]
+﻿{
+    "key":  "analitica1",
+    "name":  "Química Analítica I",
+    "plan":  14,
+    "items":  [
+                  {
+                      "id":  "ana1-001",
+                      "m":  "analitica1",
+                      "t":  "Volumetría Ácido-Base y Selección de Indicadores",
+                      "k":  "mc",
+                      "q":  "Al titular un ácido débil monoprótico (pKa = 4,8) con una base fuerte (NaOH 0,1 N), el pH en el punto de equivalencia se ubica alrededor de 8,7. ¿Qué indicador visual es el más adecuado para minimizar el error de titulación?",
+                      "a":  "Fenolftaleína (zona de viraje pH 8,2–10,0).",
+                      "w":  "En la titulación de un ácido débil con una base fuerte se forma la base conjugada hidrolizable, por lo que el punto de equivalencia es alcalino (pH \u003e 7). Debe elegirse un indicador cuyo intervalo de viraje coincida con el salto brusco de pH alrededor de 8,7, como la fenolftaleína.",
+                      "src":  "Preguntas de práctica · Química Analítica I (v47)",
+                      "o":  [
+                                "Heliantina o naranja de metilo (zona de viraje pH 3,1–4,4).",
+                                "Fenolftaleína (zona de viraje pH 8,2–10,0).",
+                                "Azul de timol en su primer viraje ácido (pH 1,2–2,8).",
+                                "Eriocromo negro T."
+                            ],
+                      "c":  1,
+                      "ojo":  "Pregunta de práctica redactada según el programa de Química Analítica I."
+                  },
+                  {
+                      "id":  "ana1-002",
+                      "m":  "analitica1",
+                      "t":  "Volumetría de Precipitación (Argentometría) y Complejometría (EDTA)",
+                      "k":  "mc",
+                      "q":  "En las valoraciones argentométricas de cloruros con AgNO₃ estándar, ¿en qué se diferencian los métodos de Mohr, Volhard y Fajans?",
+                      "a":  "Mohr utiliza cromato de potasio (K₂CrO₄) como indicador en medio neutro/ligeramente alcalino (precipitado rojo ladrillo de Ag₂CrO₄); Volhard es una retrotitulación en medio ácido con tiocianato usando Fe³⁺ como indicador; Fajans emplea indicadores de adsorción (fluoresceína).",
+                      "w":  "Los tres métodos clásicos de argentometría detectan el punto final por mecanismos distintos: formación de segundo precipitado coloreado (Mohr, pH 6,5–9), formación de complejo soluble rojo [Fe(SCN)]²⁺ en medio ácido nítrico (Volhard) y adsorción superficial sobre el precipitado coloidal de AgCl (Fajans).",
+                      "src":  "Preguntas de práctica · Química Analítica I (v47)",
+                      "o":  [
+                                "Mohr utiliza cromato de potasio (K₂CrO₄) como indicador en medio neutro/ligeramente alcalino (precipitado rojo ladrillo de Ag₂CrO₄); Volhard es una retrotitulación en medio ácido con tiocianato usando Fe³⁺ como indicador; Fajans emplea indicadores de adsorción (fluoresceína).",
+                                "Mohr se realiza en medio fuertemente ácido (pH 1) y Volhard en medio fuertemente alcalino (pH 12).",
+                                "Los tres métodos requieren calentamiento a ebullición con EDTA disódico.",
+                                "Volhard mide exclusivamente cationes alcalinotérreos mediante electrodo de vidrio."
+                            ],
+                      "c":  0,
+                      "ojo":  "Pregunta de práctica redactada según el programa de Química Analítica I."
+                  },
+                  {
+                      "id":  "ana1-003",
+                      "m":  "analitica1",
+                      "t":  "Volumetría Ácido-Base y Selección de Indicadores",
+                      "k":  "prob",
+                      "q":  "Una muestra de 100,0 mL de agua natural se titula con HCl 0,0200 N: consumiendo 2,10 mL en presencia de fenolftaleína (Vf) y un volumen total acumulado de 41,00 mL en presencia de naranja de metilo (Vm). Determine qué especies alcalinas están presentes (OH⁻, CO₃²⁻, HCO₃⁻) y calcule la concentración en ppm (mg/L) de Na₂CO₃ (PM = 106 g/mol).",
+                      "a":  "Mezcla de CO₃²⁻ y HCO₃⁻; 44,5 ppm de Na₂CO₃",
+                      "w":  "Con 0 \u003c Vf \u003c Vm/2 coexisten CO₃²⁻ y HCO₃⁻; el volumen consumido por el carbonato es 2·Vf = 4,20 mL de HCl 0,0200 N, equivalentes a 44,5 ppm de Na₂CO₃.",
+                      "src":  "Preguntas de práctica · Problemas Repaso Analítica (v47)",
+                      "s":  [
+                                {
+                                    "t":  "Paso 1",
+                                    "e":  "1. Comparar Vf (2,10 mL) con la mitad de Vm (41,00 / 2 = 20,50 mL): como 0 \u003c Vf \u003c ½ Vm, la muestra contiene una mezcla de carbonato (CO₃²⁻) y bicarbonato (HCO₃⁻)."
+                                },
+                                {
+                                    "t":  "Paso 2",
+                                    "e":  "2. El volumen de ácido que neutraliza el CO₃²⁻ hasta HCO₃⁻ es Vf = 2,10 mL; por lo tanto, el volumen total equivalente de CO₃²⁻ hasta H₂CO₃ es 2 × Vf = 4,20 mL."
+                                },
+                                {
+                                    "t":  "Paso 3",
+                                    "e":  "3. Calcular los miliequivalentes de Na₂CO₃ en 100,0 mL: 4,20 mL × 0,0200 meq/mL = 0,0840 meq."
+                                },
+                                {
+                                    "t":  "Paso 4",
+                                    "e":  "4. Convertir a mg en 100 mL (peso equivalente Na₂CO₃ = 106 / 2 = 53 mg/meq): 0,0840 meq × 53 mg/meq = 4,452 mg en 100 mL = 44,52 mg/L (44,5 ppm)."
+                                }
+                            ],
+                      "ojo":  "Problema numérico basado en el Problema 2 de alcalinidad del Drive."
+                  }
+              ],
+    "teoria":  [
+                   {
+                       "t":  "Equilibrio Ácido-Base, Soluciones Reguladoras y Volumetría de Neutralización",
+                       "tit":  "Equilibrio Ácido-Base, Soluciones Reguladoras y Volumetría de Neutralización",
+                       "p":  [
+                                 "Las volumetrías ácido-base se basan en la reacción estequiométrica entre un analito ácido o básico y un titulante patrón de concentración exactamente conocida (estandarizado frente a un patrón primario como Na₂CO₃ o biftalato de potasio).",
+                                 "• Soluciones buffer (amortiguadoras): formadas por un ácido débil y su base conjugada (ecuación de Henderson-Hasselbalch: pH = pKa + log([A⁻]/[HA])), presentan máxima capacidad reguladora cuando pH = pKa ± 1.\n• Curvas de titulación e indicadores: el punto de equivalencia depende de la fuerza del analito (ácido fuerte + base fuerte → pH 7; ácido débil + base fuerte → pH \u003e 7; base débil + ácido fuerte → pH \u003c 7). En mezclas alcalinas (método de Warder con fenolftaleína Vf y heliantina Vm): si Vf = Vm solo hay OH⁻; si Vf = ½ Vm solo hay CO₃²⁻; si Vf = 0 solo hay HCO₃⁻; si Vf \u003e ½ Vm hay OH⁻ + CO₃²⁻; y si 0 \u003c Vf \u003c ½ Vm hay CO₃²⁻ + HCO₃⁻."
+                             ]
+                   },
+                   {
+                       "t":  "Volumetrías de Precipitación, Complejometría con EDTA y Óxido-Reducción",
+                       "tit":  "Volumetrías de Precipitación, Complejometría con EDTA y Óxido-Reducción",
+                       "p":  [
+                                 "Además de las neutralizaciones, el análisis volumétrico clásico abarca tres grandes equilibrios:",
+                                 "• Volumetría de precipitación (argentometría): titulación de halogenuros con AgNO₃ mediante método de Mohr (indicador K₂CrO₄, pH neutro), método de Volhard (retrotitulación con KSCN e indicador Fe³⁺ en medio HNO₃) y método de Fajans (indicadores de adsorción).\n• Volumetría de formación de complejos (complejometría): empleo del ácido etilendiaminotetraacético (EDTA), ligando hexadentado que forma quelatos 1:1 muy estables con cationes polivalentes (Ca²⁺, Mg²⁺, Zn²⁺, Cr³⁺) utilizando indicadores metalocrómicos como Negro de Eriocromo T (NET) o murexida a pH tamponado.\n• Volumetrías redox: basadas en transferencia de electrones con titulantes oxidantes como KMnO₄ (autoindicador en medio ácido), K₂Cr₂O₇, Ce(IV) o yodo/tiosulfato (yodometría con indicador almidón)."
+                             ]
+                   }
+               ]
 }

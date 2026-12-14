@@ -1,4 +1,4 @@
-{
+﻿{
     "key":  "higiene",
     "items":  [
                   {
@@ -4096,6 +4096,69 @@
                       "a":  "los coliformes fecales fermentan la lactosa con producción de ácido y gas.",
                       "src":  "Choice 1.° parcial resuelto (Drive, 37.Higiene)",
                       "w":  "Correcciones anotadas en el archivo: a) Se siembra 3 series de 3 tubos cada uno con caldo Mac Conkey; b) incuba 24 hs a 37ºC."
+                  },
+                  {
+                      "id":  "HY-N01",
+                      "m":  "higiene",
+                      "t":  "Agua potable: calidad, análisis y potabilización",
+                      "ex":  [
+                                 "P1",
+                                 "F"
+                             ],
+                      "k":  "mc",
+                      "q":  "En la toma de muestra microbiológica de agua potable clorada según el TP de Análisis de Calidad de Agua (2026), ¿qué reactivo y en qué proporción debe agregarse al frasco estéril para neutralizar el cloro residual?",
+                      "o":  [
+                                "0,1 mL de solución de tiosulfato de sodio al 18 g/L por cada 100 mL de capacidad del frasco (neutraliza hasta ~5 mg/L de cloro disponible)",
+                                "1,0 mL de ácido sulfúrico concentrado por cada 100 mL de muestra",
+                                "5,0 mL de EDTA disódico 0,1 M para quelar el hipoclorito",
+                                "No debe agregarse ningún neutralizante para permitir que el cloro actúe durante el transporte"
+                            ],
+                      "c":  0,
+                      "a":  "a) 0,1 mL de solución de tiosulfato de sodio al 18 g/L por cada 100 mL de capacidad del frasco (neutraliza hasta ~5 mg/L de cloro disponible)",
+                      "w":  "Si no se neutraliza el desinfectante residual en el momento del muestreo, el cloro continúa matando bacterias durante el traslado al laboratorio y genera falsos negativos. Se agrega 0,1 mL de tiosulfato de sodio (18 g/L) cada 100 mL de frasco.",
+                      "src":  "TP Análisis de Calidad de Agua Potable 2026 · Higiene y Saneamiento"
+                  },
+                  {
+                      "id":  "HY-N02",
+                      "m":  "higiene",
+                      "t":  "Agua potable: calidad, análisis y potabilización",
+                      "ex":  [
+                                 "P1",
+                                 "F"
+                             ],
+                      "k":  "mc",
+                      "q":  "Según el Código Alimentario Argentino (CAA) y el TP de Agua Potable 2026, ¿cuál es el límite máximo permitido de bacterias heterótrofas aerobias mesófilas en agua potable proveniente de un reservorio de almacenamiento y en qué medio se realiza el recuento?",
+                      "o":  [
+                                "Máximo 500 UFC/mL, sembrando 1 mL por duplicado en Agar Tripteína Soja (TSA) e incubando a 35 ± 2 °C durante 48 horas",
+                                "Máximo 5.000 UFC/mL en Agar MacConkey a 44,5 °C por 24 horas",
+                                "Ausencia absoluta en 100 mL en caldo lactosado",
+                                "Máximo 50 UFC/mL en Agar Cetrimide a 42 °C"
+                            ],
+                      "c":  0,
+                      "a":  "a) Máximo 500 UFC/mL, sembrando 1 mL por duplicado en Agar Tripteína Soja (TSA) e incubando a 35 ± 2 °C durante 48 horas",
+                      "w":  "El recuento de bacterias heterótrofas se efectúa por siembra en profundidad (1 mL de muestra + 12 mL de TSA fundido a 44–46 °C, incubación a 35 ± 2 °C por 48 h, seleccionando placas con 30–300 colonias). El límite máximo del CAA es 500 UFC/mL.",
+                      "src":  "TP Análisis de Calidad de Agua Potable 2026 · Higiene y Saneamiento"
+                  },
+                  {
+                      "id":  "HY-N03",
+                      "m":  "higiene",
+                      "t":  "Agua potable: calidad, análisis y potabilización",
+                      "ex":  [
+                                 "P1",
+                                 "F"
+                             ],
+                      "k":  "mc",
+                      "q":  "En la investigación de bacterias coliformes totales (Presencia/Ausencia en 100 mL de agua potable) según el TP 2026, ¿qué medio se usa para el enriquecimiento inicial y cómo se confirma un tubo positivo tras el repique?",
+                      "o":  [
+                                "Enriquecimiento en caldo lactosado 10X (10 mL + 100 mL de muestra, 24 h a 37 °C) y repique a caldo MacConkey con campanita de Durham (48 h a 37 °C); es positivo si hay viraje del indicador y gas en la campanita",
+                                "Siembra directa en agar sangre y lectura de beta-hemólisis a las 6 horas",
+                                "Enriquecimiento en agua peptonada alcalina y prueba de oxidasa",
+                                "Filtración por membrana y tinción de Ziehl-Neelsen"
+                            ],
+                      "c":  0,
+                      "a":  "a) Enriquecimiento en caldo lactosado 10X (10 mL + 100 mL de muestra, 24 h a 37 °C) y repique a caldo MacConkey con campanita de Durham (48 h a 37 °C); es positivo si hay viraje del indicador y gas en la campanita",
+                      "w":  "Los coliformes fermentan lactosa con producción de ácido (viraje del indicador de pH) y gas (acumulación en la campanita de Durham) a 37 °C en 24–48 h. El criterio del CAA exige ausencia en 100 mL.",
+                      "src":  "TP Análisis de Calidad de Agua Potable 2026 · Higiene y Saneamiento"
                   }
               ],
     "teoria":  [

@@ -1,325 +1,407 @@
-{
-  "key": "tox",
-  "name": "Toxicología Farmacéutica",
-  "plan": 41,
-  "questions": [
-    {
-      "id": "tox-001",
-      "t": "Generalidades de Toxicología y Relación Dosis-Respuesta",
-      "tipo": "mc",
-      "q": "En toxicología experimental y clínica, ¿qué parámetro permite evaluar el margen entre la eficacia y la seguridad considerando los extremos de las curvas dosis-respuesta (dosis letal baja frente a dosis efectiva alta)?",
-      "opts": [
-        "El Índice Terapéutico (IT = DL50 / DE50).",
-        "El Margen de Seguridad (MOS = DL01 / DE99).",
-        "El nivel sin efecto adverso observable (NOAEL).",
-        "La concentración letal media ambiental (CL50)."
-      ],
-      "ans": 1,
-      "why": "El Margen de Seguridad (MOS = DL01 / DE99) compara la dosis que resulta letal para el 1 % de la población con la dosis necesaria para lograr el efecto deseado en el 99 %, reflejando mejor el riesgo cuando las curvas dosis-respuesta tienen distinta pendiente que el IT clásico (DL50 / DE50).",
-      "fuente": "Preguntas de práctica · Resumen Toxicología (v40)",
-      "ojo": "Pregunta de práctica redactada a partir del resumen de la cátedra."
-    },
-    {
-      "id": "tox-002",
-      "t": "Generalidades de Toxicología y Relación Dosis-Respuesta",
-      "tipo": "num",
-      "q": "En un ensayo preclínico se determina que un fármaco presenta una DE50 = 12 mg/kg y una DL50 = 180 mg/kg, mientras que su DL01 = 24 mg/kg y su DE99 = 30 mg/kg. Calcule el Índice Terapéutico (IT) y el Margen de Seguridad (MOS), e indique si existe superposición de riesgo en dosis altas.",
-      "ans": "IT = 15; MOS = 0,8 (existe superposición de riesgo)",
-      "steps": [
-        "1. Calcular el Índice Terapéutico (IT): IT = DL50 / DE50 = 180 mg/kg / 12 mg/kg = 15.",
-        "2. Calcular el Margen de Seguridad (MOS): MOS = DL01 / DE99 = 24 mg/kg / 30 mg/kg = 0,80.",
-        "3. Interpretar: aunque el IT parece amplio (15), al ser MOS < 1 (0,80) la dosis efectiva para el 99 % de los individuos (30 mg/kg) supera la dosis letal para el 1 % (24 mg/kg), indicando pendientes diferentes y riesgo en sujetos sensibles."
-      ],
-      "why": "IT = 180/12 = 15 y MOS = 24/30 = 0,8. Un MOS < 1 advierte que el extremo superior de eficacia se solapa con el inicio de la curva de letalidad.",
-      "fuente": "Preguntas de práctica · Guía de Autoevaluación Toxicología (v40)",
-      "ojo": "Problema numérico de práctica basado en los ejercicios de relación dosis-respuesta."
-    },
-    {
-      "id": "tox-003",
-      "t": "Toxicocinética y Biotransformación de Xenobióticos",
-      "tipo": "mc",
-      "q": "¿Cuál de las siguientes afirmaciones sobre las reacciones de biotransformación de xenobióticos (Fase I y Fase II) es correcta?",
-      "opts": [
-        "Las reacciones de Fase I siempre inactivan al xenobiótico y nunca generan metabolitos más tóxicos que el compuesto original.",
-        "Las reacciones de Fase I introducen o exponen grupos funcionales polares (oxidación, reducción, hidrólisis) y pueden bioactivar sustancias como el paracetamol o el malatión.",
-        "La conjugación con glutatión (GSH) corresponde a la Fase I y aumenta la liposolubilidad para favorecer la acumulación en tejido adiposo.",
-        "La biotransformación ocurre exclusivamente en los hepatocitos sin participación de enzimas pulmonares, renales o intestinales."
-      ],
-      "ans": 1,
-      "why": "Las reacciones de Fase I (principalmente mediadas por CYP450) añaden o desenmascaran grupos polares (-OH, -NH2, -SH) y en muchos casos producen bioactivación tóxica (ej. paracetamol -> NAPQI, metanol -> formaldehído/ácido fórmico, malatión -> malaoxón). Las de Fase II (glucuronidación, sulfatación, conjugación con GSH) son reacciones de síntesis que aumentan drásticamente la hidrosolubilidad para la excreción.",
-      "fuente": "Preguntas de práctica · Resumen Toxicología (v40)",
-      "ojo": "Pregunta de práctica redactada a partir del material de cátedra."
-    },
-    {
-      "id": "tox-004",
-      "t": "Toxicodinámica: Mecanismos de Acción Tóxica",
-      "tipo": "mc",
-      "q": "El herbicida paraquat produce fibrosis pulmonar grave y selectiva tras su ingestión debido a que:",
-      "opts": [
-        "Se acumula específicamente en los neumocitos utilizando sistemas de transporte activo de poliaminas endógenas y genera radicales libres mediante ciclos redox.",
-        "Inhibe de manera irreversible la acetilcolinesterasa en las terminaciones vagales bronquiales.",
-        "Se une con alta afinidad al hierro ferroso de la hemoglobina desplazando el oxígeno alveolar.",
-        "Alquiliza el ADN de las células madre hematopoyéticas produciendo aplasia medular."
-      ],
-      "ans": 0,
-      "why": "El paraquat es un ejemplo clásico de toxicidad selectiva por translocación: su estructura diamónica es reconocida por los transportadores de poliaminas del epitelio alveolar, concentrándose en el pulmón donde sufre ciclos de óxido-reducción dependientes de NADPH que generan anión superóxido y peroxidación lipídica.",
-      "fuente": "Preguntas de práctica · Clase Mecanismos de Acción Toxicología (v40)",
-      "ojo": "Pregunta de práctica redactada a partir de la clase de toxicodinámica."
-    },
-    {
-      "id": "tox-005",
-      "t": "Tratamiento General de las Intoxicaciones y Antidotismo",
-      "tipo": "mc",
-      "q": "Ante un paciente adulto que ingresa consciente a la guardia 45 minutos después de haber ingerido un agente cáustico alcalino fuerte (hidróxido de sodio), ¿qué conducta está formalmente CONTRAINDICADA?",
-      "opts": [
-        "Evaluar y asegurar la permeabilidad de la vía aérea y estabilidad hemodinámica.",
-        "Inducir el vómito o realizar lavado gástrico por sonda.",
-        "Realizar evaluación endoscópica digestiva alta temprana para estadificar lesiones mucosas.",
-        "Mantener hidratación parenteral y analgesia."
-      ],
-      "ans": 1,
-      "why": "En la ingestión de cáusticos (ácidos o álcalis fuertes) tanto la emesis provocada como el lavado gástrico están absolutamente contraindicados porque reexponen la mucosa esofágica al agente corrosivo y conllevan alto riesgo de perforación esofágica o gástrica y broncoaspiración.",
-      "fuente": "Preguntas de práctica · Guía Tratamiento de Intoxicaciones (v40)",
-      "ojo": "Pregunta de práctica redactada a partir del cuadro de tratamientos de la cátedra."
-    },
-    {
-      "id": "tox-006",
-      "t": "Tratamiento General de las Intoxicaciones y Antidotismo",
-      "tipo": "mc",
-      "q": "¿Cuál de las siguientes parejas «intoxicación aguda — antídoto específico» es INCORRECTA?",
-      "opts": [
-        "Paracetamol — N-acetilcisteína (NAC).",
-        "Benzodiacepinas — Flumazenil.",
-        "Insecticidas organofosforados — Atropina y pralidoxima.",
-        "Metahemoglobinemia — Naloxona."
-      ],
-      "ans": 3,
-      "why": "El antídoto de elección para la metahemoglobinemia tóxica (por nitritos, anilinas o dapsona) es el azul de metileno (que actúa como cofactor de la NADPH-metahemoglobina reductasa para reducir el Fe³⁺ a Fe²⁺). La naloxona es el antagonista competitivo específico de los receptores opioides.",
-      "fuente": "Preguntas de práctica · Guía Tratamiento de Intoxicaciones (v40)",
-      "ojo": "Pregunta de práctica redactada a partir del cuadro de antidotismo."
-    },
-    {
-      "id": "tox-007",
-      "t": "Síndromes Tóxicos Medicamentosos (Colinérgico, Anticolinérgico, Serotoninérgico y Neuroléptico)",
-      "tipo": "mc",
-      "q": "Un paciente de 37 años ingresa a guardia con fiebre alta, piel seca y enrojecida, mucosas muy secas, pupilas midriáticas bilaterales poco reactivas, taquicardia, retención urinaria, abolición de ruidos hidroaéreos y delirio agitado. ¿A qué toxíndrome corresponde este cuadro y qué antídoto se reserva para casos graves con compromiso central o arrítmico?",
-      "opts": [
-        "Síndrome colinérgico — Atropina.",
-        "Síndrome anticolinérgico — Fisostigmina.",
-        "Síndrome neuroléptico maligno — Dantroleno.",
-        "Síndrome serotoninérgico — Ciproheptadina."
-      ],
-      "ans": 1,
-      "why": "La combinación de midriasis, sequedad de piel y mucosas («seco como un hueso, rojo como una remolacha, caliente como una liebre, ciego como un murciélago, loco como un sombrerero»), taquicardia e íleo define el síndrome anticolinérgico. La fisostigmina es un inhibidor reversible de la acetilcolinesterasa capaz de atravesar la barrera hematoencefálica (amina terciaria) para revertir manifestaciones anticolinérgicas graves.",
-      "fuente": "Preguntas de práctica · Autoevaluación Toxicología (v40)",
-      "ojo": "Pregunta de práctica basada en los casos clínicos de la guía de autoevaluación."
-    },
-    {
-      "id": "tox-008",
-      "t": "Toxicología de Analgésicos y Psicofármacos (Paracetamol, AINE, Benzodiacepinas y Barbitúricos)",
-      "tipo": "mc",
-      "q": "En una sobredosis aguda de paracetamol, ¿cuál es el mecanismo bioquímico responsable de la necrosis hepática?",
-      "opts": [
-        "Inhibición irreversible de la ciclooxigenasa-1 plaquetaria con hemorragia sinusoidal.",
-        "Saturación de la glucuronidación y sulfatación con aumento de la oxidación por CYP2E1 hacia NAPQI, que agota el glutatión intracelular y se une covalentemente a macromoléculas hepáticas.",
-        "Bloqueo de los canales de sodio dependientes de voltaje en la membrana del hepatocito.",
-        "Acumulación de ácido fórmico por inhibición de la aldehído deshidrogenasa."
-      ],
-      "ans": 1,
-      "why": "Cuando se superan las reservas de glutatión (GSH) hepático, el metabolito electrofílico reactivo N-acetil-p-benzoquinona imina (NAPQI), formado por CYP2E1, reacciona con grupos sulfhidrilo de proteínas mitocondriales y celulares induciendo estrés oxidativo y necrosis centrolobulillar.",
-      "fuente": "Preguntas de práctica · Clase Paracetamol Toxicología (v40)",
-      "ojo": "Pregunta de práctica redactada a partir de la presentación de paracetamol."
-    },
-    {
-      "id": "tox-009",
-      "t": "Toxicología de Analgésicos y Psicofármacos (Paracetamol, AINE, Benzodiacepinas y Barbitúricos)",
-      "tipo": "mc",
-      "q": "¿Por qué la alcalinización de la orina mediante infusión intravenosa de bicarbonato de sodio resulta eficaz para acelerar la eliminación renal en una intoxicación por fenobarbital o salicilatos, pero NO en una por benzodiacepinas?",
-      "opts": [
-        "Porque el fenobarbital y los salicilatos son ácidos débiles que en orina alcalina se ionizan (atrapamiento iónico), reduciendo su reabsorción tubular pasiva.",
-        "Porque el bicarbonato de sodio induce directamente las enzimas CYP3A4 hepáticas.",
-        "Porque las benzodiacepinas se eliminan en un 95 % sin metabolizar por filtración glomerular.",
-        "Porque la alcalinización urinaria precipita las benzodiacepinas en los túbulos colectores."
-      ],
-      "ans": 0,
-      "why": "El atrapamiento iónico en luz tubular requiere que el tóxico sea un electrolito débil con excreción renal significativa de fármaco activo: al alcalinizar la orina (pH 7,5–8,0), ácidos débiles como el fenobarbital (pKa ~7,2) o el ácido salicílico (pKa ~3,0) predominan en su forma aniónica hidrosoluble no reabsorbible.",
-      "fuente": "Preguntas de práctica · Parciales Toxicología (v40)",
-      "ojo": "Pregunta de práctica redactada a partir de los parciales de la cátedra."
-    },
-    {
-      "id": "tox-010",
-      "t": "Plaguicidas: Organofosforados, Carbamatos, Organoclorados y Herbicidas",
-      "tipo": "mc",
-      "q": "¿Cuál es la diferencia fundamental en el mecanismo de acción sobre la acetilcolinesterasa entre los insecticidas organofosforados y los carbamatos?",
-      "opts": [
-        "Los carbamatos bloquean los receptores muscarínicos mientras que los organofosforados los estimulan directamente.",
-        "Los organofosforados fosforilan de manera irreversible la acetilcolinesterasa (pudiendo sufrir envejecimiento enzimático e inducir neuropatía retardada por inhibición de NTE), mientras que los carbamatos la carbamilan de forma reversible.",
-        "Los carbamatos requieren bioactivación hepática obligatoria y los organofosforados se excretan sin metabolizar.",
-        "Los organofosforados solo inhiben la pseudocolinesterasa plasmática y nunca la eritrocitaria."
-      ],
-      "ans": 1,
-      "why": "Los organofosforados forman un enlace covalente estable con el residuo de serina del sitio activo de la acetilcolinesterasa (inhibición irreversible que puede perder un grupo alquilo y «envejecer», volviéndose refractaria a oximas) y algunos inhiben la esterasa neuropática (NTE). Los carbamatos producen carbamilación reversible con recuperación espontánea en horas.",
-      "fuente": "Preguntas de práctica · Parciales y Finales Toxicología (v40)",
-      "ojo": "Pregunta de práctica redactada a partir de los exámenes de la cátedra."
-    },
-    {
-      "id": "tox-011",
-      "t": "Plaguicidas: Organofosforados, Carbamatos, Organoclorados y Herbicidas",
-      "tipo": "vf",
-      "q": "Los insecticidas organoclorados (como el DDT y el endosulfán) son compuestos altamente hidrosolubles que se eliminan rápidamente por orina sin acumularse en el tejido adiposo ni persistir en las cadenas tróficas.",
-      "ans": "F",
-      "why": "Falso. Los organoclorados se caracterizan por su elevada liposolubilidad, gran estabilidad química y lenta degradación ambiental, lo que provoca bioacumulación en tejido adiposo y biomagnificación a lo largo de la cadena alimentaria.",
-      "fuente": "Preguntas de práctica · Resumen Plaguicidas Toxicología (v40)",
-      "ojo": "Pregunta de práctica redactada a partir del resumen de plaguicidas."
-    },
-    {
-      "id": "tox-012",
-      "t": "Toxicología de Metales Pesados y Quelantes",
-      "tipo": "mc",
-      "q": "En la intoxicación crónica por plomo (saturnismo), ¿cuál es el mecanismo hematológico característico y qué hallazgo de laboratorio se observa en sangre periférica?",
-      "opts": [
-        "Inhibición de las enzimas ALA-deshidratasa y ferroquelatasa en la síntesis del hemo, causando anemia microcítica hipocrómica con punteado basófilo en eritrocitos.",
-        "Destrucción autoinmune de plaquetas por anticuerpos anti-GPIIb/IIIa.",
-        "Inhibición de la vitamina K epóxido reductasa con prolongación aislada del tiempo de protrombina.",
-        "Metahemoglobinemia severa por oxidación directa del hierro del grupo hemo."
-      ],
-      "ans": 0,
-      "why": "El plomo inhibe la ácido delta-aminolevulínico deshidratasa (ALA-D) y la ferroquelatasa (impidiendo la incorporación de Fe²⁺ a la protoporfirina IX), además de inhibir la pirimidina-5'-nucleotidasa eritrocitaria, lo que genera acumulación de ARN ribosómico visible como punteado basófilo y anemia.",
-      "fuente": "Preguntas de práctica · Clase Metales Toxicología (v40)",
-      "ojo": "Pregunta de práctica redactada a partir de la clase de toxicología de metales."
-    },
-    {
-      "id": "tox-013",
-      "t": "Toxicología de Metales Pesados y Quelantes",
-      "tipo": "mc",
-      "q": "¿Por qué las formas orgánicas alquiladas del mercurio (metilmercurio) y del plomo (tetraetilo de plomo) presentan mayor neurotoxicidad central que sus sales inorgánicas?",
-      "opts": [
-        "Porque su mayor liposolubilidad les permite atravesar fácilmente la barrera hematoencefálica y las membranas neuronales.",
-        "Porque se eliminan exclusivamente por vía pulmonar sin pasar por el hígado.",
-        "Porque son completamente insolubles en lípidos y quedan atrapadas en el líquido cefalorraquídeo.",
-        "Porque activan directamente los receptores nicotínicos musculares."
-      ],
-      "ans": 0,
-      "why": "La alquilación (como la metilación bacteriana del mercurio en sedimentos acuáticos) incrementa la liposolubilidad del metal, facilitando su absorción digestiva (>90 %) y el pasaje a través de la barrera hematoencefálica y placentaria.",
-      "fuente": "Preguntas de práctica · Parcial Toxicología (v40)",
-      "ojo": "Pregunta de práctica redactada a partir de los parciales de la cátedra."
-    },
-    {
-      "id": "tox-014",
-      "t": "Gases Tóxicos y Solventes Orgánicos",
-      "tipo": "mc",
-      "q": "Respecto a la toxicidad de los solventes aromáticos benceno, tolueno y xileno, señale la opción correcta:",
-      "opts": [
-        "El principal órgano blanco de la toxicidad crónica del benceno es la médula ósea (aplasia medular y leucemia), mientras que tolueno y xileno son predominantemente depresores del SNC y neurotóxicos.",
-        "El tolueno y el xileno tienen concentraciones máximas permisibles (CMP) más bajas que el benceno debido a su mayor potencial leucemógeno.",
-        "El benceno se excreta en un 90 % como ácido hipúrico sin metabolizarse por el citocromo P450.",
-        "La vía de absorción menos relevante para los solventes volátiles en el ámbito laboral es la inhalatoria."
-      ],
-      "ans": 0,
-      "why": "El benceno es metabolizado por CYP2E1 a epóxido de benceno, fenol, hidroquinona y benzoquinona, generando mielotoxicidad y carcinogénesis hematológica (IARC Grupo 1; biomarcador ácido trans,trans-mucónico). En cambio, el grupo metilo del tolueno y xileno permite su oxidación a ácido benzoico/hipúrico y metilhipúrico respectivamente, careciendo de efecto mielotóxico.",
-      "fuente": "Preguntas de práctica · Parcial Toxicología (v40)",
-      "ojo": "Pregunta de práctica redactada a partir de los exámenes de la cátedra."
-    },
-    {
-      "id": "tox-015",
-      "t": "Gases Tóxicos y Solventes Orgánicos",
-      "tipo": "mc",
-      "q": "¿Cuál es el mecanismo por el cual el monóxido de carbono (CO) provoca hipoxia tisular grave?",
-      "opts": [
-        "Inhibe irreversiblemente el complejo IV (citocromo c oxidasa) de la cadena respiratoria mitocondrial.",
-        "Se une a la hemoglobina con afinidad ~210–240 veces mayor que el O₂ formando carboxihemoglobina y desplaza hacia la izquierda la curva de disociación de la oxihemoglobina, dificultando la liberación de O₂ en los tejidos.",
-        "Oxida el hierro de la hemoglobina de estado ferroso (Fe²⁺) a férrico (Fe³⁺) formando metahemoglobina.",
-        "Desplaza físicamente el oxígeno atmosférico sin unirse a ninguna proteína transportadora."
-      ],
-      "ans": 1,
-      "why": "El CO compite con el O₂ por los sitios de unión del grupo hemo de la hemoglobina (formando COHb) y además aumenta la afinidad de los restantes sitios hemo por el O₂ (desviación a la izquierda de la curva de disociación), impidiendo su descarga capilar hacia miocardio y cerebro.",
-      "fuente": "Preguntas de práctica · Clase Gases Toxicología (v40)",
-      "ojo": "Pregunta de práctica redactada a partir del material de cátedra."
-    },
-    {
-      "id": "tox-016",
-      "t": "Carcinogénesis Química, Teratología y Toxicología Laboral",
-      "tipo": "mc",
-      "q": "En toxicología laboral (Resolución SRT 295/03), una jornada laboral de 8 horas presenta una exposición ambiental a un solvente con CMP = 100 ppm, CMP-CPT = 150 ppm y CMP-C = 160 ppm. Durante 10 minutos un operario queda expuesto a un pico puntual de 175 ppm, aunque el promedio ponderado de las 8 horas resulta de 85 ppm. ¿Se cumple la normativa de higiene laboral?",
-      "opts": [
-        "Sí, porque el promedio ponderado de las 8 horas (85 ppm) es inferior al CMP de 100 ppm.",
-        "No, porque se superó el valor techo CMP-C (160 ppm), el cual no debe sobrepasarse en ningún momento de la jornada.",
-        "Sí, porque la exposición duró menos de los 15 minutos admitidos para el CMP-CPT.",
-        "No, únicamente porque el CMP-CPT exige un promedio horario inferior a 50 ppm."
-      ],
-      "ans": 1,
-      "why": "El valor techo (CMP-C) representa la concentración máxima que nunca debe ser excedida ni siquiera instantáneamente durante la exposición laboral, independientemente de que el promedio ponderado de 8 horas (CMP) o el límite de corta exposición (CMP-CPT, hasta 15 min máx. 4 veces/día) parezcan cumplirse.",
-      "fuente": "Preguntas de práctica · Parcial Toxicología Laboral (v40)",
-      "ojo": "Pregunta de práctica basada en el ejercicio gráfico de CMP/CMP-CPT/CMP-C de los parciales."
-    },
-    {
-      "id": "tox-017",
-      "t": "Carcinogénesis Química, Teratología y Toxicología Laboral",
-      "tipo": "mc",
-      "q": "¿Qué diferencia existe entre vigilancia ambiental y vigilancia biológica (Índices Biológicos de Exposición, IBE) en toxicología laboral?",
-      "opts": [
-        "La vigilancia ambiental mide la concentración del xenobiótico en el aire del puesto de trabajo (exposición externa), mientras que los IBE evalúan la dosis interna o su efecto bioquímico en muestras biológicas del trabajador (sangre, orina, aire espirado).",
-        "Los IBE miden únicamente la temperatura y humedad del establecimiento industrial.",
-        "La vigilancia biológica reemplaza por completo la necesidad de controlar los niveles ambientales en planta.",
-        "Los IBE se determinan exclusivamente mediante biopsia hepática."
-      ],
-      "ans": 0,
-      "why": "La vigilancia ambiental estima la exposición externa (CMP), pero no contempla diferencias individuales de ventilación, absorción cutánea o uso efectivo de protección personal; los IBE complementan ese control midiendo en el trabajador el tóxico, sus metabolitos (ej. ácido hipúrico) o un efecto bioquímico precoz (ej. actividad de colinesterasa eritrocitaria).",
-      "fuente": "Preguntas de práctica · Resumen Toxicología Laboral (v40)",
-      "ojo": "Pregunta de práctica redactada a partir del material de toxicología laboral."
-    },
-    {
-      "id": "tox-018",
-      "t": "Carcinogénesis Química, Teratología y Toxicología Laboral",
-      "tipo": "des",
-      "q": "Explique las tres etapas del proceso de carcinogénesis química (iniciación, promoción y progresión) y mencione qué criterios utiliza la IARC para clasificar los agentes carcinógenos (Grupos 1, 2A, 2B y 3).",
-      "modelo": "La carcinogénesis química es un proceso multietapa mediante el cual una célula normal adquiere fenotipo maligno:\n1. Iniciación: un agente genotóxico (o su metabolito electrofílico bioactivado) produce una mutación irreversible en el ADN celular (afectando protooncogenes como ras o genes supresores de tumores como p53). Es un evento rápido, irreversible y con efecto acumulativo.\n2. Promoción: sustancias promotoras (no necesariamente genotóxicas) estimulan la proliferación y expansión clonal selectiva de las células iniciadas formando lesiones preneoplásicas. Esta etapa es inicialmente reversible si cesa la exposición al promotor.\n3. Progresión: acumulación de nuevas alteraciones cromosómicas e inestabilidad genómica que confieren autonomía de crecimiento, angiogénesis, capacidad de invasión local y metástasis.\n\nClasificación de la IARC (según grado de evidencia científica en humanos y animales):\n• Grupo 1: carcinógeno confirmado para el ser humano (suficiente evidencia epidemiológica; ej. benceno, formaldehído, aflatoxinas).\n• Grupo 2A: probablemente carcinógeno en humanos (evidencia limitada en humanos y suficiente en animales; ej. cisplatino, BPC).\n• Grupo 2B: posiblemente carcinógeno en humanos (evidencia limitada en humanos e insuficiente en animales; ej. DDT, metilmercurio).\n• Grupo 3: no clasificable respecto a su carcinogenicidad en humanos.",
-      "anexo": "Desde el punto de vista mecanístico, los carcinógenos químicos se dividen en genotóxicos (actúan directamente sobre el ADN formando aductos, rupturas de cadena o mutaciones puntuales, pudiendo ser de acción directa como agentes alquilantes o procarcinógenos que requieren bioactivación por citocromo P450 como hidrocarburos aromáticos policíclicos, aminas aromáticas y nitrosaminas) y epigenéticos o no genotóxicos (actúan como promotores alterando la expresión génica, señalización hormonal, proliferación peroxisomal o inflamación crónica).\n\nA diferencia de los efectos tóxicos determinísticos que poseen una dosis umbral definida (NOAEL), para los carcinógenos genotóxicos se asume regulatoriamente un modelo sin umbral estrictamente seguro (riesgo lineal a bajas dosis), por lo que la gestión preventiva exige la sustitución del agente o la reducción de la exposición al nivel más bajo técnicamente alcanzable (criterio ALARA).\n\nEn el ámbito alimentario y ambiental cobran especial relevancia los carcinógenos naturales (aflatoxina B1 producida por Aspergillus flavus, hepatocarcinógeno potente del Grupo 1), los formados durante el procesamiento térmico o curado (hidrocarburos aromáticos policíclicos como el benzo[a]pireno en ahumados/asados y N-nitrosaminas derivadas de nitritos y aminas secundarias) y los contaminantes industriales persistentes.",
-      "why": "Se evalúa la secuencia biológica de la carcinogénesis multietapa y el significado regulatorio de las categorías de la IARC.",
-      "fuente": "Preguntas de práctica · Clase Carcinógenos Toxicología (v40)",
-      "ojo": "Consigna a desarrollar de práctica redactada según la clase de carcinogénesis."
-    }
-  ],
-  "theory": [
-    {
-      "t": "Generalidades de Toxicología y Relación Dosis-Respuesta",
-      "c": "La toxicología estudia las interacciones nocivas entre sustancias químicas o agentes físicos y los organismos vivos, evaluando mecanismos de daño, sintomatología, diagnóstico, tratamiento y prevención. Se distingue entre agente tóxico (sustancia química o física capaz de causar efecto biológico adverso), toxina (sustancia tóxica de origen biológico, generalmente proteica, como las toxinas botulínica o tetánica) y veneno (tóxico o toxina que provoca enfermedad grave o muerte en forma inmediata o a dosis muy bajas).\n\n• Parámetros de la curva dosis-respuesta:\n  - Dosis umbral: mínima dosis por encima de la cual comienza a manifestarse un efecto tóxico detectable.\n  - DE50 (Dosis Efectiva 50): dosis que produce el efecto terapéutico o deseado en el 50 % de la población.\n  - DT50 (Dosis Tóxica 50) y DL50 (Dosis Letal 50): dosis que provocan toxicidad o mortalidad en el 50 % de los individuos expuestos (CL50 cuando se expresa como concentración ambiental).\n  - NOAEL y LOAEL: máximo nivel sin efecto adverso observable y mínimo nivel con efecto adverso observable, respectivamente.\n  - Índice Terapéutico (IT = DL50 / DE50) y Margen de Seguridad (MOS = DL01 / DE99): cuanto mayores sean, más seguro es el fármaco; un MOS < 1 indica superposición entre dosis terapéutica alta y dosis letal baja."
-    },
-    {
-      "t": "Toxicocinética y Biotransformación de Xenobióticos",
-      "c": "La toxicocinética describe el tránsito del tóxico en el organismo (absorción, distribución, biotransformación y excreción) determinando la concentración alcanzada en el órgano blanco.\n\n• Absorción y distribución: la vía inhalatoria es la más rápida en exposiciones laborales/ambientales por la extensa superficie alveolar y alta vascularización; en el tracto gastrointestinal los ácidos débiles se absorben mejor en estómago (forma no ionizada) y las bases débiles en intestino. La distribución depende de la liposolubilidad, flujo sanguíneo, unión a proteínas plasmáticas (albúmina) y sitios de depósito o inmovilización (tejido adiposo para organoclorados, hueso para plomo y flúor, riñón/hígado para cadmio mediante metalotioneínas).\n• Biotransformación hepática y extrahepática:\n  - Reacciones de Fase I (funcionalización): oxidación (citocromo P450), reducción e hidrólisis; introducen o exponen grupos polares (-OH, -NH2, -COOH). Pueden desactivar el tóxico o generar bioactivación (ej. paracetamol a NAPQI hepatotóxico; malatión a malaoxón; metanol a formaldehído y ácido fórmico).\n  - Reacciones de Fase II (conjugación): unión covalente con ácido glucurónico, glutatión (GSH), sulfato, glicina o grupos acetilo, aumentando la hidrosolubilidad para facilitar la excreción renal o biliar."
-    },
-    {
-      "t": "Toxicodinámica: Mecanismos de Acción Tóxica",
-      "c": "La toxicodinámica analiza la lesión bioquímica inicial originada por la interacción del tóxico con dianas moleculares del sistema vivo.\n\n• Acción global vs. selectiva: los tóxicos de acción global (ácidos y álcalis fuertes) producen necrosis tisular inespecífica en el sitio de contacto. La toxicidad selectiva afecta células específicas por acumulación preferencial (ej. paraquat en pulmón vía transportadores de poliaminas) o diferencias metabólicas entre especies (ej. malatión, hidrolizado rápidamente en mamíferos pero bioactivado a malaoxón en insectos).\n• Principales mecanismos celulares:\n  1. Alteración de membranas biológicas: solventes orgánicos (desorganizan bicapa lipídica), DDT (prolonga apertura de canales de Na⁺ neuronales generando hiperexcitabilidad), etanol (efecto bifásico sobre fluidez).\n  2. Generación de hipoxia: asfixiantes físicos (gases inertes como propano o CO₂ que desplazan O₂) y bioquímicos (monóxido de carbono forma carboxihemoglobina desplazando O₂ y desviando a izquierda la curva de disociación; nitritos/anilinas inducen metahemoglobinemia; cianuro inhibe la citocromo c oxidasa mitocondrial).\n  3. Inhibición enzimática: organofosforados y carbamatos inhiben la acetilcolinesterasa; plomo inhibe la ALA-deshidratasa y ferroquelatasa en la síntesis del grupo hemo.\n  4. Generación de intermediarios reactivos y estrés oxidativo: radicales libres que inducen peroxidación lipídica y daño al ADN."
-    },
-    {
-      "t": "Tratamiento General de las Intoxicaciones y Antidotismo",
-      "c": "El abordaje del paciente intoxicado sigue una secuencia jerárquica: estabilización de funciones vitales (ABC: vía aérea, ventilación, circulación), prevención de la absorción, administración de antídotos y aceleración de la eliminación.\n\n• Descontaminación y prevención de absorción:\n  - Cutánea/ocular: retiro de ropa contaminada y lavado abundante con agua (nunca neutralización química exotérmica sobre tejidos).\n  - Digestiva: lavado gástrico (en decúbito lateral izquierdo, útil dentro de las primeras horas; contraindicado en ingestión de cáusticos por riesgo de perforación esofágica, hidrocarburos volátiles por neumonitis aspirativa y pacientes inconscientes sin intubación previa). Carbón activado (50 g en 250 mL de agua) adsorbe múltiples fármacos y toxinas en luz intestinal (ineficaz en metales, alcoholes, cáusticos e hidrocarburos). Irrigación intestinal total con polietilenglicol (PEG) para hierro, liberación prolongada o transportadores ocultos.\n• Antídotos específicos clave: N-acetilcisteína (paracetamol, repone GSH), atropina + pralidoxima/obidoxima (organofosforados), fisostigmina (síndrome anticolinérgico grave), flumazenil (benzodiacepinas, con precaución por riesgo convulsivo en coingesta de tricíclicos), oxígeno normobárico/hiperbárico (monóxido de carbono), hidroxocobalamina o nitrito/tiosulfato de sodio (cianuro), azul de metileno (metahemoglobinemia), quelantes como EDTA cálcico disódico, BAL/dimercaprol, DMSA o D-penicilamina (metales pesados).\n• Métodos de eliminación: alcalinización urinaria con bicarbonato de sodio (aumenta excreción de ácidos débiles como salicilatos y fenobarbital por atrapamiento iónico) y hemodiálisis (útil en tóxicos de bajo peso molecular, bajo volumen de distribución y baja unión proteica: metanol, etilenglicol, litio, salicilatos)."
-    },
-    {
-      "t": "Síndromes Tóxicos Medicamentosos (Colinérgico, Anticolinérgico, Serotoninérgico y Neuroléptico)",
-      "c": "El reconocimiento de toxíndromes permite orientar el diagnóstico clínico de urgencia antes de contar con determinaciones analíticas.\n\n• Síndrome colinérgico: causado por inhibidores de acetilcolinesterasa (organofosforados, carbamatos, fisostigmina) o agonistas muscarínicos. Cursa con signos muscarínicos (miosis puntiforme, broncorrea, broncoespasmo, sialorrea, lagrimeo, diaforesis, bradicardia, diarrea/emesis: nemotecnia SLUDGE/DUMBELS), nicotínicos (fasciculaciones, debilidad muscular, parálisis diafragmática) y centrales (confusión, convulsiones, coma).\n• Síndrome anticolinérgico: causado por atropina, escopolamina, antihistamínicos H1 de primera generación, antidepresivos tricíclicos y plantas solanáceas (Datura). Se caracteriza por midriasis arreactiva, piel y mucosas secas y calientes, rubor facial, hipertermia, taquicardia, íleo paralítico, retención urinaria y delirio agitado.\n• Síndrome serotoninérgico: por exceso de serotonina sináptica (ISRS, IMAO, tramadol, linezolid, triptanes). Presenta tríada de hiperactividad neuromuscular (clonus inducible/espontáneo, hiperreflexia, mioclonías), hiperactividad autonómica (hipertermia, diaforesis, taquicardia) y alteración del estado mental.\n• Síndrome neuroléptico maligno (SNM): reacción idiosincrásica por bloqueo dopaminérgico D2 (antipsicóticos típicos/atípicos); cursa con rigidez muscular intensa «en tubo de plomo», hipertermia severa, inestabilidad autonómica, rabdomiólisis y elevación marcada de CPK."
-    },
-    {
-      "t": "Toxicología de Analgésicos y Psicofármacos (Paracetamol, AINE, Benzodiacepinas y Barbitúricos)",
-      "c": "Los medicamentos constituyen una de las causas más frecuentes de intoxicación aguda intencional o accidental.\n\n• Paracetamol (acetaminofén): a dosis terapéuticas se conjuga mayoritariamente con glucurónido y sulfato, y una fracción menor (~5–10 %) es oxidada por CYP2E1 a N-acetil-p-benzoquinona imina (NAPQI), inactivada por el glutatión (GSH). En sobredosis (>150 mg/kg en adultos) se saturan las vías de conjugación y se agota el GSH hepático, provocando necrosis hepatocelular centrolobulillar. El nomograma de Rumack-Matthew guía la administración de N-acetilcisteína (NAC).\n• AINE y Salicilatos: los AINE inhiben COX generando gastritis erosiva, hemorragia digestiva e insuficiencia renal prerrenal. La intoxicación aguda por ácido acetilsalicílico (salicilismo) produce inicialmente alcalosis respiratoria (estimulación directa del centro respiratorio bulbar) seguida de acidosis metabólica con brecha aniónica aumentada, hipertermia, acúfenos y edema pulmonar.\n• Benzodiacepinas vs. Barbitúricos: ambos potencian la neurotransmisión inhibitoria mediada por receptores GABA-A, pero las benzodiacepinas aumentan la frecuencia de apertura del canal de Cl⁻ (techo farmacológico, depresión respiratoria leve salvo asociación con etanol/opioides), mientras que los barbitúricos prolongan el tiempo de apertura y a altas dosis activan directamente el canal, provocando coma profundo, hipotermia, hipotensión y paro respiratorio."
-    },
-    {
-      "t": "Plaguicidas: Organofosforados, Carbamatos, Organoclorados y Herbicidas",
-      "c": "Los plaguicidas representan un problema relevante de toxicología laboral, ambiental y alimentaria.\n\n• Organofosforados (malatión, paratión, clorpirifós): fosforilan de manera irreversible el sitio esterásico de la acetilcolinesterasa (AChE). Si no se administran oximas (pralidoxima) precozmente, ocurre el fenómeno de «envejecimiento» enzimático (desalquilación del complejo enzima-fosfato) que impide la reactivación. Algunos organofosforados inhiben además la esterasa neuropática (NTE), causando neuropatía retardada a las 2–4 semanas.\n• Carbamatos (carbarilo, aldicarb, propoxur): carbamilan la AChE de forma reversible (hidrólisis espontánea en horas), generando un síndrome colinérgico similar pero generalmente más breve y sin neuropatía retardada.\n• Organoclorados (DDT, lindano, endosulfán, aldrín): compuestos muy liposolubles, persistentes en el ambiente y bioacumulables en tejido adiposo. Retardan el cierre de canales de Na⁺ (DDT) o antagonizan receptores GABA-A (ciclodienos, lindano), produciendo hiperexcitabilidad neuromuscular, temblores y convulsiones.\n• Piretroides y Herbicidas (Paraquat): los piretroides prolongan la corriente de Na⁺ con baja toxicidad en mamíferos (parestesias faciales). El paraquat (bipiridilo) se concentra activamente en neumocitos tipo I y II generando radicales superóxido (ciclo redox) y fibrosis pulmonar progresiva irreversible; la oxigenoterapia en altas concentraciones agrava el daño oxidativo."
-    },
-    {
-      "t": "Toxicología de Metales Pesados y Quelantes",
-      "c": "Los metales pesados tóxicos (plomo, mercurio, arsénico, cadmio) no son biodegradables, poseen afinidad por grupos sulfhidrilo (-SH), amino y carboxilo de enzimas y proteínas, y se acumulan en tejidos específicos.\n\n• Plomo (saturnismo): ingresa por inhalación o ingestión, circula unido a eritrocitos y se deposita en hueso (vida media >20 años). Inhibe las enzimas ALA-deshidratasa y ferroquelatasa de la síntesis del hemo, provocando anemia microcítica hipocrómica con punteado basófilo y acumulación de ácido delta-aminolevulínico (ALA) y protoporfirina eritrocitaria. Causa neuropatía motora periférica («mano péndula»), encefalopatía (especialmente en niños), cólico saturnino, ribete gingival de Burton y nefropatía.\n• Mercurio: el mercurio elemental (Hg⁰) volatilizado se absorbe por vía inhalatoria y atraviesa la barrera hematoencefálica causando temblor intencional y eretismo mercurial; las sales inorgánicas (Hg²⁺) producen necrosis tubular renal; el metilmercurio orgánico (biometilación acuática, biomagnificación en peces) es altamente neurotóxico y teratogénico (enfermedad de Minamata).\n• Arsénico y Cadmio: el As(III) bloquea enzimas con grupos tiol (piruvato deshidrogenasa) y el As(V) desacopla la fosforilación oxidativa sustituyendo al fosfato; la exposición crónica en agua de bebida causa hidroarsenicismo crónico regional endémico (HACRE: hiperqueratosis palmoplantar, melanodermia y cáncer de piel/pulmón/vejiga). El cadmio se acumula en corteza renal (vida media ~30 años) causando proteinuria tubular y osteomalacia.\n• Quelantes: moléculas polidentadas que forman complejos hidrosolubles estables y atóxicos excretables por orina (EDTA cálcico disódico, dimercaprol/BAL, succímero/DMSA, D-penicilamina, deferoxamina para hierro)."
-    },
-    {
-      "t": "Gases Tóxicos y Solventes Orgánicos",
-      "c": "Los gases y vapores de solventes ingresan principalmente por vía inhalatoria, dependiendo su absorción del coeficiente de partición sangre/aire y de la ventilación alveolar.\n\n• Monóxido de carbono (CO): gas incoloro e inodoro derivado de combustiones incompletas. Posee una afinidad por la hemoglobina ~210–240 veces superior al O₂, formando carboxihemoglobina (COHb) y desplazando a la izquierda la curva de disociación de la oxihemoglobina, lo que impide la cesión de O₂ a los tejidos (hipoxia anémica/tisular). Afecta prioritariamente miocardio y SNC (cefalea, mareos, confusión, síncope, coma). Tratamiento: oxígeno normobárico al 100 % o cámara hiperbárica.\n• Cianuro (HCN y sales): inhibe de manera reversible el hierro férrico (Fe³⁺) de la citocromo c oxidasa mitocondrial (complejo IV), bloqueando la respiración celular aeróbica (hipoxia histotóxica con acidosis láctica severa y sangre venosa arterializada). Antídotos: hidroxocobalamina (forma cianocobalamina atóxica) o nitrito de amilo/sodio (induce metahemoglobina que secuestra CN⁻) seguido de tiosulfato de sodio (donante de azufre para la enzima rodanasa que forma tiocianato).\n• Solventes orgánicos: benceno (mielotóxico, causa aplasia medular y leucemia mieloide aguda; metabolito activo benzoquinona; indicador biológico ácido trans,trans-mucónico o S-fenilmercaptúrico), tolueno y xileno (depresores del SNC y neurotóxicos; indicador ácido hipúrico/metilhipúrico), n-hexano (polineuropatía periférica sensitivo-motora por su metabolito 2,5-hexanodiona) y tetracloruro de carbono (hepatonecrosis centrolobulillar por radicales triclorometilo)."
-    },
-    {
-      "t": "Carcinogénesis Química, Teratología y Toxicología Laboral",
-      "c": "La toxicología regulatoria y ocupacional establece criterios para prevenir efectos crónicos irreversibles en trabajadores y población general.\n\n• Carcinogénesis química: proceso multietapa que comprende iniciación (daño genotóxico irreversible en el ADN de protooncogenes como ras o genes supresores como p53), promoción (expansión clonal reversible estimulada por promotores no genotóxicos) y progresión (inestabilidad genómica, invasión y metástasis). La IARC clasifica a los agentes en Grupo 1 (carcinógeno confirmado en humanos, ej. benceno, formaldehído, amianto, aflatoxina B1), Grupo 2A (probable), Grupo 2B (posible) y Grupo 3 (no clasificable).\n• Toxicología del desarrollo y teratogénesis: la susceptibilidad fetal depende de la etapa gestacional: período de prediferenciación (0–2 semanas: ley del «todo o nada»), organogénesis (semanas 3–8: máxima sensibilidad a malformaciones estructurales mayores, ej. talidomida, ácido retinoico, ácido valproico) y período fetal (semana 9 al parto: retraso de crecimiento y alteraciones funcionales del SNC).\n• Toxicología laboral (Ley 19.587 / Dec. 351/79 y Res. SRT 295/03): combina vigilancia ambiental mediante Concentraciones Máximas Permisibles (CMP: promedio ponderado para 8 h/día; CMP-CPT: corta exposición de 15 min máx. 4 veces/día; CMP-C: valor techo que nunca debe superarse), vigilancia biológica mediante Índices Biológicos de Exposición (IBE: medición del tóxico, metabolitos o efecto bioquímico como colinesterasa eritrocitaria) y exámenes médicos periódicos."
-    }
-  ]
+﻿{
+    "key":  "tox",
+    "name":  "Toxicología Farmacéutica",
+    "plan":  41,
+    "items":  [
+                  {
+                      "id":  "tox-001",
+                      "m":  "tox",
+                      "t":  "Generalidades de Toxicología y Relación Dosis-Respuesta",
+                      "k":  "mc",
+                      "q":  "En toxicología experimental y clínica, ¿qué parámetro permite evaluar el margen entre la eficacia y la seguridad considerando los extremos de las curvas dosis-respuesta (dosis letal baja frente a dosis efectiva alta)?",
+                      "a":  "El Margen de Seguridad (MOS = DL01 / DE99).",
+                      "w":  "El Margen de Seguridad (MOS = DL01 / DE99) compara la dosis que resulta letal para el 1 % de la población con la dosis necesaria para lograr el efecto deseado en el 99 %, reflejando mejor el riesgo cuando las curvas dosis-respuesta tienen distinta pendiente que el IT clásico (DL50 / DE50).",
+                      "src":  "Preguntas de práctica · Resumen Toxicología (v40)",
+                      "o":  [
+                                "El Índice Terapéutico (IT = DL50 / DE50).",
+                                "El Margen de Seguridad (MOS = DL01 / DE99).",
+                                "El nivel sin efecto adverso observable (NOAEL).",
+                                "La concentración letal media ambiental (CL50)."
+                            ],
+                      "c":  1,
+                      "ojo":  "Pregunta de práctica redactada a partir del resumen de la cátedra."
+                  },
+                  {
+                      "id":  "tox-002",
+                      "m":  "tox",
+                      "t":  "Generalidades de Toxicología y Relación Dosis-Respuesta",
+                      "k":  "prob",
+                      "q":  "En un ensayo preclínico se determina que un fármaco presenta una DE50 = 12 mg/kg y una DL50 = 180 mg/kg, mientras que su DL01 = 24 mg/kg y su DE99 = 30 mg/kg. Calcule el Índice Terapéutico (IT) y el Margen de Seguridad (MOS), e indique si existe superposición de riesgo en dosis altas.",
+                      "a":  "IT = 15; MOS = 0,8 (existe superposición de riesgo)",
+                      "w":  "IT = 180/12 = 15 y MOS = 24/30 = 0,8. Un MOS \u003c 1 advierte que el extremo superior de eficacia se solapa con el inicio de la curva de letalidad.",
+                      "src":  "Preguntas de práctica · Guía de Autoevaluación Toxicología (v40)",
+                      "s":  [
+                                {
+                                    "t":  "Paso 1",
+                                    "e":  "1. Calcular el Índice Terapéutico (IT): IT = DL50 / DE50 = 180 mg/kg / 12 mg/kg = 15."
+                                },
+                                {
+                                    "t":  "Paso 2",
+                                    "e":  "2. Calcular el Margen de Seguridad (MOS): MOS = DL01 / DE99 = 24 mg/kg / 30 mg/kg = 0,80."
+                                },
+                                {
+                                    "t":  "Paso 3",
+                                    "e":  "3. Interpretar: aunque el IT parece amplio (15), al ser MOS \u003c 1 (0,80) la dosis efectiva para el 99 % de los individuos (30 mg/kg) supera la dosis letal para el 1 % (24 mg/kg), indicando pendientes diferentes y riesgo en sujetos sensibles."
+                                }
+                            ],
+                      "ojo":  "Problema numérico de práctica basado en los ejercicios de relación dosis-respuesta."
+                  },
+                  {
+                      "id":  "tox-003",
+                      "m":  "tox",
+                      "t":  "Toxicocinética y Biotransformación de Xenobióticos",
+                      "k":  "mc",
+                      "q":  "¿Cuál de las siguientes afirmaciones sobre las reacciones de biotransformación de xenobióticos (Fase I y Fase II) es correcta?",
+                      "a":  "Las reacciones de Fase I introducen o exponen grupos funcionales polares (oxidación, reducción, hidrólisis) y pueden bioactivar sustancias como el paracetamol o el malatión.",
+                      "w":  "Las reacciones de Fase I (principalmente mediadas por CYP450) añaden o desenmascaran grupos polares (-OH, -NH2, -SH) y en muchos casos producen bioactivación tóxica (ej. paracetamol -\u003e NAPQI, metanol -\u003e formaldehído/ácido fórmico, malatión -\u003e malaoxón). Las de Fase II (glucuronidación, sulfatación, conjugación con GSH) son reacciones de síntesis que aumentan drásticamente la hidrosolubilidad para la excreción.",
+                      "src":  "Preguntas de práctica · Resumen Toxicología (v40)",
+                      "o":  [
+                                "Las reacciones de Fase I siempre inactivan al xenobiótico y nunca generan metabolitos más tóxicos que el compuesto original.",
+                                "Las reacciones de Fase I introducen o exponen grupos funcionales polares (oxidación, reducción, hidrólisis) y pueden bioactivar sustancias como el paracetamol o el malatión.",
+                                "La conjugación con glutatión (GSH) corresponde a la Fase I y aumenta la liposolubilidad para favorecer la acumulación en tejido adiposo.",
+                                "La biotransformación ocurre exclusivamente en los hepatocitos sin participación de enzimas pulmonares, renales o intestinales."
+                            ],
+                      "c":  1,
+                      "ojo":  "Pregunta de práctica redactada a partir del material de cátedra."
+                  },
+                  {
+                      "id":  "tox-004",
+                      "m":  "tox",
+                      "t":  "Toxicodinámica: Mecanismos de Acción Tóxica",
+                      "k":  "mc",
+                      "q":  "El herbicida paraquat produce fibrosis pulmonar grave y selectiva tras su ingestión debido a que:",
+                      "a":  "Se acumula específicamente en los neumocitos utilizando sistemas de transporte activo de poliaminas endógenas y genera radicales libres mediante ciclos redox.",
+                      "w":  "El paraquat es un ejemplo clásico de toxicidad selectiva por translocación: su estructura diamónica es reconocida por los transportadores de poliaminas del epitelio alveolar, concentrándose en el pulmón donde sufre ciclos de óxido-reducción dependientes de NADPH que generan anión superóxido y peroxidación lipídica.",
+                      "src":  "Preguntas de práctica · Clase Mecanismos de Acción Toxicología (v40)",
+                      "o":  [
+                                "Se acumula específicamente en los neumocitos utilizando sistemas de transporte activo de poliaminas endógenas y genera radicales libres mediante ciclos redox.",
+                                "Inhibe de manera irreversible la acetilcolinesterasa en las terminaciones vagales bronquiales.",
+                                "Se une con alta afinidad al hierro ferroso de la hemoglobina desplazando el oxígeno alveolar.",
+                                "Alquiliza el ADN de las células madre hematopoyéticas produciendo aplasia medular."
+                            ],
+                      "c":  0,
+                      "ojo":  "Pregunta de práctica redactada a partir de la clase de toxicodinámica."
+                  },
+                  {
+                      "id":  "tox-005",
+                      "m":  "tox",
+                      "t":  "Tratamiento General de las Intoxicaciones y Antidotismo",
+                      "k":  "mc",
+                      "q":  "Ante un paciente adulto que ingresa consciente a la guardia 45 minutos después de haber ingerido un agente cáustico alcalino fuerte (hidróxido de sodio), ¿qué conducta está formalmente CONTRAINDICADA?",
+                      "a":  "Inducir el vómito o realizar lavado gástrico por sonda.",
+                      "w":  "En la ingestión de cáusticos (ácidos o álcalis fuertes) tanto la emesis provocada como el lavado gástrico están absolutamente contraindicados porque reexponen la mucosa esofágica al agente corrosivo y conllevan alto riesgo de perforación esofágica o gástrica y broncoaspiración.",
+                      "src":  "Preguntas de práctica · Guía Tratamiento de Intoxicaciones (v40)",
+                      "o":  [
+                                "Evaluar y asegurar la permeabilidad de la vía aérea y estabilidad hemodinámica.",
+                                "Inducir el vómito o realizar lavado gástrico por sonda.",
+                                "Realizar evaluación endoscópica digestiva alta temprana para estadificar lesiones mucosas.",
+                                "Mantener hidratación parenteral y analgesia."
+                            ],
+                      "c":  1,
+                      "ojo":  "Pregunta de práctica redactada a partir del cuadro de tratamientos de la cátedra."
+                  },
+                  {
+                      "id":  "tox-006",
+                      "m":  "tox",
+                      "t":  "Tratamiento General de las Intoxicaciones y Antidotismo",
+                      "k":  "mc",
+                      "q":  "¿Cuál de las siguientes parejas «intoxicación aguda — antídoto específico» es INCORRECTA?",
+                      "a":  "Metahemoglobinemia — Naloxona.",
+                      "w":  "El antídoto de elección para la metahemoglobinemia tóxica (por nitritos, anilinas o dapsona) es el azul de metileno (que actúa como cofactor de la NADPH-metahemoglobina reductasa para reducir el Fe³⁺ a Fe²⁺). La naloxona es el antagonista competitivo específico de los receptores opioides.",
+                      "src":  "Preguntas de práctica · Guía Tratamiento de Intoxicaciones (v40)",
+                      "o":  [
+                                "Paracetamol — N-acetilcisteína (NAC).",
+                                "Benzodiacepinas — Flumazenil.",
+                                "Insecticidas organofosforados — Atropina y pralidoxima.",
+                                "Metahemoglobinemia — Naloxona."
+                            ],
+                      "c":  3,
+                      "ojo":  "Pregunta de práctica redactada a partir del cuadro de antidotismo."
+                  },
+                  {
+                      "id":  "tox-007",
+                      "m":  "tox",
+                      "t":  "Síndromes Tóxicos Medicamentosos (Colinérgico, Anticolinérgico, Serotoninérgico y Neuroléptico)",
+                      "k":  "mc",
+                      "q":  "Un paciente de 37 años ingresa a guardia con fiebre alta, piel seca y enrojecida, mucosas muy secas, pupilas midriáticas bilaterales poco reactivas, taquicardia, retención urinaria, abolición de ruidos hidroaéreos y delirio agitado. ¿A qué toxíndrome corresponde este cuadro y qué antídoto se reserva para casos graves con compromiso central o arrítmico?",
+                      "a":  "Síndrome anticolinérgico — Fisostigmina.",
+                      "w":  "La combinación de midriasis, sequedad de piel y mucosas («seco como un hueso, rojo como una remolacha, caliente como una liebre, ciego como un murciélago, loco como un sombrerero»), taquicardia e íleo define el síndrome anticolinérgico. La fisostigmina es un inhibidor reversible de la acetilcolinesterasa capaz de atravesar la barrera hematoencefálica (amina terciaria) para revertir manifestaciones anticolinérgicas graves.",
+                      "src":  "Preguntas de práctica · Autoevaluación Toxicología (v40)",
+                      "o":  [
+                                "Síndrome colinérgico — Atropina.",
+                                "Síndrome anticolinérgico — Fisostigmina.",
+                                "Síndrome neuroléptico maligno — Dantroleno.",
+                                "Síndrome serotoninérgico — Ciproheptadina."
+                            ],
+                      "c":  1,
+                      "ojo":  "Pregunta de práctica basada en los casos clínicos de la guía de autoevaluación."
+                  },
+                  {
+                      "id":  "tox-008",
+                      "m":  "tox",
+                      "t":  "Toxicología de Analgésicos y Psicofármacos (Paracetamol, AINE, Benzodiacepinas y Barbitúricos)",
+                      "k":  "mc",
+                      "q":  "En una sobredosis aguda de paracetamol, ¿cuál es el mecanismo bioquímico responsable de la necrosis hepática?",
+                      "a":  "Saturación de la glucuronidación y sulfatación con aumento de la oxidación por CYP2E1 hacia NAPQI, que agota el glutatión intracelular y se une covalentemente a macromoléculas hepáticas.",
+                      "w":  "Cuando se superan las reservas de glutatión (GSH) hepático, el metabolito electrofílico reactivo N-acetil-p-benzoquinona imina (NAPQI), formado por CYP2E1, reacciona con grupos sulfhidrilo de proteínas mitocondriales y celulares induciendo estrés oxidativo y necrosis centrolobulillar.",
+                      "src":  "Preguntas de práctica · Clase Paracetamol Toxicología (v40)",
+                      "o":  [
+                                "Inhibición irreversible de la ciclooxigenasa-1 plaquetaria con hemorragia sinusoidal.",
+                                "Saturación de la glucuronidación y sulfatación con aumento de la oxidación por CYP2E1 hacia NAPQI, que agota el glutatión intracelular y se une covalentemente a macromoléculas hepáticas.",
+                                "Bloqueo de los canales de sodio dependientes de voltaje en la membrana del hepatocito.",
+                                "Acumulación de ácido fórmico por inhibición de la aldehído deshidrogenasa."
+                            ],
+                      "c":  1,
+                      "ojo":  "Pregunta de práctica redactada a partir de la presentación de paracetamol."
+                  },
+                  {
+                      "id":  "tox-009",
+                      "m":  "tox",
+                      "t":  "Toxicología de Analgésicos y Psicofármacos (Paracetamol, AINE, Benzodiacepinas y Barbitúricos)",
+                      "k":  "mc",
+                      "q":  "¿Por qué la alcalinización de la orina mediante infusión intravenosa de bicarbonato de sodio resulta eficaz para acelerar la eliminación renal en una intoxicación por fenobarbital o salicilatos, pero NO en una por benzodiacepinas?",
+                      "a":  "Porque el fenobarbital y los salicilatos son ácidos débiles que en orina alcalina se ionizan (atrapamiento iónico), reduciendo su reabsorción tubular pasiva.",
+                      "w":  "El atrapamiento iónico en luz tubular requiere que el tóxico sea un electrolito débil con excreción renal significativa de fármaco activo: al alcalinizar la orina (pH 7,5–8,0), ácidos débiles como el fenobarbital (pKa ~7,2) o el ácido salicílico (pKa ~3,0) predominan en su forma aniónica hidrosoluble no reabsorbible.",
+                      "src":  "Preguntas de práctica · Parciales Toxicología (v40)",
+                      "o":  [
+                                "Porque el fenobarbital y los salicilatos son ácidos débiles que en orina alcalina se ionizan (atrapamiento iónico), reduciendo su reabsorción tubular pasiva.",
+                                "Porque el bicarbonato de sodio induce directamente las enzimas CYP3A4 hepáticas.",
+                                "Porque las benzodiacepinas se eliminan en un 95 % sin metabolizar por filtración glomerular.",
+                                "Porque la alcalinización urinaria precipita las benzodiacepinas en los túbulos colectores."
+                            ],
+                      "c":  0,
+                      "ojo":  "Pregunta de práctica redactada a partir de los parciales de la cátedra."
+                  },
+                  {
+                      "id":  "tox-010",
+                      "m":  "tox",
+                      "t":  "Plaguicidas: Organofosforados, Carbamatos, Organoclorados y Herbicidas",
+                      "k":  "mc",
+                      "q":  "¿Cuál es la diferencia fundamental en el mecanismo de acción sobre la acetilcolinesterasa entre los insecticidas organofosforados y los carbamatos?",
+                      "a":  "Los organofosforados fosforilan de manera irreversible la acetilcolinesterasa (pudiendo sufrir envejecimiento enzimático e inducir neuropatía retardada por inhibición de NTE), mientras que los carbamatos la carbamilan de forma reversible.",
+                      "w":  "Los organofosforados forman un enlace covalente estable con el residuo de serina del sitio activo de la acetilcolinesterasa (inhibición irreversible que puede perder un grupo alquilo y «envejecer», volviéndose refractaria a oximas) y algunos inhiben la esterasa neuropática (NTE). Los carbamatos producen carbamilación reversible con recuperación espontánea en horas.",
+                      "src":  "Preguntas de práctica · Parciales y Finales Toxicología (v40)",
+                      "o":  [
+                                "Los carbamatos bloquean los receptores muscarínicos mientras que los organofosforados los estimulan directamente.",
+                                "Los organofosforados fosforilan de manera irreversible la acetilcolinesterasa (pudiendo sufrir envejecimiento enzimático e inducir neuropatía retardada por inhibición de NTE), mientras que los carbamatos la carbamilan de forma reversible.",
+                                "Los carbamatos requieren bioactivación hepática obligatoria y los organofosforados se excretan sin metabolizar.",
+                                "Los organofosforados solo inhiben la pseudocolinesterasa plasmática y nunca la eritrocitaria."
+                            ],
+                      "c":  1,
+                      "ojo":  "Pregunta de práctica redactada a partir de los exámenes de la cátedra."
+                  },
+                  {
+                      "id":  "tox-011",
+                      "m":  "tox",
+                      "t":  "Plaguicidas: Organofosforados, Carbamatos, Organoclorados y Herbicidas",
+                      "k":  "vf",
+                      "q":  "Los insecticidas organoclorados (como el DDT y el endosulfán) son compuestos altamente hidrosolubles que se eliminan rápidamente por orina sin acumularse en el tejido adiposo ni persistir en las cadenas tróficas.",
+                      "a":  "F",
+                      "w":  "Falso. Los organoclorados se caracterizan por su elevada liposolubilidad, gran estabilidad química y lenta degradación ambiental, lo que provoca bioacumulación en tejido adiposo y biomagnificación a lo largo de la cadena alimentaria.",
+                      "src":  "Preguntas de práctica · Resumen Plaguicidas Toxicología (v40)",
+                      "c":  false,
+                      "ojo":  "Pregunta de práctica redactada a partir del resumen de plaguicidas."
+                  },
+                  {
+                      "id":  "tox-012",
+                      "m":  "tox",
+                      "t":  "Toxicología de Metales Pesados y Quelantes",
+                      "k":  "mc",
+                      "q":  "En la intoxicación crónica por plomo (saturnismo), ¿cuál es el mecanismo hematológico característico y qué hallazgo de laboratorio se observa en sangre periférica?",
+                      "a":  "Inhibición de las enzimas ALA-deshidratasa y ferroquelatasa en la síntesis del hemo, causando anemia microcítica hipocrómica con punteado basófilo en eritrocitos.",
+                      "w":  "El plomo inhibe la ácido delta-aminolevulínico deshidratasa (ALA-D) y la ferroquelatasa (impidiendo la incorporación de Fe²⁺ a la protoporfirina IX), además de inhibir la pirimidina-5\u0027-nucleotidasa eritrocitaria, lo que genera acumulación de ARN ribosómico visible como punteado basófilo y anemia.",
+                      "src":  "Preguntas de práctica · Clase Metales Toxicología (v40)",
+                      "o":  [
+                                "Inhibición de las enzimas ALA-deshidratasa y ferroquelatasa en la síntesis del hemo, causando anemia microcítica hipocrómica con punteado basófilo en eritrocitos.",
+                                "Destrucción autoinmune de plaquetas por anticuerpos anti-GPIIb/IIIa.",
+                                "Inhibición de la vitamina K epóxido reductasa con prolongación aislada del tiempo de protrombina.",
+                                "Metahemoglobinemia severa por oxidación directa del hierro del grupo hemo."
+                            ],
+                      "c":  0,
+                      "ojo":  "Pregunta de práctica redactada a partir de la clase de toxicología de metales."
+                  },
+                  {
+                      "id":  "tox-013",
+                      "m":  "tox",
+                      "t":  "Toxicología de Metales Pesados y Quelantes",
+                      "k":  "mc",
+                      "q":  "¿Por qué las formas orgánicas alquiladas del mercurio (metilmercurio) y del plomo (tetraetilo de plomo) presentan mayor neurotoxicidad central que sus sales inorgánicas?",
+                      "a":  "Porque su mayor liposolubilidad les permite atravesar fácilmente la barrera hematoencefálica y las membranas neuronales.",
+                      "w":  "La alquilación (como la metilación bacteriana del mercurio en sedimentos acuáticos) incrementa la liposolubilidad del metal, facilitando su absorción digestiva (\u003e90 %) y el pasaje a través de la barrera hematoencefálica y placentaria.",
+                      "src":  "Preguntas de práctica · Parcial Toxicología (v40)",
+                      "o":  [
+                                "Porque su mayor liposolubilidad les permite atravesar fácilmente la barrera hematoencefálica y las membranas neuronales.",
+                                "Porque se eliminan exclusivamente por vía pulmonar sin pasar por el hígado.",
+                                "Porque son completamente insolubles en lípidos y quedan atrapadas en el líquido cefalorraquídeo.",
+                                "Porque activan directamente los receptores nicotínicos musculares."
+                            ],
+                      "c":  0,
+                      "ojo":  "Pregunta de práctica redactada a partir de los parciales de la cátedra."
+                  },
+                  {
+                      "id":  "tox-014",
+                      "m":  "tox",
+                      "t":  "Gases Tóxicos y Solventes Orgánicos",
+                      "k":  "mc",
+                      "q":  "Respecto a la toxicidad de los solventes aromáticos benceno, tolueno y xileno, señale la opción correcta:",
+                      "a":  "El principal órgano blanco de la toxicidad crónica del benceno es la médula ósea (aplasia medular y leucemia), mientras que tolueno y xileno son predominantemente depresores del SNC y neurotóxicos.",
+                      "w":  "El benceno es metabolizado por CYP2E1 a epóxido de benceno, fenol, hidroquinona y benzoquinona, generando mielotoxicidad y carcinogénesis hematológica (IARC Grupo 1; biomarcador ácido trans,trans-mucónico). En cambio, el grupo metilo del tolueno y xileno permite su oxidación a ácido benzoico/hipúrico y metilhipúrico respectivamente, careciendo de efecto mielotóxico.",
+                      "src":  "Preguntas de práctica · Parcial Toxicología (v40)",
+                      "o":  [
+                                "El principal órgano blanco de la toxicidad crónica del benceno es la médula ósea (aplasia medular y leucemia), mientras que tolueno y xileno son predominantemente depresores del SNC y neurotóxicos.",
+                                "El tolueno y el xileno tienen concentraciones máximas permisibles (CMP) más bajas que el benceno debido a su mayor potencial leucemógeno.",
+                                "El benceno se excreta en un 90 % como ácido hipúrico sin metabolizarse por el citocromo P450.",
+                                "La vía de absorción menos relevante para los solventes volátiles en el ámbito laboral es la inhalatoria."
+                            ],
+                      "c":  0,
+                      "ojo":  "Pregunta de práctica redactada a partir de los exámenes de la cátedra."
+                  },
+                  {
+                      "id":  "tox-015",
+                      "m":  "tox",
+                      "t":  "Gases Tóxicos y Solventes Orgánicos",
+                      "k":  "mc",
+                      "q":  "¿Cuál es el mecanismo por el cual el monóxido de carbono (CO) provoca hipoxia tisular grave?",
+                      "a":  "Se une a la hemoglobina con afinidad ~210–240 veces mayor que el O₂ formando carboxihemoglobina y desplaza hacia la izquierda la curva de disociación de la oxihemoglobina, dificultando la liberación de O₂ en los tejidos.",
+                      "w":  "El CO compite con el O₂ por los sitios de unión del grupo hemo de la hemoglobina (formando COHb) y además aumenta la afinidad de los restantes sitios hemo por el O₂ (desviación a la izquierda de la curva de disociación), impidiendo su descarga capilar hacia miocardio y cerebro.",
+                      "src":  "Preguntas de práctica · Clase Gases Toxicología (v40)",
+                      "o":  [
+                                "Inhibe irreversiblemente el complejo IV (citocromo c oxidasa) de la cadena respiratoria mitocondrial.",
+                                "Se une a la hemoglobina con afinidad ~210–240 veces mayor que el O₂ formando carboxihemoglobina y desplaza hacia la izquierda la curva de disociación de la oxihemoglobina, dificultando la liberación de O₂ en los tejidos.",
+                                "Oxida el hierro de la hemoglobina de estado ferroso (Fe²⁺) a férrico (Fe³⁺) formando metahemoglobina.",
+                                "Desplaza físicamente el oxígeno atmosférico sin unirse a ninguna proteína transportadora."
+                            ],
+                      "c":  1,
+                      "ojo":  "Pregunta de práctica redactada a partir del material de cátedra."
+                  },
+                  {
+                      "id":  "tox-016",
+                      "m":  "tox",
+                      "t":  "Carcinogénesis Química, Teratología y Toxicología Laboral",
+                      "k":  "mc",
+                      "q":  "En toxicología laboral (Resolución SRT 295/03), una jornada laboral de 8 horas presenta una exposición ambiental a un solvente con CMP = 100 ppm, CMP-CPT = 150 ppm y CMP-C = 160 ppm. Durante 10 minutos un operario queda expuesto a un pico puntual de 175 ppm, aunque el promedio ponderado de las 8 horas resulta de 85 ppm. ¿Se cumple la normativa de higiene laboral?",
+                      "a":  "No, porque se superó el valor techo CMP-C (160 ppm), el cual no debe sobrepasarse en ningún momento de la jornada.",
+                      "w":  "El valor techo (CMP-C) representa la concentración máxima que nunca debe ser excedida ni siquiera instantáneamente durante la exposición laboral, independientemente de que el promedio ponderado de 8 horas (CMP) o el límite de corta exposición (CMP-CPT, hasta 15 min máx. 4 veces/día) parezcan cumplirse.",
+                      "src":  "Preguntas de práctica · Parcial Toxicología Laboral (v40)",
+                      "o":  [
+                                "Sí, porque el promedio ponderado de las 8 horas (85 ppm) es inferior al CMP de 100 ppm.",
+                                "No, porque se superó el valor techo CMP-C (160 ppm), el cual no debe sobrepasarse en ningún momento de la jornada.",
+                                "Sí, porque la exposición duró menos de los 15 minutos admitidos para el CMP-CPT.",
+                                "No, únicamente porque el CMP-CPT exige un promedio horario inferior a 50 ppm."
+                            ],
+                      "c":  1,
+                      "ojo":  "Pregunta de práctica basada en el ejercicio gráfico de CMP/CMP-CPT/CMP-C de los parciales."
+                  },
+                  {
+                      "id":  "tox-017",
+                      "m":  "tox",
+                      "t":  "Carcinogénesis Química, Teratología y Toxicología Laboral",
+                      "k":  "mc",
+                      "q":  "¿Qué diferencia existe entre vigilancia ambiental y vigilancia biológica (Índices Biológicos de Exposición, IBE) en toxicología laboral?",
+                      "a":  "La vigilancia ambiental mide la concentración del xenobiótico en el aire del puesto de trabajo (exposición externa), mientras que los IBE evalúan la dosis interna o su efecto bioquímico en muestras biológicas del trabajador (sangre, orina, aire espirado).",
+                      "w":  "La vigilancia ambiental estima la exposición externa (CMP), pero no contempla diferencias individuales de ventilación, absorción cutánea o uso efectivo de protección personal; los IBE complementan ese control midiendo en el trabajador el tóxico, sus metabolitos (ej. ácido hipúrico) o un efecto bioquímico precoz (ej. actividad de colinesterasa eritrocitaria).",
+                      "src":  "Preguntas de práctica · Resumen Toxicología Laboral (v40)",
+                      "o":  [
+                                "La vigilancia ambiental mide la concentración del xenobiótico en el aire del puesto de trabajo (exposición externa), mientras que los IBE evalúan la dosis interna o su efecto bioquímico en muestras biológicas del trabajador (sangre, orina, aire espirado).",
+                                "Los IBE miden únicamente la temperatura y humedad del establecimiento industrial.",
+                                "La vigilancia biológica reemplaza por completo la necesidad de controlar los niveles ambientales en planta.",
+                                "Los IBE se determinan exclusivamente mediante biopsia hepática."
+                            ],
+                      "c":  0,
+                      "ojo":  "Pregunta de práctica redactada a partir del material de toxicología laboral."
+                  },
+                  {
+                      "id":  "tox-018",
+                      "m":  "tox",
+                      "t":  "Carcinogénesis Química, Teratología y Toxicología Laboral",
+                      "k":  "des",
+                      "q":  "Explique las tres etapas del proceso de carcinogénesis química (iniciación, promoción y progresión) y mencione qué criterios utiliza la IARC para clasificar los agentes carcinógenos (Grupos 1, 2A, 2B y 3).",
+                      "a":  "La carcinogénesis química es un proceso multietapa mediante el cual una célula normal adquiere fenotipo maligno:\n1. Iniciación: un agente genotóxico (o su metabolito electrofílico bioactivado) produce una mutación irreversible en el ADN celular (afectando protooncogenes como ras o genes supresores de tumores como p53). Es un evento rápido, irreversible y con efecto acumulativo.\n2. Promoción: sustancias promotoras (no necesariamente genotóxicas) estimulan la proliferación y expansión clonal selectiva de las células iniciadas formando lesiones preneoplásicas. Esta etapa es inicialmente reversible si cesa la exposición al promotor.\n3. Progresión: acumulación de nuevas alteraciones cromosómicas e inestabilidad genómica que confieren autonomía de crecimiento, angiogénesis, capacidad de invasión local y metástasis.\n\nClasificación de la IARC (según grado de evidencia científica en humanos y animales):\n• Grupo 1: carcinógeno confirmado para el ser humano (suficiente evidencia epidemiológica; ej. benceno, formaldehído, aflatoxinas).\n• Grupo 2A: probablemente carcinógeno en humanos (evidencia limitada en humanos y suficiente en animales; ej. cisplatino, BPC).\n• Grupo 2B: posiblemente carcinógeno en humanos (evidencia limitada en humanos e insuficiente en animales; ej. DDT, metilmercurio).\n• Grupo 3: no clasificable respecto a su carcinogenicidad en humanos.",
+                      "w":  "Se evalúa la secuencia biológica de la carcinogénesis multietapa y el significado regulatorio de las categorías de la IARC.",
+                      "src":  "Preguntas de práctica · Clase Carcinógenos Toxicología (v40)",
+                      "ojo":  "Consigna a desarrollar de práctica redactada según la clase de carcinogénesis."
+                  }
+              ],
+    "teoria":  [
+                   {
+                       "t":  "Generalidades de Toxicología y Relación Dosis-Respuesta",
+                       "tit":  "Generalidades de Toxicología y Relación Dosis-Respuesta",
+                       "p":  [
+                                 "La toxicología estudia las interacciones nocivas entre sustancias químicas o agentes físicos y los organismos vivos, evaluando mecanismos de daño, sintomatología, diagnóstico, tratamiento y prevención. Se distingue entre agente tóxico (sustancia química o física capaz de causar efecto biológico adverso), toxina (sustancia tóxica de origen biológico, generalmente proteica, como las toxinas botulínica o tetánica) y veneno (tóxico o toxina que provoca enfermedad grave o muerte en forma inmediata o a dosis muy bajas).",
+                                 "• Parámetros de la curva dosis-respuesta:\n  - Dosis umbral: mínima dosis por encima de la cual comienza a manifestarse un efecto tóxico detectable.\n  - DE50 (Dosis Efectiva 50): dosis que produce el efecto terapéutico o deseado en el 50 % de la población.\n  - DT50 (Dosis Tóxica 50) y DL50 (Dosis Letal 50): dosis que provocan toxicidad o mortalidad en el 50 % de los individuos expuestos (CL50 cuando se expresa como concentración ambiental).\n  - NOAEL y LOAEL: máximo nivel sin efecto adverso observable y mínimo nivel con efecto adverso observable, respectivamente.\n  - Índice Terapéutico (IT = DL50 / DE50) y Margen de Seguridad (MOS = DL01 / DE99): cuanto mayores sean, más seguro es el fármaco; un MOS \u003c 1 indica superposición entre dosis terapéutica alta y dosis letal baja."
+                             ]
+                   },
+                   {
+                       "t":  "Toxicocinética y Biotransformación de Xenobióticos",
+                       "tit":  "Toxicocinética y Biotransformación de Xenobióticos",
+                       "p":  [
+                                 "La toxicocinética describe el tránsito del tóxico en el organismo (absorción, distribución, biotransformación y excreción) determinando la concentración alcanzada en el órgano blanco.",
+                                 "• Absorción y distribución: la vía inhalatoria es la más rápida en exposiciones laborales/ambientales por la extensa superficie alveolar y alta vascularización; en el tracto gastrointestinal los ácidos débiles se absorben mejor en estómago (forma no ionizada) y las bases débiles en intestino. La distribución depende de la liposolubilidad, flujo sanguíneo, unión a proteínas plasmáticas (albúmina) y sitios de depósito o inmovilización (tejido adiposo para organoclorados, hueso para plomo y flúor, riñón/hígado para cadmio mediante metalotioneínas).\n• Biotransformación hepática y extrahepática:\n  - Reacciones de Fase I (funcionalización): oxidación (citocromo P450), reducción e hidrólisis; introducen o exponen grupos polares (-OH, -NH2, -COOH). Pueden desactivar el tóxico o generar bioactivación (ej. paracetamol a NAPQI hepatotóxico; malatión a malaoxón; metanol a formaldehído y ácido fórmico).\n  - Reacciones de Fase II (conjugación): unión covalente con ácido glucurónico, glutatión (GSH), sulfato, glicina o grupos acetilo, aumentando la hidrosolubilidad para facilitar la excreción renal o biliar."
+                             ]
+                   },
+                   {
+                       "t":  "Toxicodinámica: Mecanismos de Acción Tóxica",
+                       "tit":  "Toxicodinámica: Mecanismos de Acción Tóxica",
+                       "p":  [
+                                 "La toxicodinámica analiza la lesión bioquímica inicial originada por la interacción del tóxico con dianas moleculares del sistema vivo.",
+                                 "• Acción global vs. selectiva: los tóxicos de acción global (ácidos y álcalis fuertes) producen necrosis tisular inespecífica en el sitio de contacto. La toxicidad selectiva afecta células específicas por acumulación preferencial (ej. paraquat en pulmón vía transportadores de poliaminas) o diferencias metabólicas entre especies (ej. malatión, hidrolizado rápidamente en mamíferos pero bioactivado a malaoxón en insectos).\n• Principales mecanismos celulares:\n  1. Alteración de membranas biológicas: solventes orgánicos (desorganizan bicapa lipídica), DDT (prolonga apertura de canales de Na⁺ neuronales generando hiperexcitabilidad), etanol (efecto bifásico sobre fluidez).\n  2. Generación de hipoxia: asfixiantes físicos (gases inertes como propano o CO₂ que desplazan O₂) y bioquímicos (monóxido de carbono forma carboxihemoglobina desplazando O₂ y desviando a izquierda la curva de disociación; nitritos/anilinas inducen metahemoglobinemia; cianuro inhibe la citocromo c oxidasa mitocondrial).\n  3. Inhibición enzimática: organofosforados y carbamatos inhiben la acetilcolinesterasa; plomo inhibe la ALA-deshidratasa y ferroquelatasa en la síntesis del grupo hemo.\n  4. Generación de intermediarios reactivos y estrés oxidativo: radicales libres que inducen peroxidación lipídica y daño al ADN."
+                             ]
+                   },
+                   {
+                       "t":  "Tratamiento General de las Intoxicaciones y Antidotismo",
+                       "tit":  "Tratamiento General de las Intoxicaciones y Antidotismo",
+                       "p":  [
+                                 "El abordaje del paciente intoxicado sigue una secuencia jerárquica: estabilización de funciones vitales (ABC: vía aérea, ventilación, circulación), prevención de la absorción, administración de antídotos y aceleración de la eliminación.",
+                                 "• Descontaminación y prevención de absorción:\n  - Cutánea/ocular: retiro de ropa contaminada y lavado abundante con agua (nunca neutralización química exotérmica sobre tejidos).\n  - Digestiva: lavado gástrico (en decúbito lateral izquierdo, útil dentro de las primeras horas; contraindicado en ingestión de cáusticos por riesgo de perforación esofágica, hidrocarburos volátiles por neumonitis aspirativa y pacientes inconscientes sin intubación previa). Carbón activado (50 g en 250 mL de agua) adsorbe múltiples fármacos y toxinas en luz intestinal (ineficaz en metales, alcoholes, cáusticos e hidrocarburos). Irrigación intestinal total con polietilenglicol (PEG) para hierro, liberación prolongada o transportadores ocultos.\n• Antídotos específicos clave: N-acetilcisteína (paracetamol, repone GSH), atropina + pralidoxima/obidoxima (organofosforados), fisostigmina (síndrome anticolinérgico grave), flumazenil (benzodiacepinas, con precaución por riesgo convulsivo en coingesta de tricíclicos), oxígeno normobárico/hiperbárico (monóxido de carbono), hidroxocobalamina o nitrito/tiosulfato de sodio (cianuro), azul de metileno (metahemoglobinemia), quelantes como EDTA cálcico disódico, BAL/dimercaprol, DMSA o D-penicilamina (metales pesados).\n• Métodos de eliminación: alcalinización urinaria con bicarbonato de sodio (aumenta excreción de ácidos débiles como salicilatos y fenobarbital por atrapamiento iónico) y hemodiálisis (útil en tóxicos de bajo peso molecular, bajo volumen de distribución y baja unión proteica: metanol, etilenglicol, litio, salicilatos)."
+                             ]
+                   },
+                   {
+                       "t":  "Síndromes Tóxicos Medicamentosos (Colinérgico, Anticolinérgico, Serotoninérgico y Neuroléptico)",
+                       "tit":  "Síndromes Tóxicos Medicamentosos (Colinérgico, Anticolinérgico, Serotoninérgico y Neuroléptico)",
+                       "p":  [
+                                 "El reconocimiento de toxíndromes permite orientar el diagnóstico clínico de urgencia antes de contar con determinaciones analíticas.",
+                                 "• Síndrome colinérgico: causado por inhibidores de acetilcolinesterasa (organofosforados, carbamatos, fisostigmina) o agonistas muscarínicos. Cursa con signos muscarínicos (miosis puntiforme, broncorrea, broncoespasmo, sialorrea, lagrimeo, diaforesis, bradicardia, diarrea/emesis: nemotecnia SLUDGE/DUMBELS), nicotínicos (fasciculaciones, debilidad muscular, parálisis diafragmática) y centrales (confusión, convulsiones, coma).\n• Síndrome anticolinérgico: causado por atropina, escopolamina, antihistamínicos H1 de primera generación, antidepresivos tricíclicos y plantas solanáceas (Datura). Se caracteriza por midriasis arreactiva, piel y mucosas secas y calientes, rubor facial, hipertermia, taquicardia, íleo paralítico, retención urinaria y delirio agitado.\n• Síndrome serotoninérgico: por exceso de serotonina sináptica (ISRS, IMAO, tramadol, linezolid, triptanes). Presenta tríada de hiperactividad neuromuscular (clonus inducible/espontáneo, hiperreflexia, mioclonías), hiperactividad autonómica (hipertermia, diaforesis, taquicardia) y alteración del estado mental.\n• Síndrome neuroléptico maligno (SNM): reacción idiosincrásica por bloqueo dopaminérgico D2 (antipsicóticos típicos/atípicos); cursa con rigidez muscular intensa «en tubo de plomo», hipertermia severa, inestabilidad autonómica, rabdomiólisis y elevación marcada de CPK."
+                             ]
+                   },
+                   {
+                       "t":  "Toxicología de Analgésicos y Psicofármacos (Paracetamol, AINE, Benzodiacepinas y Barbitúricos)",
+                       "tit":  "Toxicología de Analgésicos y Psicofármacos (Paracetamol, AINE, Benzodiacepinas y Barbitúricos)",
+                       "p":  [
+                                 "Los medicamentos constituyen una de las causas más frecuentes de intoxicación aguda intencional o accidental.",
+                                 "• Paracetamol (acetaminofén): a dosis terapéuticas se conjuga mayoritariamente con glucurónido y sulfato, y una fracción menor (~5–10 %) es oxidada por CYP2E1 a N-acetil-p-benzoquinona imina (NAPQI), inactivada por el glutatión (GSH). En sobredosis (\u003e150 mg/kg en adultos) se saturan las vías de conjugación y se agota el GSH hepático, provocando necrosis hepatocelular centrolobulillar. El nomograma de Rumack-Matthew guía la administración de N-acetilcisteína (NAC).\n• AINE y Salicilatos: los AINE inhiben COX generando gastritis erosiva, hemorragia digestiva e insuficiencia renal prerrenal. La intoxicación aguda por ácido acetilsalicílico (salicilismo) produce inicialmente alcalosis respiratoria (estimulación directa del centro respiratorio bulbar) seguida de acidosis metabólica con brecha aniónica aumentada, hipertermia, acúfenos y edema pulmonar.\n• Benzodiacepinas vs. Barbitúricos: ambos potencian la neurotransmisión inhibitoria mediada por receptores GABA-A, pero las benzodiacepinas aumentan la frecuencia de apertura del canal de Cl⁻ (techo farmacológico, depresión respiratoria leve salvo asociación con etanol/opioides), mientras que los barbitúricos prolongan el tiempo de apertura y a altas dosis activan directamente el canal, provocando coma profundo, hipotermia, hipotensión y paro respiratorio."
+                             ]
+                   },
+                   {
+                       "t":  "Plaguicidas: Organofosforados, Carbamatos, Organoclorados y Herbicidas",
+                       "tit":  "Plaguicidas: Organofosforados, Carbamatos, Organoclorados y Herbicidas",
+                       "p":  [
+                                 "Los plaguicidas representan un problema relevante de toxicología laboral, ambiental y alimentaria.",
+                                 "• Organofosforados (malatión, paratión, clorpirifós): fosforilan de manera irreversible el sitio esterásico de la acetilcolinesterasa (AChE). Si no se administran oximas (pralidoxima) precozmente, ocurre el fenómeno de «envejecimiento» enzimático (desalquilación del complejo enzima-fosfato) que impide la reactivación. Algunos organofosforados inhiben además la esterasa neuropática (NTE), causando neuropatía retardada a las 2–4 semanas.\n• Carbamatos (carbarilo, aldicarb, propoxur): carbamilan la AChE de forma reversible (hidrólisis espontánea en horas), generando un síndrome colinérgico similar pero generalmente más breve y sin neuropatía retardada.\n• Organoclorados (DDT, lindano, endosulfán, aldrín): compuestos muy liposolubles, persistentes en el ambiente y bioacumulables en tejido adiposo. Retardan el cierre de canales de Na⁺ (DDT) o antagonizan receptores GABA-A (ciclodienos, lindano), produciendo hiperexcitabilidad neuromuscular, temblores y convulsiones.\n• Piretroides y Herbicidas (Paraquat): los piretroides prolongan la corriente de Na⁺ con baja toxicidad en mamíferos (parestesias faciales). El paraquat (bipiridilo) se concentra activamente en neumocitos tipo I y II generando radicales superóxido (ciclo redox) y fibrosis pulmonar progresiva irreversible; la oxigenoterapia en altas concentraciones agrava el daño oxidativo."
+                             ]
+                   },
+                   {
+                       "t":  "Toxicología de Metales Pesados y Quelantes",
+                       "tit":  "Toxicología de Metales Pesados y Quelantes",
+                       "p":  [
+                                 "Los metales pesados tóxicos (plomo, mercurio, arsénico, cadmio) no son biodegradables, poseen afinidad por grupos sulfhidrilo (-SH), amino y carboxilo de enzimas y proteínas, y se acumulan en tejidos específicos.",
+                                 "• Plomo (saturnismo): ingresa por inhalación o ingestión, circula unido a eritrocitos y se deposita en hueso (vida media \u003e20 años). Inhibe las enzimas ALA-deshidratasa y ferroquelatasa de la síntesis del hemo, provocando anemia microcítica hipocrómica con punteado basófilo y acumulación de ácido delta-aminolevulínico (ALA) y protoporfirina eritrocitaria. Causa neuropatía motora periférica («mano péndula»), encefalopatía (especialmente en niños), cólico saturnino, ribete gingival de Burton y nefropatía.\n• Mercurio: el mercurio elemental (Hg⁰) volatilizado se absorbe por vía inhalatoria y atraviesa la barrera hematoencefálica causando temblor intencional y eretismo mercurial; las sales inorgánicas (Hg²⁺) producen necrosis tubular renal; el metilmercurio orgánico (biometilación acuática, biomagnificación en peces) es altamente neurotóxico y teratogénico (enfermedad de Minamata).\n• Arsénico y Cadmio: el As(III) bloquea enzimas con grupos tiol (piruvato deshidrogenasa) y el As(V) desacopla la fosforilación oxidativa sustituyendo al fosfato; la exposición crónica en agua de bebida causa hidroarsenicismo crónico regional endémico (HACRE: hiperqueratosis palmoplantar, melanodermia y cáncer de piel/pulmón/vejiga). El cadmio se acumula en corteza renal (vida media ~30 años) causando proteinuria tubular y osteomalacia.\n• Quelantes: moléculas polidentadas que forman complejos hidrosolubles estables y atóxicos excretables por orina (EDTA cálcico disódico, dimercaprol/BAL, succímero/DMSA, D-penicilamina, deferoxamina para hierro)."
+                             ]
+                   },
+                   {
+                       "t":  "Gases Tóxicos y Solventes Orgánicos",
+                       "tit":  "Gases Tóxicos y Solventes Orgánicos",
+                       "p":  [
+                                 "Los gases y vapores de solventes ingresan principalmente por vía inhalatoria, dependiendo su absorción del coeficiente de partición sangre/aire y de la ventilación alveolar.",
+                                 "• Monóxido de carbono (CO): gas incoloro e inodoro derivado de combustiones incompletas. Posee una afinidad por la hemoglobina ~210–240 veces superior al O₂, formando carboxihemoglobina (COHb) y desplazando a la izquierda la curva de disociación de la oxihemoglobina, lo que impide la cesión de O₂ a los tejidos (hipoxia anémica/tisular). Afecta prioritariamente miocardio y SNC (cefalea, mareos, confusión, síncope, coma). Tratamiento: oxígeno normobárico al 100 % o cámara hiperbárica.\n• Cianuro (HCN y sales): inhibe de manera reversible el hierro férrico (Fe³⁺) de la citocromo c oxidasa mitocondrial (complejo IV), bloqueando la respiración celular aeróbica (hipoxia histotóxica con acidosis láctica severa y sangre venosa arterializada). Antídotos: hidroxocobalamina (forma cianocobalamina atóxica) o nitrito de amilo/sodio (induce metahemoglobina que secuestra CN⁻) seguido de tiosulfato de sodio (donante de azufre para la enzima rodanasa que forma tiocianato).\n• Solventes orgánicos: benceno (mielotóxico, causa aplasia medular y leucemia mieloide aguda; metabolito activo benzoquinona; indicador biológico ácido trans,trans-mucónico o S-fenilmercaptúrico), tolueno y xileno (depresores del SNC y neurotóxicos; indicador ácido hipúrico/metilhipúrico), n-hexano (polineuropatía periférica sensitivo-motora por su metabolito 2,5-hexanodiona) y tetracloruro de carbono (hepatonecrosis centrolobulillar por radicales triclorometilo)."
+                             ]
+                   },
+                   {
+                       "t":  "Carcinogénesis Química, Teratología y Toxicología Laboral",
+                       "tit":  "Carcinogénesis Química, Teratología y Toxicología Laboral",
+                       "p":  [
+                                 "La toxicología regulatoria y ocupacional establece criterios para prevenir efectos crónicos irreversibles en trabajadores y población general.",
+                                 "• Carcinogénesis química: proceso multietapa que comprende iniciación (daño genotóxico irreversible en el ADN de protooncogenes como ras o genes supresores como p53), promoción (expansión clonal reversible estimulada por promotores no genotóxicos) y progresión (inestabilidad genómica, invasión y metástasis). La IARC clasifica a los agentes en Grupo 1 (carcinógeno confirmado en humanos, ej. benceno, formaldehído, amianto, aflatoxina B1), Grupo 2A (probable), Grupo 2B (posible) y Grupo 3 (no clasificable).\n• Toxicología del desarrollo y teratogénesis: la susceptibilidad fetal depende de la etapa gestacional: período de prediferenciación (0–2 semanas: ley del «todo o nada»), organogénesis (semanas 3–8: máxima sensibilidad a malformaciones estructurales mayores, ej. talidomida, ácido retinoico, ácido valproico) y período fetal (semana 9 al parto: retraso de crecimiento y alteraciones funcionales del SNC).\n• Toxicología laboral (Ley 19.587 / Dec. 351/79 y Res. SRT 295/03): combina vigilancia ambiental mediante Concentraciones Máximas Permisibles (CMP: promedio ponderado para 8 h/día; CMP-CPT: corta exposición de 15 min máx. 4 veces/día; CMP-C: valor techo que nunca debe superarse), vigilancia biológica mediante Índices Biológicos de Exposición (IBE: medición del tóxico, metabolitos o efecto bioquímico como colinesterasa eritrocitaria) y exámenes médicos periódicos."
+                             ]
+                   }
+               ]
 }

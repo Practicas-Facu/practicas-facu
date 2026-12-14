@@ -1,0 +1,19 @@
+﻿{
+    "all":  {
+                "ICH":  "International Council for Harmonisation (Consejo Internacional de Armonización)",
+                "SCB":  "Sistema de Clasificación Biofarmacéutica (BCS)",
+                "IFA":  "Ingrediente Farmacéutico Activo",
+                "IC 90 %":  "Intervalo de confianza del 90 %",
+                "EAS":  "Evento Adverso Serio (SAE)",
+                "RAM":  "Reacción Adversa a Medicamentos",
+                "URS":  "User Requirements Specification (Especificación de Requerimientos de Usuario)",
+                "MFT":  "Media Fill Test (Ensayo de llenado aséptico con medio de cultivo)",
+                "CAA":  "Código Alimentario Argentino",
+                "TSA":  "Agar Tripteína Soja",
+                "TSB":  "Caldo Tripteína Soja",
+                "UFC":  "Unidades Formadoras de Colonias",
+                "CMP":  "Concentración Máxima Permisible",
+                "IBE":  "Índice Biológico de Exposición",
+                "DCI":  "Denominación Común Internacional"
+            }
+}
