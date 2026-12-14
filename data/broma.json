@@ -1,0 +1,424 @@
+{
+  "key": "broma",
+  "name": "Bromatología",
+  "plan": 33,
+  "questions": [
+    {
+      "id": "bro-001",
+      "t": "Leche: Composición, Sistemas Dispersos y Enzimas",
+      "tipo": "mc",
+      "q": "Según el Código Alimentario Argentino (CAA) y la fisicoquímica láctea, ¿cuál de las siguientes afirmaciones sobre la estructura y composición de la leche fluida es correcta?",
+      "opts": [
+        "La fosfatasa alcalina es la enzima más termorresistente de la leche y se utiliza para verificar la esterilización UAT.",
+        "Las caseínas representan aproximadamente el 80 % de las proteínas lácteas y forman una fase coloidal estabilizada por fosfato de calcio.",
+        "El calostro está incluido dentro de la definición reglamentaria de leche fluida comercial siempre que provenga de vacas sanas.",
+        "La homogeneización aumenta el diámetro de los glóbulos grasos para acelerar la separación de la nata en superficie."
+      ],
+      "ans": 1,
+      "why": "Las caseínas constituyen ~80 % de la fracción proteica y se organizan en micelas coloidales estabilizadas por fosfato cálcico. La fosfatasa alcalina se inactiva en pasteurización (72–75 °C), mientras que la más termorresistente es la peroxidasa (A incorrecta). El calostro está expresamente excluido del concepto de leche (C incorrecta) y la homogeneización reduce el tamaño de los glóbulos grasos para retardar el cremado (D incorrecta).",
+      "fuente": "Preguntas de práctica · Resumen Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada a partir del resumen de la cátedra (no es consigna textual de examen)."
+    },
+    {
+      "id": "bro-002",
+      "t": "Leche: Composición, Sistemas Dispersos y Enzimas",
+      "tipo": "mc",
+      "q": "Una muestra de leche fluida comercial arroja prueba de fosfatasa alcalina NEGATIVA y prueba de peroxidasa POSITIVA. ¿Qué indica este resultado respecto al tratamiento térmico aplicado?",
+      "opts": [
+        "Se trata de leche cruda sin ningún tratamiento térmico.",
+        "La leche fue sometida a una pasteurización correcta, sin alcanzar temperaturas de esterilización.",
+        "La leche sufrió sobrecalentamiento severo o esterilización UAT a más de 135 °C.",
+        "La leche fue adulterada con bicarbonato de sodio para neutralizar la acidez láctica."
+      ],
+      "ans": 1,
+      "why": "La fosfatasa alcalina se inactiva a >70 °C (condiciones de pasteurización), por lo que un resultado negativo confirma que el tratamiento térmico eliminó la flora patógena vegetativa. La peroxidasa resiste hasta ~100 °C, manteniéndose positiva en leches pasteurizadas y volviéndose negativa recién en leches esterilizadas o sobrecalentadas.",
+      "fuente": "Preguntas de práctica · TP Control de Calidad de Leche (v39)",
+      "ojo": "Pregunta de práctica redactada a partir del resumen y guía de TP (no es consigna textual de examen)."
+    },
+    {
+      "id": "bro-003",
+      "t": "Leche: Composición, Sistemas Dispersos y Enzimas",
+      "tipo": "mc",
+      "q": "En el control bromatológico de rutina de una leche fluida se detecta una disminución marcada de la densidad, del extracto seco no graso (ESNG) y un acercamiento del punto crioscópico hacia 0 °C. ¿A qué adulteración corresponde este perfil analítico?",
+      "opts": [
+        "Desnatado parcial sin agregado de agua.",
+        "Aguado de la leche.",
+        "Adición de peróxido de hidrógeno como conservador.",
+        "Enriquecimiento con citrato de sodio."
+      ],
+      "ans": 1,
+      "why": "El agregado de agua diluye los solutos disueltos y coloidales (lactosa, sales y proteínas), reduciendo tanto la densidad como el ESNG y elevando el punto de congelación (descenso crioscópico más cercano a 0 °C respecto del valor normal de −0,530 °C). El desnatado aislado, en cambio, aumenta la densidad porque se retira la fase grasa de menor densidad.",
+      "fuente": "Preguntas de práctica · Resumen Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada a partir del resumen de la cátedra."
+    },
+    {
+      "id": "bro-004",
+      "t": "Leche: Composición, Sistemas Dispersos y Enzimas",
+      "tipo": "num",
+      "q": "Al titular 20,0 mL de leche fluida con NaOH 0,1 N usando fenolftaleína como indicador se consumen 3,6 mL de titulante hasta viraje rosa persistente. Sabiendo que 1 mL de NaOH 0,1 N equivale a 0,009 g de ácido láctico y que 1 °Dornic (°D) corresponde a 0,01 % p/v de ácido láctico, calcule la acidez de la muestra en °Dornic.",
+      "ans": "16,2 °D",
+      "steps": [
+        "1. Calcular los gramos de ácido láctico en los 20,0 mL de muestra: 3,6 mL × 0,009 g/mL = 0,0324 g de ácido láctico.",
+        "2. Expresar el resultado en porcentaje (% p/v, es decir, g cada 100 mL): (0,0324 g / 20,0 mL) × 100 mL = 0,162 % p/v de ácido láctico.",
+        "3. Convertir a grados Dornic (°D), sabiendo que 1 °D = 0,01 % p/v: 0,162 / 0,01 = 16,2 °D (valor dentro del rango normal de leche fresca, 14–18 °D)."
+      ],
+      "why": "Cada mL de NaOH 0,1 N neutraliza 0,009 g de ácido láctico. Al referirlo a 100 mL de leche se obtiene 0,162 % p/v, que multiplicado por 100 equivale a 16,2 °D.",
+      "fuente": "Preguntas de práctica · TP Análisis de Lácteos (v39)",
+      "ojo": "Problema numérico de práctica basado en el protocolo de acidez total del TP."
+    },
+    {
+      "id": "bro-005",
+      "t": "Leche: Composición, Sistemas Dispersos y Enzimas",
+      "tipo": "vf",
+      "q": "En la prueba de reductasimetría con azul de metileno para estimar la carga microbiana de la leche, una decoloración rápida del indicador (antes de los 30 minutos a 37 °C) demuestra una excelente calidad higiénica y baja actividad bacteriana.",
+      "ans": "F",
+      "why": "Falso. A mayor carga microbiana aumenta el consumo de oxígeno disuelto y la actividad de las reductasas bacterianas, lo que decolora rápidamente el azul de metileno. La prueba se considera satisfactoria cuando el color azul persiste sin decolorarse durante el tiempo estipulado (al menos 30 min en el ensayo estandarizado).",
+      "fuente": "Preguntas de práctica · TP Análisis de Lácteos (v39)",
+      "ojo": "Pregunta de práctica redactada a partir del resumen de laboratorio."
+    },
+    {
+      "id": "bro-006",
+      "t": "Conservación de la Leche y Leches Fermentadas",
+      "tipo": "mc",
+      "q": "¿Cuál es la principal diferencia tecnológica y de conservación entre la leche pasteurizada (HTST) y la leche esterilizada UAT (UHT)?",
+      "opts": [
+        "La leche pasteurizada destruye todas las esporas bacterianas y dura 6 meses a temperatura ambiente.",
+        "La leche UAT se trata a 135–150 °C por 2–4 segundos con envasado aséptico, logrando esterilidad comercial a temperatura ambiente, pero con mayor desnaturalización de proteínas séricas y reacción de Maillard.",
+        "La leche pasteurizada admite el agregado de peróxido de hidrógeno y formaldehído para extender su vida útil.",
+        "En la leche UAT está prohibido cualquier tipo de aditivo estabilizante como fosfatos o citratos."
+      ],
+      "ans": 1,
+      "why": "La esterilización UAT aplica 135–150 °C durante unos pocos segundos seguida de envasado aséptico, inactivando formas vegetativas y esporuladas (vida útil de ~6 meses sin frío), aunque desnaturaliza 30–40 % de las proteínas del suero y reduce ~5 % de lisina por Maillard. La pasteurización (72–75 °C/15 s) conserva flora láctica termorresistente y requiere refrigeración. En leches UAT el CAA permite exclusivamente fosfatos y citratos de sodio.",
+      "fuente": "Preguntas de práctica · Resumen Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada a partir del resumen de la cátedra."
+    },
+    {
+      "id": "bro-007",
+      "t": "Quesos, Manteca y Crema",
+      "tipo": "mc",
+      "q": "Respecto a los mecanismos de coagulación de la leche utilizados en la elaboración de quesos, señale la opción correcta:",
+      "opts": [
+        "En la coagulación ácida (pH 4,6), los iones Ca²⁺ forman puentes que generan una cuajada elástica, firme y altamente mineralizada.",
+        "En la coagulación enzimática, el cuajo (quimosina) hidroliza la kappa-caseína y en presencia de Ca²⁺ forma un gel firme que retiene grasa y suero.",
+        "La coagulación enzimática ocurre únicamente cuando la leche alcanza un pH inferior a 4,0.",
+        "Los quesos doble crema contienen menos del 15 % de materia grasa en su extracto seco."
+      ],
+      "ans": 1,
+      "why": "El cuajo (quimosina/renina) corta el enlace Phe105-Met106 de la kappa-caseína eliminando su capa hidrofílica estabilizante; en presencia de Ca²⁺ se forma un coágulo firme y mineralizado. En cambio, la coagulación ácida a pH 4,6 solubiliza el calcio hacia el lactosuero dando una cuajada frágil y desmineralizada (A incorrecta). Los quesos doble crema tienen >60 % de grasa en extracto seco (D incorrecta).",
+      "fuente": "Preguntas de práctica · Resumen Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada a partir del resumen de la cátedra."
+    },
+    {
+      "id": "bro-008",
+      "t": "Carne, Productos Cárnicos y Pescado",
+      "tipo": "mc",
+      "q": "Durante la conversión del músculo en carne tras el sacrificio del animal, ¿qué secuencia bioquímica explica la aparición del rigor mortis?",
+      "opts": [
+        "Glucólisis aeróbica intensa con alcalinización del músculo a pH 8,2 y síntesis masiva de ATP.",
+        "Glucólisis anaeróbica con acumulación de ácido láctico, descenso del pH a ~5,4–5,8 y agotamiento del ATP que impide disociar los puentes de actomiosina.",
+        "Proteólisis inmediata por calpaínas que ablanda la fibra muscular antes de las 2 horas post-mortem.",
+        "Oxidación de la mioglobina a metamioglobina con liberación de bases nitrogenadas volátiles."
+      ],
+      "ans": 1,
+      "why": "Al interrumpirse la circulación sanguínea y el aporte de O₂, el músculo consume sus reservas de glucógeno por vía anaeróbica produciendo ácido láctico (baja el pH de ~7,0 a 5,4–5,8). Cuando se agota el ATP necesario para romper los enlaces entre actina y miosina, se instaura la rigidez cadavérica (rigor mortis), que luego cede durante la maduración por acción de proteasas endógenas.",
+      "fuente": "Preguntas de práctica · Programa Teórico Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada según el programa teórico de la cátedra."
+    },
+    {
+      "id": "bro-009",
+      "t": "Carne, Productos Cárnicos y Pescado",
+      "tipo": "mc",
+      "q": "¿Cuál es la doble función tecnológica y sanitaria de los nitritos empleados en el curado de productos cárnicos?",
+      "opts": [
+        "Acidificar la pasta cárnica hasta pH 3,5 y actuar como emulsionante lipídico.",
+        "Estabilizar el color rosado característico (nitrosomioglobina) e inhibir el desarrollo y toxinogénesis de Clostridium botulinum.",
+        "Aumentar la actividad de agua (aw) y favorecer el crecimiento de enterobacterias.",
+        "Blanquear las fibras de colágeno y oxidar los lípidos insaturados."
+      ],
+      "ans": 1,
+      "why": "Los nitritos (y nitratos reducidos a nitritos por flora nitratorreductasa) generan óxido nítrico (NO) que se une al hierro del grupo hemo de la mioglobina formando nitrosomioglobina (color rosado estable al calor tras convertirse en nitrosohemocromo) y ejercen un efecto antimicrobiano específico crítico frente a Clostridium botulinum.",
+      "fuente": "Preguntas de práctica · Programa Teórico Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada según el programa teórico de la cátedra."
+    },
+    {
+      "id": "bro-010",
+      "t": "Huevos y Ovoproductos",
+      "tipo": "vf",
+      "q": "Durante el envejecimiento del huevo almacenado se pierde CO₂ a través de los poros de la cáscara, lo que provoca un descenso marcado del pH de la clara y mayor firmeza del albumen denso.",
+      "ans": "F",
+      "why": "Falso. La pérdida de CO₂ desplaza el equilibrio ácido carbónico/bicarbonato provocando una alcalinización de la clara (su pH sube desde ~7,6 hasta 9,0–9,5), lo que rompe el complejo ovomucina-lisozima, fluidifica el albumen denso y aumenta el tamaño de la cámara de aire.",
+      "fuente": "Preguntas de práctica · Programa Teórico Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada según el programa teórico de la cátedra."
+    },
+    {
+      "id": "bro-011",
+      "t": "Grasas y Aceites Comestibles",
+      "tipo": "mc",
+      "q": "En el control analítico de grasas y aceites comestibles, ¿qué parámetro permite detectar las etapas tempranas de la rancidez oxidativa (autooxidación lipídica)?",
+      "opts": [
+        "Índice de saponificación.",
+        "Índice de peróxidos.",
+        "Índice de refracción.",
+        "Contenido de cenizas sulfatadas."
+      ],
+      "ans": 1,
+      "why": "Durante la etapa de propagación de la autooxidación de ácidos grasos insaturados se acumulan hidroperóxidos (productos primarios de oxidación), los cuales se cuantifican iodométricamente mediante el índice de peróxidos (meq O₂/kg de grasa). En etapas avanzadas los hidroperóxidos se descomponen en aldehídos/cetonas y el índice de peróxidos vuelve a caer.",
+      "fuente": "Preguntas de práctica · TP Grasas y Aceites (v39)",
+      "ojo": "Pregunta de práctica redactada según el programa de TP de la cátedra."
+    },
+    {
+      "id": "bro-012",
+      "t": "Grasas y Aceites Comestibles",
+      "tipo": "mc",
+      "q": "¿Qué proceso industrial permite modificar el punto de fusión de los aceites vegetales para elaborar margarinas sólidas o semisólidas evitando la formación de ácidos grasos trans?",
+      "opts": [
+        "Hidrogenación catalítica parcial con níquel.",
+        "Interesterificación (transesterificación) química o enzimática.",
+        "Desgomado con ácido fosfórico.",
+        "Blanqueo con tierras de diatomeas."
+      ],
+      "ans": 1,
+      "why": "La interesterificación redistribuye los ácidos grasos saturados e insaturados entre las posiciones sn-1, sn-2 y sn-3 de los triacilglicéridos sin modificar el grado de insaturación ni isomerizar los dobles enlaces cis a trans, a diferencia de la hidrogenación parcial.",
+      "fuente": "Preguntas de práctica · Programa Teórico Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada según el programa teórico de la cátedra."
+    },
+    {
+      "id": "bro-013",
+      "t": "Cereales, Harinas y Panificación",
+      "tipo": "mc",
+      "q": "Según el Código Alimentario Argentino (CAA) y la química de cereales, ¿cuál de los siguientes enunciados sobre la harina y el gluten es correcto?",
+      "opts": [
+        "La denominación genérica «harina» sin otro calificativo puede aplicarse indistintamente a harina de trigo o de maíz.",
+        "El gluten se forma al hidratar y amasar las proteínas insolubles del trigo: gliadinas (extensibilidad) y gluteninas (elasticidad).",
+        "Las albúminas y globulinas del trigo constituyen el 80 % del gluten y son responsables de retener el CO₂ en el pan.",
+        "A mayor grado de extracción en la molienda del trigo (harina 0000), mayor es el contenido de cenizas, fibras y vitaminas."
+      ],
+      "ans": 1,
+      "why": "El gluten es una red viscoelástica formada por prolaminas (gliadinas, aportan extensibilidad) y glutelinas (gluteninas, aportan tenacidad/elasticidad). Según el CAA, «harina» sin calificativo designa solo a la de trigo (A incorrecta). Albúminas y globulinas son solubles y no forman masa (C incorrecta). La harina 0000 proviene del centro del endospermo y tiene el menor contenido de cenizas y fibra (D incorrecta).",
+      "fuente": "Preguntas de práctica · Resumen Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada a partir del resumen de la cátedra."
+    },
+    {
+      "id": "bro-014",
+      "t": "Cereales, Harinas y Panificación",
+      "tipo": "mc",
+      "q": "En el ensayo reológico de una harina con el alveógrafo de Chopin, ¿qué representan los parámetros P, L y W?",
+      "opts": [
+        "P mide la extensibilidad longitudinal, L la humedad de la masa y W el contenido de cenizas.",
+        "P mide la tenacidad o resistencia a la deformación, L la extensibilidad antes de la ruptura y W la fuerza panadera (área bajo la curva).",
+        "P mide la actividad alfa-amilásica, L el porcentaje de almidón dañado y W la acidez titulable.",
+        "P mide la absorción máxima de agua en el amasado y L el tiempo de caída de viscosidad."
+      ],
+      "ans": 1,
+      "why": "En el alveógrafo de Chopin se insufla aire bajo una lámina de masa formando una burbuja hasta su ruptura: la presión máxima (P) refleja la tenacidad/estabilidad, la longitud de la curva (L) la extensibilidad, el cociente P/L el equilibrio viscoelástico y el área bajo la curva (W) la fuerza panadera (>90 para harinas panificables).",
+      "fuente": "Preguntas de práctica · Resumen Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada a partir del resumen de la cátedra."
+    },
+    {
+      "id": "bro-015",
+      "t": "Cereales, Harinas y Panificación",
+      "tipo": "num",
+      "q": "En el TP de control de calidad de harinas se amasan 25,0 g de harina con 15 mL de agua, se lava el bollo hasta eliminar todo el almidón y se obtiene un gluten húmedo de 7,80 g. Tras secarlo en estufa a 130 °C durante 1 hora, el residuo seco pesa 2,65 g. Exprese el contenido de gluten seco en g/100 g de harina (con 1 decimal).",
+      "ans": "10,6 g/100 g",
+      "steps": [
+        "1. Identificar la masa inicial de harina analizada: 25,0 g.",
+        "2. Tomar el peso constante del gluten seco obtenido tras el secado en estufa: 2,65 g.",
+        "3. Referir el resultado a 100 g de harina: (2,65 g / 25,0 g) × 100 = 10,6 g de gluten seco / 100 g de harina."
+      ],
+      "why": "El contenido de gluten seco se calcula como (masa de gluten seco / masa de muestra de harina) × 100, expresado con un decimal según el protocolo de TP.",
+      "fuente": "Preguntas de práctica · TP Control de Calidad de Cereales (v39)",
+      "ojo": "Problema numérico de práctica basado en el protocolo de TP de harinas."
+    },
+    {
+      "id": "bro-016",
+      "t": "Hortalizas, Frutas, Legumbres y Soja",
+      "tipo": "mc",
+      "q": "Para elaborar una mermelada tradicional con pectina de alto metoxilo (>50 % de esterificación), ¿qué condiciones fisicoquímicas son indispensables para lograr una gelificación adecuada?",
+      "opts": [
+        "pH alcalino (>8,0) y ausencia total de sacarosa.",
+        "Medio ácido (pH ~3,0–3,2) y elevada concentración de azúcar (55–65 % de sólidos solubles).",
+        "Agregado exclusivo de iones Ca²⁺ a pH neutro sin adición de azúcar.",
+        "Esterilización previa a 140 °C durante 30 minutos para hidrolizar el ácido galacturónico."
+      ],
+      "ans": 1,
+      "why": "Las pectinas de alto metoxilo requieren un pH ácido (~3,0) para suprimir la ionización de los grupos carboxilo libres (reduciendo la repulsión electrostática) y una concentración elevada de sacarosa (55–65 %) que compite por el agua de solvatación permitiendo la asociación por puentes de hidrógeno. Las de bajo metoxilo (<50 %) son las que gelifican mediante puentes de Ca²⁺.",
+      "fuente": "Preguntas de práctica · Programa Teórico Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada según el programa teórico de la cátedra."
+    },
+    {
+      "id": "bro-017",
+      "t": "Azúcares, Jarabes y Miel",
+      "tipo": "mc",
+      "q": "Al analizar una muestra de miel se encuentra una actividad diastásica muy baja y un contenido elevado de hidroximetilfurfural (HMF > 40 mg/kg), junto con reacción de Fiehe positiva. ¿Qué indican estos hallazgos?",
+      "opts": [
+        "Miel recién cosechada, sin calentamiento ni adulteraciones.",
+        "Sobrecalentamiento por encima de 65 °C, envejecimiento prolongado o adulteración con azúcar invertido comercial.",
+        "Alto contenido de agua por cosecha prematura sin intervención térmica.",
+        "Presencia exclusiva de dextrinas de almidón sin degradación de fructosa."
+      ],
+      "ans": 1,
+      "why": "Las diastasas naturales de la miel se inactivan por calentamiento (>65 °C) o envejecimiento, mientras que el HMF se forma por deshidratación ácida de la fructosa acelerada por calor. Además, la reacción de Fiehe (resorcina en HCl concentrado) da color rojo intenso frente a HMF procedente de azúcar invertido ácido comercial.",
+      "fuente": "Preguntas de práctica · Resumen Bromatología y TP Miel (v39)",
+      "ojo": "Pregunta de práctica redactada a partir del resumen de la cátedra."
+    },
+    {
+      "id": "bro-018",
+      "t": "Bebidas Fermentadas: Vino y Cerveza",
+      "tipo": "mc",
+      "q": "¿En qué consiste la fermentación maloláctica en enología y en qué tipo de vinos resulta tecnológicamente favorable?",
+      "opts": [
+        "Conversión de etanol en ácido acético por Acetobacter; es deseable en vinos blancos jóvenes.",
+        "Descarboxilación bacteriana del ácido málico a ácido láctico y CO₂, reduciendo la acidez titulable; es favorable en vinos tintos de guarda.",
+        "Fermentación secundaria de sacarosa en botella por Saccharomyces; se emplea exclusivamente para obtener vinos licorosos.",
+        "Hidrólisis enzimática de pectinas de la uva que eleva el contenido de metanol."
+      ],
+      "ans": 1,
+      "why": "En la fermentación maloláctica, bacterias lácticas transforman el ácido L-málico (dicarboxílico, de sabor ácido más marcado) en ácido L-láctico (monocarboxílico, más suave) y CO₂, disminuyendo la acidez total y aportando estabilidad microbiológica y complejidad sensorial a los vinos tintos destinados a crianza. En vinos blancos se evita para preservar la frescura ácida y los aromas frutados.",
+      "fuente": "Preguntas de práctica · Resumen Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada a partir del resumen de la cátedra."
+    },
+    {
+      "id": "bro-019",
+      "t": "Bebidas Fermentadas: Vino y Cerveza",
+      "tipo": "num",
+      "q": "Para determinar la acidez volátil de un vino tinto se destila una alícuota por arrastre con vapor y el destilado se titula con NaOH 0,1 N, consumiéndose 1,4 mL. Sabiendo que 1 mL de NaOH 0,1 N equivale a 0,006 g de ácido acético y la alícuota corresponde a 10,0 mL de vino, calcule la acidez volátil expresada en g/L de ácido acético.",
+      "ans": "0,84 g/L",
+      "steps": [
+        "1. Calcular la masa de ácido acético neutralizada en los 10,0 mL de vino: 1,4 mL × 0,006 g/mL = 0,0084 g de ácido acético.",
+        "2. Llevar el resultado a 1 litro (1.000 mL) de vino: (0,0084 g / 10,0 mL) × 1.000 mL = 0,84 g/L de ácido acético.",
+        "3. Interpretar el valor: se encuentra por debajo del límite típico de 1 g/L (1 por mil), indicando que el vino no presenta alteración acética (vino picado)."
+      ],
+      "why": "La acidez volátil está constituida principalmente por ácido acético (PM 60 g/mol; 1 mL de NaOH 0,1 N = 0,1 mmol = 0,006 g). Multiplicando 1,4 × 0,006 = 0,0084 g en 10 mL, que equivale a 0,84 g/L.",
+      "fuente": "Preguntas de práctica · Resumen Bromatología y TP Vinos (v39)",
+      "ojo": "Problema numérico de práctica basado en el protocolo de análisis de vinos."
+    },
+    {
+      "id": "bro-020",
+      "t": "Productos Estimulantes (Café, Té, Yerba Mate y Cacao)",
+      "tipo": "mc",
+      "q": "Respecto a la legislación y tecnología del café en Argentina, ¿cuál es la diferencia entre café tostado, café torrado y sucedáneo de café?",
+      "opts": [
+        "El café torrado se tuesta con adición de hasta 10 % de azúcares, mientras que el sucedáneo es un producto vegetal libre de cafeína (cebada, achicoria) cuya mezcla con café está prohibida.",
+        "El café torrado es el café verde sin tratamiento térmico y el sucedáneo es café descafeinado con acetato de etilo.",
+        "El CAA permite mezclar hasta un 30 % de café agotado o porotos tostados dentro del café tostado molido sin declararlo.",
+        "El café tostado tiene mayor extracto acuoso máximo permitido (38 %) que el café torrado (33 %)."
+      ],
+      "ans": 0,
+      "why": "El café torrado se obtiene tostando granos de café con adición de azúcares (máx. 10 %, lo que eleva el límite de extracto acuoso a 38 % frente al 33 % del tostado natural). Los sucedáneos son productos vegetales tostados (cebada, achicoria, soja) sin cafeína y el CAA prohíbe mezclarlos con café normal o café agotado.",
+      "fuente": "Preguntas de práctica · Resumen Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada a partir del resumen de la cátedra."
+    },
+    {
+      "id": "bro-021",
+      "t": "Alimentos Dietéticos, Enriquecidos y Suplementos (CAA)",
+      "tipo": "mc",
+      "q": "Según el Capítulo XVII del Código Alimentario Argentino (CAA), ¿qué diferencia conceptual existe entre un alimento «fortificado» y un alimento «enriquecido»?",
+      "opts": [
+        "No existe diferencia legal: ambos términos son sinónimos y requieren prescripción médica.",
+        "El alimento enriquecido responde a una política sanitaria estatal obligatoria para corregir carencias poblacionales endémicas (ej. harina con hierro/vitamina B o sal yodada), mientras que el fortificado es una iniciativa voluntaria del elaborador para incrementar nutrientes en grupos sanos.",
+        "El alimento fortificado se destina exclusivamente a patologías agudas y puede declarar propiedades curativas en su rótulo.",
+        "El alimento enriquecido debe reducir al menos un 50 % su contenido calórico original."
+      ],
+      "ans": 1,
+      "why": "El CAA define alimentos enriquecidos como aquellos adicionados de nutrientes esenciales por disposición legal/sanitaria para resolver deficiencias colectivas endémicas mediante vehículos de consumo masivo. Los fortificados son formulados voluntariamente por la industria para personas sanas que desean incrementar su ingesta de determinados nutrientes. Ningún alimento dietético puede atribuirse acción terapéutica.",
+      "fuente": "Preguntas de práctica · Resumen Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada a partir del resumen de la cátedra."
+    },
+    {
+      "id": "bro-022",
+      "t": "Alimentos Dietéticos, Enriquecidos y Suplementos (CAA)",
+      "tipo": "mc",
+      "q": "Para que un alimento envasado pueda rotularse como «Reducido en calorías» según el CAA, ¿qué condición debe cumplir respecto al alimento corriente de referencia?",
+      "opts": [
+        "Aportar como máximo 40 kcal cada 100 g de producto.",
+        "Presentar una reducción tal que su valor calórico sea igual o inferior al 70 % del alimento original equivalente.",
+        "No contener ningún tipo de hidrato de carbono ni lípido en su formulación.",
+        "Contener menos de 40 mg de sodio cada 100 g."
+      ],
+      "ans": 1,
+      "why": "Según el CAA, un alimento «reducido en calorías» debe tener como máximo el 70 % del valor energético del alimento no modificado equivalente (es decir, una reducción mínima del 30 %). El límite de ≤40 kcal/100 g (o ≤20 kcal/100 mL en bebidas) corresponde a la categoría «bajas calorías».",
+      "fuente": "Preguntas de práctica · Resumen Bromatología (v39)",
+      "ojo": "Pregunta de práctica redactada a partir del resumen de la cátedra."
+    },
+    {
+      "id": "bro-023",
+      "t": "Envases Alimentarios y Gestión de Calidad",
+      "tipo": "des",
+      "q": "Defina qué se entiende por aptitud bromatológica de un envase alimentario según el Código Alimentario Argentino (CAA) y explique los fenómenos de migración y sorción (escalping) en la interacción envase-alimento.",
+      "modelo": "Según el Código Alimentario Argentino (CAA), la aptitud bromatológica es la propiedad de un material destinado a entrar en contacto con alimentos de no ceder sustancias en cantidades que representen un riesgo para la salud humana ni que ocasionen modificaciones inaceptables en la composición o caracteres organolépticos del producto.\n\nEn la interacción envase-alimento intervienen dos fenómenos principales de transferencia de masa:\n1. Migración: es el paso de componentes desde el material del envase hacia el alimento (monómeros residuales como cloruro de vinilo o estireno, plastificantes, antioxidantes, tintas o metales pesados). Se evalúa mediante ensayos de migración global (masa total cedida) y migración específica utilizando simulantes alimentarios estandarizados (acuoso, ácido, alcohólico y graso) en condiciones controladas de tiempo y temperatura.\n2. Sorción (escalping): es el fenómeno inverso, mediante el cual compuestos del alimento —principalmente volátiles aromáticos, aceites esenciales o ácidos orgánicos— son absorbidos por la matriz polimérica del envase, provocando pérdida de aroma/sabor o delaminación en envases multicapa.",
+      "anexo": "El control bromatológico de envases busca garantizar que el recipiente funcione como una barrera física, química y microbiológica eficaz sin convertirse en fuente de contaminación química. En los materiales poliméricos (PET, PEAD, PP, PVC), la migración depende de la naturaleza química del polímero, el peso molecular de los aditivos, el grado de cristalinidad, el tiempo y temperatura de contacto (pasteurización en envase, llenado en caliente, almacenamiento prolongado) y la afinidad lipofílica del alimento: los alimentos grasos y alcohólicos presentan mayor capacidad extractiva sobre aditivos plásticos.\n\nPor ello, el CAA y las resoluciones técnicas del Mercosur establecen listas positivas de sustancias autorizadas para la fabricación de envases plásticos, celulósicos, metálicos y elastoméricos, fijando límites de migración global (habitualmente ≤ 50 mg/kg o 8 mg/dm²) y límites de migración específica para sustancias con ingesta diaria tolerable acotada.\n\nEn envases metálicos (hojalata electrolítica y aluminio), la interacción crítica es la corrosión electroquímica inducida por alimentos ácidos o ricos en compuestos azufrados (como conservas cárnicas o de pescado, que producen sulfuración), lo que se previene aplicando barnices sanitarios poliméricos internos libres de bisfenol A (BPA) o dentro de límites reglamentarios.",
+      "why": "La aptitud bromatológica exige inocuidad toxicológica e inercia sensorial, evaluadas mediante migración global/específica con simulantes y control de sorción de aromas.",
+      "fuente": "Preguntas de práctica · Seminario Envases Alimentarios CAA (v39)",
+      "ojo": "Consigna a desarrollar de práctica redactada según el programa oficial de la cátedra."
+    },
+    {
+      "id": "bro-024",
+      "t": "Leche: Composición, Sistemas Dispersos y Enzimas",
+      "tipo": "des",
+      "q": "Describa las tres fases fisicoquímicas que constituyen la leche fluida y explique el fundamento y los efectos tecnológicos de la homogeneización sobre los glóbulos grasos.",
+      "modelo": "La leche fluida es un sistema disperso complejo integrado por tres fases en equilibrio:\n1. Fase emulsionada (lipoproteica): formada por glóbulos de grasa (triglicéridos) rodeados por una membrana lipoproteica (fosfolípidos, proteínas, colesterol, carotenos y vitaminas liposolubles A, D, E y K) dispersos en el medio acuoso.\n2. Fase coloidal: constituida principalmente por micelas de caseína (~80 % de las proteínas totales), estabilizadas por puentes de fosfato de calcio coloidal.\n3. Fase acuosa (suero): solución verdadera que contiene lactosa, sales minerales disueltas, vitaminas hidrosolubles y proteínas séricas solubles (alfa-lactoalbúmina, beta-lactoglobulina e inmunoglobulinas).\n\nFundamento y efectos de la homogeneización: debido a la menor densidad de la grasa y al diferente diámetro de los glóbulos, estos tienden a coalescer y ascender formando crema (nata). La homogeneización consiste en impulsar la leche previamente calentada (para licuar la grasa) a alta presión a través de válvulas estrechas, fragmentando los glóbulos en partículas mucho más pequeñas y uniformes. Esto retarda la separación de fases, aumenta la difracción de la luz (mayor blancura), mejora la digestibilidad y favorece la interacción lípido-proteína, aunque aumenta la susceptibilidad a la fotooxidación y exige pasteurización previa para evitar la lipólisis rápida por lipasas micelares.",
+      "anexo": "Desde el punto de vista fisicoquímico, la estabilidad de la leche depende del delicado equilibrio entre sus fases. Las micelas de caseína poseen carga neta negativa a pH 6,6–6,7 y una capa externa rica en kappa-caseína hidrofílica que impide su agregación por repulsión estérica y electrostática. Cuando se altera este equilibrio —por acidificación láctica hasta pH 4,6, por acción proteolítica del cuajo o por calentamiento excesivo en presencia de exceso de calcio iónico— ocurre la coagulación.\n\nEn el proceso de homogeneización, el diámetro medio de los glóbulos grasos se reduce de 3–10 µm a menos de 1–2 µm, incrementando drásticamente el área superficial total de la fase lipídica. Como la membrana original de los glóbulos resulta insuficiente para cubrir esa nueva superficie, micelas y submicelas de caseína se adsorben sobre la interfase grasa-agua. Esta neo-membrana proteica explica dos consecuencias industriales clave: por un lado, los glóbulos cargados con caseína participan en la red proteica durante la coagulación quesera o yogurtera otorgando mayor firmeza y cremosidad; por otro, si las lipasas nativas de la leche no fueron previamente inactivadas por pasteurización, acceden con facilidad a los triglicéridos expuestos desencadenando rancidez hidrolítica en pocos minutos.",
+      "why": "Se evalúa la integración de las tres fases lácteas (emulsión, coloide, solución) y el impacto fisicoquímico y enzimático de reducir el tamaño globular.",
+      "fuente": "Preguntas de práctica · Resumen Bromatología (v39)",
+      "ojo": "Consigna a desarrollar de práctica redactada a partir del resumen de la cátedra."
+    }
+  ],
+  "theory": [
+    {
+      "t": "Muestreo y Legislación Bromatológica (CAA)",
+      "c": "El muestreo bromatológico consiste en extraer una porción representativa de un lote alimentario para evaluar su aptitud sanitaria, composición y genuinidad sin analizar la totalidad de la partida. Para que la muestra sea válida debe garantizar homogeneidad (o estratificación si el lote es heterogéneo), integridad física y trazabilidad mediante actas de toma de muestra (triplicado reglamentario: muestra para análisis, contraprueba y testigo).\n\n• Planes de muestreo por atributos (IRAM / ISO 2859 / ICMSF): clasifican cada unidad como conforme o no conforme, o en tres clases (buena, marginalmente aceptable, defectuosa) definiendo n (número de unidades), c (máximo aceptable de defectuosas), m (límite microbiológico aceptable) y M (límite máximo intolerable).\n• Marco legal argentino: el Código Alimentario Argentino (CAA, Ley 18.284) fija las especificaciones fisicoquímicas, microbiológicas, rotulado y aditivos permitidos. La fiscalización se articula entre ANMAT/INAL (alimentos elaborados y suplementos), SENASA (productos primarios de origen animal y vegetal, miel, carnes) y autoridades bromatológicas provinciales y municipales.\n• Definiciones clave del CAA: alimento genuino (responde a especificaciones reglamentarias sin sustancias no autorizadas), alterado (deterioro por causas naturales físicas, químicas o biológicas), contaminado (presencia de agentes vivos, toxinas, sustancias químicas o físicas extrañas) y adulterado (privado parcial o totalmente de elementos útiles, adicionado de sustancias para disimular defectos o sustituido)."
+    },
+    {
+      "t": "Leche: Composición, Sistemas Dispersos y Enzimas",
+      "c": "Según el CAA, la leche es el producto obtenido por el ordeñe total e ininterrumpido, en condiciones higiénicas, de vacas sanas, bien alimentadas y no fatigadas, excluyendo el calostro (secreción de los primeros días posparto, rica en inmunoglobulinas y sales).\n\n• Estructura fisicoquímica (sistema trifásico en equilibrio de >450 compuestos):\n  1. Fase emulsionada (micelar/lipoproteica): glóbulos grasos (principalmente triglicéridos) rodeados por una membrana lipoproteica con fosfolípidos (lecitinas), colesterol, carotenos y vitaminas liposolubles (A, D, E, K). Por su menor densidad tienden a ascender (cremado/nata); la homogeneización reduce el diámetro globular mediante alta presión en válvulas estrechas, estabilizando la emulsión, aumentando la blancura y digestibilidad, aunque incrementa la susceptibilidad a fotooxidación y lipólisis si no se pasteuriza.\n  2. Fase coloidal: micelas de caseína (~80 % de las proteínas lácteas), fosfoproteínas aniónicas estabilizadas por fosfato de calcio coloidal. El agregado de citratos o fosfatos cálcicos aumenta la estabilidad térmica evitando la coagulación durante tratamientos UAT.\n  3. Fase acuosa (suero): solución verdadera de lactosa, sales minerales, vitaminas hidrosolubles y proteínas séricas solubles (alfa-lactoalbúmina, beta-lactoglobulina, inmunoglobulinas).\n\n• Enzimas de interés bromatológico:\n  - Fosfatasa alcalina (80 % en membrana globular): se inactiva a >70 °C (condiciones de pasteurización). Su ausencia verifica una pasteurización correcta.\n  - Peroxidasa: la enzima más termorresistente; soporta la pasteurización y se inactiva recién cerca de 100 °C. Permite diferenciar leche pasteurizada (peroxidasa +) de esterilizada/sobrecalentada (peroxidasa −).\n  - Lipasas (90 % en micelas): responsables de rancidez hidrolítica; pueden reactivarse tras tratamientos térmicos intensos.\n  - Catalasa: aumenta con el recuento leucocitario (indicador de mastitis).\n  - Proteasas y xantina oxidasa.\n\n• Parámetros de control y adulteraciones: densidad (1,028–1,034 g/mL), materia grasa (entera ~3 %, semidescremada ~1,5 %, descremada ≤0,5 %), extracto seco no graso (ESNG), acidez titulable (14–18 °D; 1 °D = 0,01 % ácido láctico) y descenso crioscópico (~ −0,530 °C). El aguado disminuye densidad, ESNG y acerca el punto crioscópico a 0 °C; el desnatado sube la densidad y baja la grasa; la adición de bicarbonatos enmascara la acidez láctica."
+    },
+    {
+      "t": "Conservación de la Leche y Leches Fermentadas",
+      "c": "La leche cruda constituye un medio de cultivo óptimo para microorganismos saprófitos y patógenos, por lo que requiere higienización mecánica (filtración y clarificación centrífuga), refrigeración inmediata (<4 °C) y tratamientos térmicos estandarizados.\n\n• Tratamientos térmicos:\n  - Pasteurización (HTST: 72–75 °C durante 15 s, o LTLT: 63–65 °C por 30 min): diseñada originalmente para destruir Mycobacterium tuberculosis y Coxiella burnetii (reducción de 12 ciclos logarítmicos). Inactiva la fosfatasa alcalina y elimina patógenos vegetativos, pero conserva esporas, peroxidasa y flora láctica termodúrica. Requiere cadena de frío y tiene vida útil de 15–25 días (según envase). Desnaturaliza solo 10–15 % de proteínas del suero.\n  - Ultrapasteurización (138–155 °C por 1–5 s) y Esterilización UAT / UHT (135–150 °C por 2–4 s con envasado aséptico): destruyen formas vegetativas y esporuladas, permitiendo conservación a temperatura ambiente hasta 6 meses. Desnaturalizan 30–40 % de proteínas séricas, promueven reacción de Maillard (pérdida de ~5 % de lisina disponible) y formación de lactonas aromáticas. Los únicos aditivos admitidos en UAT son fosfatos y citratos de sodio como estabilizantes.\n\n• Leches concentradas y deshidratadas: leche evaporada y condensada azucarada (conservación por reducción de actividad de agua, aw, mediante sacarosa); leche en polvo (evaporación al vacío y secado por atomización/spray hasta <3–4 % de humedad).\n• Leches fermentadas (Yogur y leches acidófilas): coagulación ácida controlada por fermentación de lactosa a ácido láctico mediante cultivos protosimbióticos de Streptococcus thermophilus y Lactobacillus delbrueckii subsp. bulgaricus. El descenso de pH hasta ~4,6 solubiliza el fosfato cálcico micelar y precipita las caseínas formando un gel suave."
+    },
+    {
+      "t": "Quesos, Manteca y Crema",
+      "c": "El queso es el producto fresco o madurado obtenido por separación del suero después de la coagulación de la leche natural, entera, parcial o totalmente descremada.\n\n• Mecanismos de coagulación de la caseína:\n  1. Coagulación ácida (láctica): al descender el pH hasta el punto isoeléctrico de las caseínas (pH 4,6), se neutralizan sus cargas negativas y se solubiliza el calcio coloidal hacia el lactosuero. Se forma una cuajada frágil, granulosa y desmineralizada (típica de quesos untables y ricota/requesón).\n  2. Coagulación enzimática (cuajo / quimosina o renina): la enzima proteolítica hidroliza específicamente el enlace Phe105-Met106 de la kappa-caseína, liberando el glicomacropéptido hidrofílico y exponiendo la para-kappa-caseína hidrofóbica. En presencia de iones Ca²⁺ libres, las micelas se agregan formando un gel elástico, firme y mineralizado que retiene glóbulos grasos y suero.\n\n• Etapas de elaboración y maduración: corte de la cuajada y desuerado (sinéresis), moldeado, prensado, salado (controla flora indeseable, aporta sabor y regula aw) y maduración. Durante la maduración ocurren proteólisis (péptidos y aminoácidos que modifican textura y sabor), lipólisis (ácidos grasos volátiles de cadena corta) y glucólisis del lactato residual (formación de ojos por propionibacterias en quesos tipo Gruyère/Emmental).\n• Clasificación según CAA:\n  - Por humedad: pasta blanda (>46 %), semidura (36–46 %), dura (<36 %, de rallar).\n  - Por materia grasa en extracto seco: doble crema (>60 %), grasos (40–60 %, ej. cuartirolo), semigrasos (25–40 %) y magros (10–25 %).\n• Crema y Manteca: la crema concentra la fase emulsionada por centrifugación; la manteca se obtiene por batido de crema madurada, produciendo inversión de fases (de emulsión O/W a W/O) con un mínimo reglamentario de 80–82 % de materia grasa y máximo de 16 % de agua."
+    },
+    {
+      "t": "Carne, Productos Cárnicos y Pescado",
+      "c": "La carne es la parte comestible de los músculos de animales de abasto declarados aptos para el consumo humano por inspección veterinaria (SENASA), incluyendo tejido muscular estriado, conectivo y adiposo asociado.\n\n• Composición y conversión del músculo en carne (cambios post-mortem):\n  - El músculo contiene ~75 % agua, ~20 % proteínas (miofibrilares: actina y miosina responsables de la contracción y capacidad de retención de agua; sarcoplásmicas: mioglobina y enzimas; estromales: colágeno y elastina) y ~3 % lípidos.\n  - Tras el sacrificio cesa el aporte de O₂, activándose la glucólisis anaeróbica: el glucógeno muscular se degrada a ácido láctico, bajando el pH desde ~7,0 hasta 5,4–5,8.\n  - Rigor mortis: al agotarse el ATP, se forman puentes irreversibles de actomiosina y el músculo se vuelve rígido e inextensible.\n  - Maduración: enzimas proteolíticas endógenas (catepsinas y calpaínas) degradan parcialmente las proteínas miofibrilares, devolviendo terneza, jugosidad y desarrollando aroma.\n\n• Curado y embutidos: el curado incorpora NaCl (solubiliza proteínas miofibrilares y reduce aw), nitratos/nitritos (fijan el color rosado formando nitrosomioglobina e inhiben Clostridium botulinum), fosfatos (aumentan capacidad de retención de agua) y ascorbato (acelera la reducción de nitrito a NO y evita formación de nitrosaminas). Los embutidos pueden ser frescos, secos (madurados/fermentados como salame) o cocidos (pasta fina como salchicha tipo Viena).\n• Pescado e índices de frescura: presenta menor tejido conectivo, mayor proporción de ácidos grasos poliinsaturados (rápida oxidación) y mayor pH final. Su deterioro genera bases nitrogenadas volátiles totales (BNVT, como trimetilamina y amoníaco a partir de óxido de trimetilamina), hipoxantina e histamina (en escómbridos)."
+    },
+    {
+      "t": "Huevos y Ovoproductos",
+      "c": "Según el CAA, la designación genérica de huevo corresponde exclusivamente al huevo de gallina (Gallus gallus); los de otras aves deben especificar la especie.\n\n• Estructura y composición:\n  - Cáscara (~10 %): carbonato de calcio poroso recubierto por una cutícula proteica que impide el ingreso microbiano (no debe lavarse antes del almacenamiento porque se remueve la cutícula).\n  - Clara o albumen (~60 %): solución acuosa (~88 % agua) de proteínas como ovoalbúmina, conalbúmina (quela hierro), ovomucoide (inhibidor de tripsina termorresistente) y lisozima (actividad bacteriolítica).\n  - Yema (~30 %): emulsión compleja rica en lípidos (~33 %, triglicéridos, fosfolípidos como lecitina y colesterol), lipoproteínas (lipovitelina, fosvitina) y pigmentos carotenoides (luteína, zeaxantina).\n\n• Envejecimiento y control de frescura: durante el almacenamiento se pierde CO₂ y agua a través de los poros, aumentando el tamaño de la cámara de aire (observable al ovoscopio), alcalinizándose la clara (pH sube de ~7,6 a >9,0), fluidificándose el albumen denso y debilitándose la membrana vitelina (la yema se aplana).\n• Propiedades funcionales tecnológicas: capacidad espumante de la clara (desnaturalización superficial de globulinas y ovoalbúmina por batido), poder emulsionante de la yema (lecitinas y lipoproteínas) y coagulación térmica (gelificación proteica entre 62 y 70 °C)."
+    },
+    {
+      "t": "Grasas y Aceites Comestibles",
+      "c": "Los lípidos alimentarios están constituidos mayoritariamente por triacilglicéridos (ésteres de glicerol con ácidos grasos). Se denominan aceites cuando son líquidos a 20 °C (predominio de ácidos grasos insaturados, origen vegetal) y grasas cuando son sólidos o semisólidos a esa temperatura (predominio de saturados, origen animal o modificados).\n\n• Obtención y refinación de aceites vegetales: extracción mecánica por prensado (aceites vírgenes como oliva de primera presión en frío) y extracción con solventes (hexano) en semillas oleaginosas. La refinación elimina impurezas indeseables mediante desgomado (remoción de fosfolípidos), neutralización alcalina (eliminación de ácidos grasos libres), decoloración o blanqueo (tierras activadas) y desodorización (destilación al vacío con arrastre de vapor).\n• Modificaciones industriales: hidrogenación catalítica (satura dobles enlaces elevando el punto de fusión; la hidrogenación parcial genera isómeros trans), interesterificación o transesterificación (reordena ácidos grasos en el glicerol sin formar grasas trans, base de margarinas modernas) y fraccionamiento.\n• Alteraciones y parámetros analíticos de control:\n  - Rancidez hidrolítica: liberación de ácidos grasos libres por lipasas o humedad; se evalúa mediante el índice de acidez.\n  - Rancidez oxidativa (autooxidación): ataque de radicales libres a dobles enlaces formando hidroperóxidos (etapa de iniciación y propagación) que luego se descomponen en aldehídos y cetonas volátiles (terminación). Se previene con antioxidantes primarios (tocoferoles, BHA, BHT, galatos) y sinérgicos quelantes (ácido cítrico). Se controla con el índice de peróxidos (etapa temprana) y ensayo de Kreis/TBA (etapa avanzada).\n  - Índices de caracterización: índice de yodo (grado de insaturación), índice de saponificación (inversamente proporcional al peso molecular medio de los ácidos grasos) e índice de refracción."
+    },
+    {
+      "t": "Cereales, Harinas y Panificación",
+      "c": "Los cereales (trigo, maíz, arroz, avena, cebada, centeno) aportan principalmente hidratos de carbono (almidón) y proteínas. Según el CAA, la denominación genérica «harina» sin otro calificativo corresponde exclusivamente al producto obtenido de la molienda del endospermo del grano de trigo (Triticum aestivum / durum).\n\n• Proteínas de los cereales y gluten: se clasifican según solubilidad (fracciones de Osborne) en solubles (albúminas en agua y globulinas en soluciones salinas, que no forman masa) e insolubles (prolaminas/gliadinas solubles en alcohol, que aportan extensibilidad, y glutelinas/gluteninas solubles en ácidos/álcalis diluidos, que aportan elasticidad y tenacidad). Al hidratarse y amasarse, gliadinas y gluteninas forman una red viscoelástica llamada gluten. Los alimentos libres de gluten (sin TACC: trigo, avena, cebada, centeno) deben contener ≤10–20 ppm según normativa.\n• Molienda del trigo y tipificación: tras limpieza, acondicionamiento hídrico y molienda gradual en cilindros estriados y lisos separados por tamices (plansichter), se obtienen harinas según su grado de extracción y contenido de cenizas: 0000 (más refinada, menor ceniza, ideal para pastelería), 000 (panificación), 00, 0, medio 0, harina integral/Graham (grano entero) y subproductos (semitín, salvado).\n• Bioquímica de la panificación y reología:\n  - Saccharomyces cerevisiae fermenta azúcares libres y maltosa (liberada a partir del almidón dañado por alfa y beta-amilasas; la actividad diastásica se mide por índice de maltosa o Falling Number) generando CO₂ (retenido por la red de gluten) y etanol.\n  - Reología: el farinógrafo de Brabender mide la absorción de agua y estabilidad al amasado; el alveógrafo de Chopin insufla aire en una lámina de masa midiendo tenacidad (P), extensibilidad (L), relación P/L y fuerza panadera (W > 90).\n  - Envejecimiento del pan: retrogradación y cristalización de la amilopectina, con migración de agua y endurecimiento de la miga.\n• Control de laboratorio: humedad, cenizas, gluten húmedo y seco, acidez y detección de mejoradores prohibidos como bromato de potasio."
+    },
+    {
+      "t": "Hortalizas, Frutas, Legumbres y Soja",
+      "c": "Las frutas y hortalizas presentan elevado contenido acuoso (80–95 %), fibra dietaria (celulosa, hemicelulosa, pectinas), vitaminas (C, folatos, provitamina A), minerales y compuestos bioactivos.\n\n• Fisiología post-cosecha y maduración: tras la cosecha continúan respirando y transpirando. Según su patrón respiratorio se clasifican en frutos climatéricos (presentan un pico respiratorio y de producción de etileno durante la maduración, pudiendo madurar fuera de la planta, ej. manzana, banana, tomate, palta) y no climatéricos (maduran gradualmente sin pico de etileno, ej. cítricos, uva, frutilla). El almacenamiento refrigerado y las atmósferas controladas (bajo O₂, alto CO₂) retardan la senescencia.\n• Pectinas y gelificación: polímeros de ácido galacturónico parcialmente metoxilados. Las pectinas de alto metoxilo (>50 % esterificación) gelifican en medio ácido (pH ~3,0) y alta concentración de sacarosa (55–65 %, base de mermeladas y jaleas); las de bajo metoxilo (<50 %) gelifican en presencia de iones Ca²⁺ sin requerir alto azúcar (aptas para productos reducidos en calorías).\n• Conservas vegetales y jugos: esterilización comercial (control estricto de Clostridium botulinum en alimentos de baja acidez con pH > 4,5) o acidificación/fermentación láctica (encurtidos, chucrut). Los jugos se obtienen por prensado, clarificación enzimática (pectinasas), desaireación y pasteurización.\n• Soja y derivados proteicos: leguminosa rica en proteínas de alto valor biológico (~38–40 %) y lípidos (~20 %). Del poroto desgrasado se obtienen harina de soja (~50 % proteína), concentrado proteico (~70 %, extracción de azúcares solubles) y aislado proteico (~90 %, precipitación isoeléctrica a pH 4,5), previo tratamiento térmico para inactivar factores antinutricionales (inhibidores de tripsina y hemaglutininas)."
+    },
+    {
+      "t": "Azúcares, Jarabes y Miel",
+      "c": "Los azúcares cumplen funciones edulcorantes, conservadoras (disminuyen aw), texturizantes, humectantes y participan en reacciones de pardeamiento no enzimático (Maillard y caramelización).\n\n• Sacarosa y jarabes derivados del almidón: la sacarosa (disacárido no reductor de glucosa + fructosa) se obtiene industrialmente de caña de azúcar o remolacha mediante extracción, clarificación (encalado/sulfitación), evaporación, cristalización y centrifugación. A partir del almidón de maíz se producen jarabes de glucosa (hidrólisis ácida o enzimática con alfa-amilasa y glucoamilasa, caracterizados por su Equivalente en Dextrosa, DE) y jarabes de alta fructosa (JMAF, isomerización enzimática con glucosa isomerasa).\n• Miel (CAA / fiscalización SENASA): producto alimenticio producido por abejas melíferas (Apis mellifera) a partir del néctar de las flores o secreciones de partes vivas de las plantas. Está compuesta principalmente por azúcar invertido (~38 % fructosa y ~31 % glucosa), máximo 18–20 % de humedad (medida por refractometría o destilación Dean-Stark) y máximo 8 % de sacarosa.\n• Indicadores de frescura, calentamiento y adulteraciones en miel:\n  - Actividad diastásica (amilasas) e invertasa: enzimas naturales aportadas por la abeja; disminuyen con el envejecimiento y se destruyen al calentar la miel por encima de 65 °C.\n  - Hidroximetilfurfural (HMF): aldehído cíclico formado por deshidratación de hexosas (fructosa) en medio ácido; aumenta exponencialmente con el calentamiento o almacenamiento prolongado (límite CAA ≤ 40 mg/kg).\n  - Ensayos de adulteración: reacción de Fiehe (detecta HMF procedente de azúcar invertido comercial con resorcina en HCl concentrado dando color rojo cereza) y precipitación de dextrinas en medio alcohólico (detecta agregado de jarabe de glucosa)."
+    },
+    {
+      "t": "Bebidas Fermentadas: Vino y Cerveza",
+      "c": "La fermentación alcohólica es un proceso bioquímico anaeróbico y exotérmico realizado por levaduras (principalmente Saccharomyces cerevisiae) que transforman hexosas en etanol y CO₂, controlando temperatura (<30–32 °C; a ≥55 °C mueren), pH, nutrientes (fosfato de amonio) y ausencia de oxígeno.\n\n• Vinificación (Ley Nacional de Vinos 14.878 / INV): producto obtenido exclusivamente por fermentación alcohólica total o parcial de la uva fresca o del mosto de uva.\n  - Composición de la uva: zona interna alrededor de semillas (máxima concentración de azúcares y ácido málico), zona media (ácido tartárico) y zona externa/hollejo (sales de potasio, pigmentos antocianos, taninos y compuestos aromáticos).\n  - Etapas: molienda/prensado para obtener el mosto, sulfitado (SO₂ como antiséptico selectivo y antioxidante), fermentación alcohólica en cuatro fases (demora, exponencial, estacionaria y declinante al superar ~15–17 % de etanol), descube, trasiego, clarificación (eliminación de pectinas y proteínas termolábiles), estabilización y embotellado. En vinos espumosos (champagne/cava) se realiza una segunda fermentación en botella con adición de licor de tiraje.\n  - Fermentación maloláctica: bacterias lácticas transforman el ácido málico (dicarboxílico, más agresivo) en ácido láctico (monocarboxílico, más suave) y CO₂, reduciendo la acidez titulable; deseable en vinos tintos de guarda pero no en blancos frutados.\n  - Categorías de añejamiento: vino de guarda/crianza (≥2 años, mín. 6 meses en barrica), reserva (≥3 años, mín. 1 año en madera) y gran reserva (≥5 años, mín. 2 años en madera).\n  - Control analítico del vino: grado alcohólico (destilación y picnometría/densimetría, típicamente 9–14 % v/v), extracto seco, azúcares reductores (secos vs. dulces), acidez total (expresada en ácido tartárico), acidez volátil (ácido acético separado por arrastre con vapor, indicador de picado acético por Acetobacter), SO₂ libre y total, metanol (hidrólisis de pectinas) y sorbitol.\n• Cerveza: bebida resultante de fermentar mediante levaduras cerveceras (S. cerevisiae en fermentación alta/Ale; S. pastorianus en fermentación baja/Lager) un mosto elaborado con malta de cebada germinada y tostada (fuente de alfa y beta-amilasas), agua, lúpulo (aporta amargor por ácidos alfa/humulonas, aroma y acción bacteriostática) y adjuntos."
+    },
+    {
+      "t": "Productos Estimulantes (Café, Té, Yerba Mate y Cacao)",
+      "c": "Los productos estimulantes son coadyuvantes de la alimentación que contienen alcaloides derivados de la purina (metilxantinas): cafeína (café, té, yerba mate, guaraná), teofilina (té) y teobromina (cacao). Actúan como antagonistas competitivos de los receptores de adenosina A1 y A2A en el SNC (aumentan el estado de alerta y reducen la fatiga) y producen vasodilatación periférica, diuresis y estimulación cardiorrespiratoria.\n\n• Café (Coffea arabica / canephora): semilla del fruto del cafeto. El café verde se somete a tostación (100–200 °C) en cuatro etapas (deshidratación a ~50 °C, pardeamiento/pirólisis a ~100 °C, liberación de volátiles a ~150 °C y expansión/caramelización a ~180 °C), aumentando >50 % su volumen, disminuyendo su humedad a <3,5 % y reduciendo parte de la cafeína (de ~2,5 % a ~1,3 %) y ácidos orgánicos (fórmico/acético; si el pH es <4,8 puede cortar la leche).\n  - Variedades comerciales: café tostado, café torrado (tostado con adición de hasta 10 % de azúcares, extracto acuoso máx. 38 %), café descafeinado (extracción del complejo clorogenato-cafeína con acetato de etilo o CO₂ supercrítico) y café instantáneo (extracción acuosa a presión y secado spray). Queda prohibida la mezcla de café con sucedáneos (cebada, achicoria, soja tostada) o café agotado.\n• Té (Camellia sinensis): según el grado de oxidación enzimática (polifenoloxidasa) de sus hojas se clasifica en té verde (sin oxidar, inactivación térmica inicial), té oolong (semioxidado) y té negro (oxidación completa, formación de teaflavinas y tearubiginas).\n• Yerba mate (Ilex paraguariensis): hojas y ramas secas, ligeramente tostadas (sapecado, que inactiva enzimas oxidativas manteniendo el color verde) y estacionadas. Adulteraciones frecuentes: exceso de palo (>35 % en yerba elaborada con palo) o presencia de vegetales extraños (detectables por histología/método de cortes).\n• Cacao y chocolate (Theobroma cacao): semillas fermentadas, secadas y tostadas. La pasta de cacao prensada separa la manteca de cacao (grasa polimórfica que funde cerca de 34–36 °C, responsable del brillo y fundido en boca tras el templado) y el polvo de cacao."
+    },
+    {
+      "t": "Alimentos Dietéticos, Enriquecidos y Suplementos (CAA)",
+      "c": "El Capítulo XVII del CAA regula los alimentos dietéticos o para regímenes especiales: productos envasados preparados especialmente que se diferencian de los alimentos corrientes por su composición o modificaciones físicas, químicas o biológicas, destinados a satisfacer necesidades nutricionales particulares de personas sanas o en estados fisiológicos específicos. No se venden bajo receta ni pueden atribuirse propiedades terapéuticas o preventivas de enfermedades en sus rótulos.\n\n• Clasificación según el CAA:\n  1. Alimentos para grupos poblacionales sanos específicos (lactantes, embarazadas, adultos mayores): los nutrientes aportados deben cubrir entre 20 % y 100 % de la ingesta diaria recomendada por porción (controlando toxicidad de hierro, potasio y vitaminas liposolubles).\n  2. Alimentos fortificados, adicionados y restaurados: fortificados (incrementan nutrientes para poblaciones con requerimientos aumentados), adicionados (incorporan nutrientes que el alimento no posee naturalmente, ej. yogur con fibra o hierro) y restaurados (reponen nutrientes perdidos en el procesamiento, ej. vitaminas A y D en leche descremada).\n  3. Alimentos modificados en su composición (estados fisiológicos particulares):\n     - Reducido en calorías: ≤70 % del valor calórico del alimento corriente equivalente. Bajas calorías: ≤40 kcal/100 g (≤20 kcal/100 mL en bebidas).\n     - Reducido en lípidos: disminución ≥50 % respecto al original.\n     - Bajo contenido de lactosa: ≤5 % de la lactosa del alimento de referencia.\n     - Bajo contenido de sodio: 40–120 mg Na/100 g; muy bajo contenido de sodio: <40 mg Na/100 g.\n     - Libre de gluten (Sin TACC): apto para celíacos.\n  4. Alimentos enriquecidos: adicionados de nutrientes esenciales por mandato estatal/salud pública para corregir carencias endémicas poblacionales mediante vehículos masivos y económicos (harina de trigo enriquecida con hierro y vitaminas B por Ley 25.630; sal yodada para prevenir bocio endémico).\n  5. Suplementos dietarios y alimentos con propóleos: aportan nutrientes (vitaminas, minerales, lípidos marinos, proteínas) en formas farmacéuticas (cápsulas, comprimidos, polvos) dentro de límites fijados por INAL/ANMAT."
+    },
+    {
+      "t": "Envases Alimentarios y Gestión de Calidad",
+      "c": "Según el CAA, envase alimentario es todo recipiente destinado a contener alimentos desde su fabricación hasta su entrega al consumidor, protegiéndolos de agentes externos, alteraciones y contaminaciones.\n\n• Aptitud bromatológica e interacción envase-alimento:\n  - Migración global y específica: transferencia de componentes desde el material del envase hacia el alimento (monómeros residuales, plastificantes, metales pesados). Debe mantenerse por debajo de los límites toxicológicos establecidos por CAA/Mercosur mediante ensayos con simulantes alimentarios (acuoso, ácido, alcohólico, graso).\n  - Permeabilidad (barrera a O₂, vapor de agua, CO₂ y luz) y sorción (escalping de compuestos aromáticos del alimento hacia el polímero).\n  - Materiales: vidrio (inerte, impermeable, frágil), metales (hojalata y aluminio con barnices sanitarios internos para evitar corrosión y migración de Sn/Fe), plásticos (PET, PEAD, PP, PVC con control de cloruro de vinilo monómero, multicapas coextruidas) y celulósicos (requieren recubrimiento barrera cuando contactan alimentos húmedos o grasos).\n\n• Aseguramiento de la calidad en la industria y laboratorio bromatológico:\n  - Sistemas preventivos: Buenas Prácticas de Manufactura (BPM / GMP), Procedimientos Operativos Estandarizados de Saneamiento (POES / SSOP) y Análisis de Peligros y Puntos Críticos de Control (HACCP, identificando peligros físicos, químicos y biológicos y fijando límites críticos).\n  - Acreditación de laboratorios de ensayo: norma ISO/IEC 17025 (competencia técnica, validación de métodos analíticos, trazabilidad metrológica y participación en ensayos interlaboratorio)."
+    }
+  ]
+}
