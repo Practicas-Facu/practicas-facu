@@ -428,7 +428,7 @@ function reveal(q){
 const isNum=q=>{const o=q.o||[];if(!o.length||!/\d/.test(q.q))return false;const n=o.filter(x=>/^\s*[-−~≈<>]?\s*\d/.test(x)||/\d+([.,]\d+)?\s*(mg|g|kg|µg|ug|ng|mL|ml|L|dL|h|hs|min|%|M|mM|mol|mmol|mEq|UI|U|nm|ppm)\b/i.test(x)).length;return n>=Math.ceil(o.length/2)};
 function why(q){
   const a=$('#after .ans');if(!a||a.querySelector('.why2'))return;const num=isNum(q);
-  const box=document.createElement('div');box.className='blk main why2';box.innerHTML=`<h4>${num?'Paso a paso hasta la respuesta':'Por qué es esa la respuesta'}</h4><div class="ai serif">${sampleFn?'Armando la explicación…':'Para ver esta explicación esta pregunta todavía no tiene respuesta pre-redactada en el banco.'}</div>`;
+  const box=document.createElement('div');box.className='blk main why2';box.innerHTML=`<h4>${num?'Paso a paso hasta la respuesta':'Por qué es esa la respuesta'}</h4><div class="ai serif">${sampleFn?'Armando la explicación…':'Para ver esta explicación hace falta habilitar el permiso para consultar a Claude.'}</div>`;
   const v=a.querySelector('.verdict');(v?v.after(box):a.prepend(box));const b=$('#why');if(b)b.remove();if(!sampleFn)return;const out=box.querySelector('.ai');
   const corr=q.k==='ms'?q.c.map(i=>LET[i]+') '+q.o[i]).join('; '):q.k==='mc'?LET[q.c]+') '+q.o[q.c]:(q.c?'Verdadero':'Falso');
   const mine=S.ans?.i!=null&&!S.ans.right?(q.k==='ms'?`El alumno marcó: ${S.ans.i.map(i=>LET[i]).join(', ')||'ninguna'}.`:q.k==='mc'?`El alumno eligió ${LET[S.ans.i]}) ${q.o[S.ans.i]}.`:`El alumno respondió ${S.ans.i?'Verdadero':'Falso'}.`):'';
@@ -448,7 +448,7 @@ function abbrs(q){
 function abbrBlock(q){const l=abbrs(q);return l.length?`<details class="blk abbr" open><summary><b>Abreviaturas de esta pregunta</b></summary><dl>${l.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl></details>`:''}
 function annex(q,el){
   const out=el.querySelector('.ai');if(el.dataset.done)return;el.dataset.done=1;
-  if(!sampleFn){out.textContent='Este anexo todavía no tiene texto pre-redactado en el banco de preguntas.';return}
+  if(!sampleFn){out.textContent='Para ver el anexo hace falta habilitar el permiso para consultar a Claude.';return}
   const T=(DM().teoria||[]).find(x=>x.t===q.t);const ctx=T?[T.tit,...(T.p||[])].join('\n').slice(0,3500):'';
   const prompt=`Sos docente de Farmacia en Argentina. Escribí un ANEXO DE TEORÍA que desarrolle completo el tema de esta pregunta, para estudiar (no para copiar en el examen). Español rioplatense, texto plano sin markdown; usá títulos cortos en MAYÚSCULAS seguidos de dos puntos y guiones para las listas. Entre 350 y 600 palabras. Secciones sugeridas: CONCEPTO, FUNDAMENTO O MECANISMO, CLASIFICACIÓN O TIPOS (si aplica), EJEMPLOS, RELACIÓN CON OTROS TEMAS, ERRORES FRECUENTES EN EXAMEN. Basate en la respuesta modelo${ctx?' y en el resumen de la cátedra':''}; no contradigas esa información.\n\nMateria: ${matOf(q.m).nombre}. Tema: ${q.t}.\nPregunta: ${q.q}\nRespuesta modelo: ${q.a||'(no hay: redactala vos)'}\n${q.kp?.length?'Puntos clave:\n- '+q.kp.join('\n- ')+'\n':''}${q.w?'Explicación: '+q.w+'\n':''}${ctx?'\nResumen de la cátedra:\n'+ctx:''}`;
   out.textContent='Desarrollando el tema…';
@@ -456,7 +456,7 @@ function annex(q,el){
 }
 function correct(q,mine){
   const a=$('#after .ans');if(!a||a.querySelector('.fix'))return;const has=mine&&mine.length>=10;
-  const box=document.createElement('div');box.className='blk main fix';box.innerHTML=`<h4>${has?'Corrección y cómo escribirla en el examen':'Cómo escribirla en el examen'}</h4><div class="ai serif">${sampleFn?(has?'Leyendo lo que escribiste…':'Armando la respuesta…'):'Para esto esta pregunta todavía no tiene respuesta pre-redactada en el banco.'}</div>`;
+  const box=document.createElement('div');box.className='blk main fix';box.innerHTML=`<h4>${has?'Corrección y cómo escribirla en el examen':'Cómo escribirla en el examen'}</h4><div class="ai serif">${sampleFn?(has?'Leyendo lo que escribiste…':'Armando la respuesta…'):'Para esto hace falta habilitar el permiso para consultar a Claude.'}</div>`;
   a.prepend(box);const b=$('#exam');if(b)b.remove();if(!sampleFn)return;const out=box.querySelector('.ai');
   const exam=`Cómo escribirla en el examen: una respuesta lista para volcar en un parcial escrito de 2 horas, entre 120 y 200 palabras. Ordenala así: una definición o idea central en una o dos frases; el desarrollo (mecanismo, causas o pasos) en 3 a 6 puntos cortos encadenados con flechas o conectores; un ejemplo o dato clínico/práctico si suma; y una frase de cierre. Si ayuda, sumá un esquema simple en texto que se pueda dibujar en 1 minuto (por ejemplo A → B → C, o una tabla de 2 columnas), nunca un dibujo detallado. Usá el vocabulario técnico que espera la cátedra, sin relleno ni introducciones.`;
   const fix=`Primero corregí lo que escribió el alumno con exactamente estas cuatro líneas:\nVeredicto: completa, a medias o incompleta (y cuántos puntos clave cubrió de cuántos).\nBien: lo que acertó, en una frase.\nFaltó o está mal: lo concreto que omitió o dijo mal, nombrando el concepto exacto.\nRepasá: la parte puntual de la teoría que tiene que volver a leer.\nDespués dejá una línea en blanco y escribí la sección «${exam}»`;
@@ -590,7 +590,7 @@ async function viewRanking(){
   <p class="note">«Resueltas» cuenta cada pregunta una vez; «bien» y «mal» cuentan todos los intentos (las respuestas «más o menos» suman medio y medio). El avance es resueltas sobre el total de la materia.</p>
   <h2>Ranking</h2><div id="rkb"></div>`;
   const box=$('#rkb');
-  if(!rkDb||!myId){box.innerHTML='<p class="note">En la versión web de GitHub Pages tu progreso se guarda localmente en este navegador (podés exportarlo o importarlo desde la pestaña Ajustes).</p>';return}
+  if(!rkDb||!myId){box.innerHTML='<p class="note">El ranking necesita que hayas iniciado sesión en Claude. Tus estadísticas de arriba igual funcionan.</p>';return}
   if(!P.rank){box.innerHTML=`<p class="note">El ranking es opcional. Si te sumás, los demás van a ver tu nombre y tus totales (resueltas, bien, mal, aciertos y avance por materia); nunca tus respuestas. Podés salir cuando quieras.</p><button class="btn pri" id="join">Sumarme al ranking</button>`;
     $('#join').onclick=async()=>{P.rank=true;rankDirty=true;save();await pushRank();viewRanking()};return}
   box.innerHTML=`<div class="acts" style="margin-bottom:10px"><select class="inp" id="rkm" style="max-width:260px"><option value="">General (todas las materias)</option>${ms.map(m=>`<option value="${esc(m.key)}" ${m.key===rkMat?'selected':''}>${esc(m.nombre)}</option>`).join('')}</select>
