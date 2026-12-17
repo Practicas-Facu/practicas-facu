@@ -27,6 +27,21 @@ button{cursor:pointer}
 :root.calm *,:root.calm *::before,:root.calm *::after{animation:none!important;transition:none!important}
 :root.easy body,:root.easy .serif{font-family:"Atkinson Hyperlegible",Verdana,sans-serif}
 :root.big body{font-size:18px}:root.big .q{font-size:clamp(20px,2.6vw,24px)}:root.big .opt{font-size:18px}
+.qtab{margin:12px 0;overflow-x:auto}.qtab table{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.95em}.qtab th,.qtab td{border:1px solid rgba(128,128,128,.45);padding:5px 12px;text-align:center;white-space:nowrap}.qtab th{background:rgba(128,128,128,.15);font-weight:600}.qtabc{font-size:.85em;opacity:.8;margin-bottom:4px}.qfig{margin:14px 0 6px}.qfig img{display:block;width:100%;max-width:760px;height:auto;border-radius:10px;background:#fff}.qfig figcaption{font-size:.82em;opacity:.75;margin-top:6px}
+.clist{display:grid;gap:8px}.crow{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;border:1px solid var(--line);border-left:5px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--bg)}
+.crow.sA,.crow.sP,.crow.sE{border-left-color:var(--ok)}.crow.sR{border-left-color:#d68910}.crow.sC{border-left-color:var(--ac)}
+.cname{flex:1 1 320px;min-width:0}.cin{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.cin .inp{min-height:40px;width:auto}.cin select.inp{max-width:250px}.cin .cn{width:5em}.cin .ca{width:7em}.cname{flex:1 1 380px}.cl{font-size:13px;color:var(--mute);display:flex;gap:6px;align-items:center}
+.cmeta{font-size:13px;color:var(--mute)}.cb{display:inline-block;font-size:12.5px;border-radius:999px;padding:2px 10px;margin:4px 6px 0 0;border:1px solid var(--line)}
+.cb.ok{color:var(--ok);border-color:var(--ok)}.cb.ok2{color:var(--ac);border-color:var(--ac)}.cb.no{color:var(--mute)}
+.ccl{display:flex;flex-wrap:wrap;gap:6px}.ccp{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;background:var(--panel)}
+.cprog{display:grid;gap:6px;max-width:520px;margin:12px 0}.cprog>div{display:grid;grid-template-columns:5em 1fr 4em;gap:10px;align-items:center;font-size:14px}
+.cplan{margin:10px 0 16px}.lnk{border:0;background:none;color:var(--ac);font-weight:600;padding:2px 4px;cursor:pointer}
+.cal{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}.calc{border:1px solid var(--line);border-radius:12px;padding:12px 16px;background:var(--bg)}.calc h3{margin:0 0 8px;font-size:16px}
+.calc dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:6px 12px;font-size:14px}.calc dt,.calc dd{min-width:0;width:auto;overflow-wrap:break-word}.calc dt{color:var(--mute)}.calc dd{margin:0}
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}.doc{border:1px solid var(--line);border-radius:12px;padding:12px 16px;background:var(--bg)}.doc p{margin:6px 0;color:var(--mute);font-size:14px}
+.cbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:8px 0}.cgw{overflow-x:auto}.cg{border-collapse:collapse;table-layout:fixed;width:100%;min-width:560px;font-size:13px}.cg thead th:first-child{width:72px}.cg th,.cg td{border:1px solid var(--line);padding:6px;vertical-align:top;text-align:left}.cg thead th{text-align:center}.cg td.oc{background:color-mix(in srgb,var(--ac) 14%,transparent)}.cg td.pisa{background:color-mix(in srgb,var(--ko) 20%,transparent)}.cg td span{display:block;font-weight:600}.cg td em{color:var(--ko);font-style:normal;font-size:12px}.ccoms{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.ccom{border:1px solid var(--line);background:var(--bg);color:inherit;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit;font-size:13px}.ccom.on{background:var(--ac);color:#fff;border-color:var(--ac)}.ccom.warn{border-color:var(--ko)}.csum{margin:6px 0 10px}.ko{color:var(--ko)}.okc{color:var(--ok,#2e7d32)}
+.dl{font-weight:600;color:var(--ac);text-decoration:none}.faq{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:8px 0;background:var(--bg)}.faq summary{cursor:pointer;font-weight:600}
+.sayx{margin-left:14px}
 </style>
 </head>
 <body>
@@ -80,6 +95,10 @@ main{max-width:1240px;margin:auto;padding:20px max(16px,4vw) 80px}
     <button class="tab" data-v="buscar">Buscar</button>
     <button class="tab" data-v="progreso">Progreso</button>
     <button class="tab" data-v="ranking">Ranking</button>
+    <button class="tab" data-v="carrera">Mi carrera</button>
+    <button class="tab" data-v="consultas">Consultas</button>
+    <button class="tab" data-v="faq">Preguntas frecuentes</button>
+    <button class="tab" data-v="cursada">Armá tu cursada</button>
     <button class="tab" data-v="ajustes">Ajustes</button>
     <span class="sync" id="sync">Guardado en este dispositivo</span>
   </nav>
@@ -287,7 +306,7 @@ let dirty=false, dbDoc=null, dbReady=false, saveT=null, rankDirty=false, rkDb=nu
 function save(){dirty=true;rankDirty=true;try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}clearTimeout(saveT);saveT=setTimeout(push,4000)}
 async function push(){pushRank();if(!dbDoc||!dbReady||!dirty)return;dirty=false;try{const {custom,...rest}=P;await dbDoc.set({json:JSON.stringify(rest),at:Date.now()});setSync('Sincronizado entre tus dispositivos')}catch(e){setSync('No se pudo sincronizar; queda guardado acá');dirty=true}}
 function setSync(t){$('#sync').textContent=t}
-function merge(o){if(!o)return;for(const[id,r]of Object.entries(o.items||{})){const m=P.items[id];if(!m||(r.l||0)>(m.l||0))P.items[id]=r}for(const[d,n]of Object.entries(o.days||{}))P.days[d]=Math.max(P.days[d]||0,n)}
+function merge(o){if(!o)return;for(const[id,r]of Object.entries(o.items||{})){const m=P.items[id];if(!m||(r.l||0)>(m.l||0))P.items[id]=r}for(const[d,n]of Object.entries(o.days||{}))P.days[d]=Math.max(P.days[d]||0,n);if(o.carrera&&(o.carrera.l||0)>((P.carrera&&P.carrera.l)||0))P.carrera=o.carrera}
 
 const rec=id=>P.items[id]||(P.items[id]={b:0,d:0,ok:0,ko:0,l:0});
 function grade(id,g){const r=rec(id),now=Date.now();if(g===2){r.b=Math.min(5,(r.b||0)+1);r.ok++}else if(g===1){r.b=Math.max(1,r.b||1);r.ok+=.5;r.ko+=.5}else{r.b=1;r.ko++}r.d=now+(g===0?10*60e3:BOX[r.b]*DAY);r.l=now;r.r=g;const t=today();P.days[t]=(P.days[t]||0)+1;save()}
@@ -367,7 +386,7 @@ function viewCard(){
   const ring=`<svg class="ring" viewBox="0 0 44 44" aria-label="Avance ${S.i} de ${S.list.length}"><circle class="bg" cx="22" cy="22" r="18"/><circle class="fg" cx="22" cy="22" r="18" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-fr)}" transform="rotate(-90 22 22)"/><text x="22" y="26" text-anchor="middle">${S.i+1}</text></svg>`;
   const head=`<div class="bar"><button class="btn ghost" id="quit">← Salir</button>${vis()?ring:''}<div class="prog" aria-label="Avance"><i style="width:${fr*100}%"></i></div><span>${S.i+1} / ${S.list.length}</span>${S.streak>=2&&vis()?`<span class="streak" id="stk">Racha ×${S.streak}</span>`:''}${S.mode==='sim'?'<span class="timer" id="tm"></span>':''}</div>`;
   const meta=`<div class="meta"><span class="tag tema"><span class="dot" style="background:${tcol(q.t)}"></span>${esc(q.t)}</span><span class="tag">${TIPOS[q.k]}</span>${(q.ex||[]).map(e=>`<span class="tag">${EXN[e]||esc(e)}</span>`).join('')}${q.rep>=2?`<span class="tag rep">★ en ${q.rep} exámenes</span>`:''}${r?`<span class="tag">Caja ${r.b}</span>`:'<span class="tag">Nueva</span>'}<button class="fav" id="fav" aria-pressed="${!!r?.f}" aria-label="Marcar pregunta">★</button></div>`;
-  let body=`<p class="q serif">${fmt(q.q)}</p>`;
+  let body=`<p class="q serif">${fmt(q.q)}</p>`+(q.tab||[]).map(t=>`<div class="qtab">${t.c?`<div class="qtabc">${esc(t.c)}</div>`:''}<table><thead><tr>${t.h.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.r.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`).join('')+(q.fig?`<figure class="qfig"><a href="${esc(q.fig)}" target="_blank" rel="noopener"><img src="${esc(q.fig)}" alt="${esc(q.figc||'Gráfico de la pregunta')}"></a>${q.figc?`<figcaption>${esc(q.figc)}</figcaption>`:''}</figure>`:'');
   if(q.k==='prob'){if(q.tit)body=`<p class="src">${esc(q.tit)}</p>`+body;if(q.d?.length)body+=`<h4>Datos</h4><ul class="data">${q.d.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;if(q.pi)body+=`<p class="pide">Te piden: ${esc(q.pi)}</p>`}
   if(q.k==='ms')body+=`<p class="pide">Marcá todas las correctas y tocá «Corregir».</p><div class="opts" id="opts">${q.o.map((o,i)=>`<button class="opt" data-i="${i}" aria-pressed="false"><span class="l">${LET[i]})</span><span>${esc(o)}</span></button>`).join('')}</div><div class="acts"><button class="btn pri" id="chk">Corregir</button><span class="kbd">letras para marcar · Enter para corregir</span></div>`;
   else if(q.k==='mc')body+=`<div class="opts" id="opts">${q.o.map((o,i)=>`<button class="opt" data-i="${i}"><span class="l">${LET[i]})</span><span>${esc(o)}</span></button>`).join('')}</div>`;
@@ -469,11 +488,27 @@ function explain(q){
   const kp=q.kp?.length?`<div class="blk main"><h4>Puntos clave que tiene que tener tu respuesta</h4><div class="kp">${q.kp.map((k,i)=>`<label><input type="checkbox" data-kp="${i}"> <span class="serif">${esc(k)}</span></label>`).join('')}</div></div>`:'';
   const les=L?`<details class="blk"><summary><b>Mini clase: ${esc(L.title||'')}</b></summary>${L.explain?`<p class="serif">${esc(L.explain)}</p>`:''}${L.steps?.length?`<ol>${L.steps.map(x=>`<li class="serif">${esc(x)}</li>`).join('')}</ol>`:''}${L.distinguish?`<p class="serif"><b>No confundir:</b> ${esc(L.distinguish)}</p>`:''}</details>`:'';
   setTimeout(()=>{const b=$('#saya');if(b)b.onclick=()=>say(b,[q.a,q.w,q.x].filter(Boolean).join('. '))},0);
-  return (tts?`<div>${sayBtn('saya','Escuchar la respuesta')}</div>`:'')+kp+(q.a?B(q.k==='prob'?'Respuesta final':q.kp?'Respuesta modelo':'Respuesta',q.a,q.kp?'':'main'):B('Respuesta','Esta pregunta viene de un cuestionario de la cátedra que no trae respuestas. Tocá «Cómo escribirla en el examen» y Claude arma la respuesta modelo (o escribí la tuya y te la corrige).','main'))+B('Por qué',q.w)+B('Por qué no las otras',q.wn)+B('Dicho fácil',q.x)+B('Chequeo',q.chk)+B('Ojo',q.ojo,'warn')+les+(q.src?`<p class="src">Tomada en: ${esc(q.src)}</p>`:'')+(q.k==='open'||q.kp?.length?`<details class="blk anx"><summary><b>Anexo de teoría: el tema desarrollado completo</b></summary><div class="ai serif"></div>${(DM().teoria||[]).some(x=>x.t===q.t)?'<p><a class="btn" href="#teoria">Ver el resumen del tema en la pestaña Teoría</a></p>':''}</details>`:'')+abbrBlock(q);
+  return (tts?`<div>${sayBtn('saya','Escuchar la respuesta')}</div>`:'')+kp+(q.a?B(q.k==='prob'?'Respuesta final':q.kp?'Respuesta modelo':'Respuesta',q.a,q.kp?'':'main'):B('Respuesta','Esta pregunta viene de un cuestionario de la cátedra que no trae respuestas. Tocá «Cómo escribirla en el examen» y Claude arma la respuesta modelo (o escribí la tuya y te la corrige).','main'))+(q.afig?`<div class="blk"><h4>Gráfico de la respuesta</h4><figure class="qfig"><a href="${esc(q.afig)}" target="_blank" rel="noopener"><img src="${esc(q.afig)}" alt="${esc(q.afigc||'Gráfico de la respuesta')}" loading="lazy"></a>${q.afigc?`<figcaption>${esc(q.afigc)}</figcaption>`:''}</figure></div>`:'')+B('Por qué',q.w)+B('Por qué no las otras',q.wn)+B('Dicho fácil',q.x)+B('Chequeo',q.chk)+B('Ojo',q.ojo,'warn')+les+(q.src?`<p class="src">Tomada en: ${esc(q.src)}</p>`:'')+(q.k==='open'||q.kp?.length?`<details class="blk anx"><summary><b>Anexo de teoría: el tema desarrollado completo</b></summary><div class="ai serif"></div>${(DM().teoria||[]).some(x=>x.t===q.t)?'<p><a class="btn" href="#teoria">Ver el resumen del tema en la pestaña Teoría</a></p>':''}</details>`:'')+abbrBlock(q);
 }
-let sampleFn=null, tts=null;
+let sampleFn=null, tts=null; new MutationObserver(()=>{if(!SAY)return;document.querySelectorAll('.say:not(.sayx)').forEach(x=>{if(!x.dataset.k&&x.id&&SAY.btn===x.id)x.dataset.k=SAY.key});sayLabel()}).observe(document.body,{childList:true,subtree:true});
 const plain=q=>[q.q,...(q.o||[]).map((o,i)=>LET[i]+') '+o)].join('. ');
-async function say(btn,text){if(!tts)return;try{if(btn.getAttribute('aria-pressed')==='true'){tts.stop();btn.setAttribute('aria-pressed','false');return}document.querySelectorAll('.say').forEach(b=>b.setAttribute('aria-pressed','false'));btn.setAttribute('aria-pressed','true');await tts.speak(String(text).slice(0,1990),{rate:P.rate||1})}catch(e){}btn.setAttribute('aria-pressed','false')}
+let SAY=null,ttsState='idle';
+const splitTxt=t=>{const out=[];String(t).replace(/\s+/g,' ').split(/(?<=[.!?;:])\s+/).forEach(s=>{s=s.trim();if(!s)return;while(s.length>380){let k=s.lastIndexOf(',',380);if(k<120)k=s.lastIndexOf(' ',380);if(k<1)k=380;out.push(s.slice(0,k+1));s=s.slice(k+1).trim()}if(s)out.push(s)});return out.length?out:[String(t).slice(0,380)]};
+const sayKey=t=>{let h=0;const s=String(t);for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return s.length+':'+h};
+function sayLabel(){document.querySelectorAll('.say:not(.sayx)').forEach(b=>{if(!b.dataset.l)b.dataset.l=b.textContent;const mine=SAY&&b.dataset.k===SAY.key;const st=mine?(SAY.paused?'paused':'play'):'idle';const ap=st==='play'?'true':'false';if(b.getAttribute('aria-pressed')!==ap)b.setAttribute('aria-pressed',ap);const tx=st==='play'?'⏸ Pausar':st==='paused'?'▶ Continuar':b.dataset.l;if(b.textContent!==tx)b.textContent=tx;let x=b.nextElementSibling&&b.nextElementSibling.classList.contains('sayx')?b.nextElementSibling:null;if(st!=='idle'&&!x){x=document.createElement('button');x.className='say sayx';x.textContent='↺ Escuchar desde el principio';x.onclick=()=>{const t=SAY&&SAY.text;try{tts.stop()}catch(e){}try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}SAY=null;sayLabel();if(t)say(b,t)};b.after(x)}if(st==='idle'&&x)x.remove()})}
+let NAVV=null;function navVoice(){const ss=window.speechSynthesis;if(!ss)return null;const v=ss.getVoices();return v.find(x=>/es[-_]AR/i.test(x.lang))||v.find(x=>/es[-_](419|US|MX|UY|CL|CO)/i.test(x.lang))||v.find(x=>/^es/i.test(x.lang))||null}
+function navRun(from){const s=SAY,ss=window.speechSynthesis;ss.cancel();s.paused=false;s.nav=true;const v=navVoice();sayLabel();
+  s.lines.slice(from).forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);if(v){u.voice=v;u.lang=v.lang}else u.lang='es-AR';u.rate=P.rate||1;u.onstart=()=>{if(SAY===s)s.idx=from+i};
+    if(i===s.lines.length-from-1)u.onend=()=>{if(SAY===s&&!s.paused){SAY=null;sayLabel()}};ss.speak(u)})}
+function sayRun(from){const s=SAY;if(!s)return;if(P.voice==='nav'&&window.speechSynthesis)return navRun(from);s.paused=false;s.user=false;const o=Object.assign({rate:P.rate||1},P.voice?{voice:P.voice}:{});const lines=s.lines.slice(from).map((t,i)=>Object.assign({text:t,id:String(from+i)},o));sayLabel();tts.speak(lines,o).then(()=>{if(SAY===s){SAY=null;sayLabel()}}).catch(()=>{if(SAY===s&&!s.done){s.paused=true;sayLabel()}})}
+async function say(btn,text){if(!tts)return;const key=sayKey(text);btn.dataset.k=key;
+  if(SAY&&SAY.key===key){
+    if(SAY.nav){const ss=window.speechSynthesis;if(!SAY.paused){SAY.paused=true;ss.pause()}else{SAY.paused=false;ss.resume();if(!ss.speaking&&!ss.pending)sayRun(SAY.idx)}sayLabel();return}
+    if(!SAY.paused){SAY.user=true;SAY.paused=true;try{if(ttsState==='speaking'&&tts.pause)tts.pause();else tts.stop()}catch(e){try{tts.stop()}catch(_){}}sayLabel();return}
+    if(ttsState==='paused'&&tts.resume){try{tts.resume();SAY.paused=false;sayLabel();return}catch(e){}}
+    sayRun(SAY.idx);return}
+  if(SAY){SAY.done=true;try{tts.stop()}catch(e){}try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}}
+  SAY={key,btn:btn.id||'',text,lines:splitTxt(String(text).slice(0,12000)),idx:0,paused:false};sayRun(0)}
 const sayBtn=(id,label)=>tts?`<button class="say" id="${id}" aria-pressed="false">${label}</button>`:'';
 const aiBtn=()=>sampleFn?'<button class="btn" id="ai">Explicámelo de otra forma</button>':'';
 function bindAfter(q){
@@ -625,14 +660,14 @@ function viewAjustes(){
    <button class="chip" data-opt="easy" aria-pressed="${!!P.easy}">Letra de lectura fácil</button>
    <button class="chip" data-opt="big" aria-pressed="${!!P.big}">Letra grande</button>
    <button class="chip" data-opt="calm" aria-pressed="${!!P.calm}">Sin movimiento</button>
-  </div>${tts?`<label for="rt">Velocidad de la voz</label><br><select id="rt" class="inp" style="max-width:200px">${[0.8,0.9,1,1.15,1.3].map(r=>`<option value="${r}" ${r===(P.rate||1)?'selected':''}>${r}×</option>`).join('')}</select>`:''}</div>
+  </div>${tts?`<label for="rt">Velocidad de la voz</label><br><select id="rt" class="inp" style="max-width:200px">${[0.8,0.9,1,1.15,1.3].map(r=>`<option value="${r}" ${r===(P.rate||1)?'selected':''}>${r}×</option>`).join('')}</select><br><label for="vz">Voz</label><br><select id="vz" class="inp" style="max-width:200px">${[['','La de mi cuenta'],['buttery','Cálida'],['airy','Suave'],['glassy','Clara'],['rounded','Redonda'],['nav','Del navegador (argentina si hay)']].map(([v,n])=>`<option value="${v}" ${v===(P.voice||'')?'selected':''}>${n}</option>`).join('')}</select> <button class="chip" id="vzt">Probar</button> <span class="cmeta" id="vzn"></span>`:''}</div>
   <div><label for="sl">Preguntas por simulacro</label><br><select id="sl" class="inp" style="max-width:200px">${[10,20,30,40,50].map(n=>`<option ${n===P.simLen?'selected':''}>${n}</option>`).join('')}</select></div>
   <div><h2>Copia de tu progreso</h2><p class="note">Si iniciaste sesión, el progreso ya se sincroniza solo entre tus dispositivos. Esto sirve para guardar una copia aparte o pasarla a mano.</p><div class="acts"><button class="btn" id="cp">Copiar progreso</button><button class="btn" id="imp">Pegar progreso</button></div><textarea id="pj" placeholder="Pegá acá una copia de tu progreso y tocá «Pegar progreso»" style="margin-top:8px"></textarea><p class="msg" id="pm"></p></div>
   <div><h2>Importar banco de preguntas</h2><p class="note">Suma preguntas o materias nuevas en formato JSON, con el mismo esquema que usa la app (materias, items y teoría). Queda guardado en este navegador.</p><textarea id="bj" placeholder='{"materias":[{"key":"fisiopato","nombre":"Fisiopatología","corto":"Fisiopato","color":"#a8453c"}],"items":[{"id":"FP-1","m":"fisiopato","t":"Tema","k":"mc","q":"…","o":["…","…"],"c":0,"a":"…","w":"…","ex":["P1"]}]}'></textarea><div class="acts"><button class="btn pri" id="ib">Importar</button>${P.custom?'<button class="btn" id="rb">Quitar banco importado</button>':''}</div><p class="msg" id="bm"></p></div>
   <div><h2>Empezar de cero</h2><p class="note">Borra el progreso de ${esc(matOf(P.mat).nombre)} (cajas, aciertos y marcadas). No toca las otras materias.</p><button class="btn" id="rs" style="border-color:var(--ko);color:var(--ko)">Borrar progreso de esta materia</button> <span class="msg" id="rm"></span></div></div>`;
   $('#sl').onchange=e=>{P.simLen=+e.target.value;save()};
   app.querySelector('.chips').onclick=e=>{const b=e.target.closest('[data-opt]');if(!b)return;const k=b.dataset.opt;if(k==='vis')P.vis=!vis();else P[k]=!P[k];save();applyPrefs();viewAjustes()};
-  if($('#rt'))$('#rt').onchange=e=>{P.rate=+e.target.value;save()};
+  if($('#rt'))$('#rt').onchange=e=>{P.rate=+e.target.value;save()};   if($('#vz'))$('#vz').onchange=e=>{P.voice=e.target.value;save()};   if($('#vzt'))$('#vzt').onclick=async()=>{if(P.voice==='nav'&&window.speechSynthesis){const v=navVoice(),u=new SpeechSynthesisUtterance('Hola, así suena esta voz para las explicaciones.');if(v){u.voice=v;u.lang=v.lang}else u.lang='es-AR';u.rate=P.rate||1;speechSynthesis.cancel();speechSynthesis.speak(u);$('#vzn')&&($('#vzn').textContent=v?'Voz: '+v.name+' ('+v.lang+')':'Tu navegador no tiene voces en español; usa la que tenga.');return}try{await tts.speak('Hola, así suena esta voz para las explicaciones.',Object.assign({rate:P.rate||1},P.voice?{voice:P.voice}:{}))}catch(e){}};
   $('#cp').onclick=async()=>{const {custom,...rest}=P;const t=JSON.stringify(rest);$('#pj').value=t;try{await navigator.clipboard.writeText(t);$('#pm').textContent='Copiado al portapapeles.'}catch(e){$('#pm').textContent='Seleccioná el texto de arriba y copialo.'}};
   $('#imp').onclick=()=>{try{merge(JSON.parse($('#pj').value));save();$('#pm').textContent='Progreso combinado con el actual.'}catch(e){$('#pm').textContent='Ese texto no es una copia válida.'}};
   $('#ib').onclick=()=>{try{const b=JSON.parse($('#bj').value);if(!Array.isArray(b.items))throw 0;const c=P.custom||{materias:[],items:[],teoria:{}};for(const m of b.materias||[])if(!mats().some(x=>x.key===m.key))c.materias.push(m);const ids=new Set(c.items.map(q=>q.id));for(const q of b.items)if(q.id&&q.m&&q.q&&!ids.has(q.id))c.items.push(q);for(const[k,v]of Object.entries(b.teoria||{}))c.teoria[k]=(c.teoria[k]||[]).concat(v);P.custom=c;save();load2();$('#bm').textContent=`Listo: ${b.items.length} preguntas procesadas.`}catch(e){$('#bm').textContent='No se pudo leer: revisá que sea JSON con una lista "items".'}};
@@ -641,11 +676,124 @@ function viewAjustes(){
 }
 
 /* ---------- ruteo y teclado ---------- */
+/* ---- Mi carrera, Consultas y Preguntas frecuentes ---- */
+let INFO=null;
+async function loadInfo(){if(INFO)return INFO;try{const r=await fetch('info.json',{cache:'no-cache'});INFO=await r.json()}catch(e){INFO={planes:[],docs:[],cal:[],faq:[]}}return INFO}
+const CST=[['','Pendiente'],['C','Cursando'],['R','Regular (falta el final)'],['A','Aprobada con final'],['P','Promocionada'],['E','Equivalencia']];
+const REGOK=new Set(['R','A','P','E']),APROK=new Set(['A','P','E']);
+function car(){if(!P.carrera)P.carrera={plan:'uk45',m:{},l:0};return P.carrera}
+function carSave(){car().l=Date.now();save()}
+const numList=s=>String(s||'').split(/[,;\s]+/).map(x=>parseFloat(x.replace(',','.'))).filter(x=>!isNaN(x)&&x>=0&&x<=10);
+async function viewCarrera(){
+  app.innerHTML='<p class="loading">Cargando el plan…</p>';const I=await loadInfo();if(location.hash!=='#carrera')return;
+  const C=car();const pl=I.planes.find(p=>p.id===C.plan)||I.planes[0];if(!pl){app.innerHTML='<div class="empty">No se pudo cargar el plan.</div>';return}
+  const M=C.m[pl.id]||(C.m[pl.id]={});const byId=Object.fromEntries(pl.mats.map(x=>[x.id,x]));
+  const st=id=>(M[id]&&M[id].e)||'';
+  const reqNames=x=>x.req.map(r=>byId[r]?byId[r].nombre:r);
+  const canC=x=>x.req.every(r=>REGOK.has(st(r)));
+  const canR=x=>st(x.id)==='R'&&x.req.every(r=>APROK.has(st(r)));
+  const tot=pl.mats.length, apr=pl.mats.filter(x=>APROK.has(st(x.id))), reg=pl.mats.filter(x=>st(x.id)==='R'), cur=pl.mats.filter(x=>st(x.id)==='C');
+  const notas=pl.mats.filter(x=>['A','P'].includes(st(x.id))).map(x=>parseFloat(String(M[x.id].nota||'').replace(',','.'))).filter(n=>!isNaN(n)&&n>=4&&n<=10);
+  const apl=pl.mats.flatMap(x=>numList(M[x.id]?.ap)).filter(n=>n<4);
+  const avg=a=>a.length?(a.reduce((s,n)=>s+n,0)/a.length).toFixed(2).replace('.',','):'—';
+  const pend=pl.mats.filter(x=>!st(x.id));
+  const habC=pend.filter(canC), habR=pl.mats.filter(canR);
+  const chip=x=>`<span class="ccp">${esc(x.nombre)}</span>`;
+  const years=[...new Set(pl.mats.map(x=>x.anio))].sort();
+  const row=x=>{const s=st(x.id),r=M[x.id]||{};const b=s&&s!=='C'?'':canC(x)?'<span class="cb ok">Podés cursarla</span>':`<span class="cb no">Te falta regularizar: ${esc(x.req.filter(q=>!REGOK.has(st(q))).map(q=>byId[q]?.nombre||q).join(', '))}</span>`;
+    const rb=s==='R'?(canR(x)?'<span class="cb ok2">Podés rendir el final</span>':`<span class="cb no">Para el final te falta aprobar: ${esc(x.req.filter(q=>!APROK.has(st(q))).map(q=>byId[q]?.nombre||q).join(', '))}</span>`):'';
+    const hor=x.hor&&Object.keys(x.hor).length?`<div class="cmeta">Horarios de la planilla: ${Object.entries(x.hor).map(([c,l])=>`${c}.º cuat.: ${esc(l.join(', '))}`).join(' · ')}</div>`:'';
+    const mk=x.key&&mats().find(m=>m.key===x.key);
+    return `<div class="crow s${s||'0'}" data-id="${esc(x.id)}"><div class="cname"><b>${esc(x.nombre)}</b>${x.cod?` <span class="cmeta">${esc(x.cod)}</span>`:''}${x.cuat?` <span class="cmeta">· ${x.cuat}.º cuatrimestre</span>`:''}${x.promo?' <span class="cmeta">· promocionable/taller (2023)</span>':''}
+      <div class="cmeta">${x.req.length?'Correlativas: '+esc(reqNames(x).join(', ')):'Sin correlativas'}</div>${hor}<div>${b}${rb}${mk?` <button class="lnk" data-m="${esc(x.key)}">Practicar</button>`:''}</div></div>
+      <div class="cin"><select class="inp cs" aria-label="Estado de ${esc(x.nombre)}">${CST.map(([v,n])=>`<option value="${v}" ${v===s?'selected':''}>${n}</option>`).join('')}</select>
+      ${['A','P'].includes(s)?`<label class="cl">Nota <input class="inp cn" inputmode="decimal" value="${esc(r.nota||'')}" placeholder="4 a 10"></label>`:''}
+      ${['A','P','R'].includes(s)?`<label class="cl">Aplazos <input class="inp ca" value="${esc(r.ap||'')}" placeholder="ej: 2, 3"></label>`:''}</div></div>`};
+  app.innerHTML=`<h1>Mi carrera</h1><p class="lead">Cargá el estado y la nota de cada materia: la app te dice qué podés cursar, qué finales podés rendir, tu promedio y cuánto te falta. Lo que cargás es tuyo: se guarda solo en tu cuenta y en este dispositivo, nadie más lo ve.</p>
+  <div class="cplan"><label for="cpl"><b>Plan</b></label> <select id="cpl" class="inp" style="width:auto;max-width:100%">${I.planes.map(p=>`<option value="${esc(p.id)}" ${p.id===pl.id?'selected':''}>${esc(p.nombre)}</option>`).join('')}</select><p class="cmeta">${esc(pl.nota||'')}</p></div>
+  <div class="stats"><div class="stat"><b>${apr.length}/${tot}</b><span>materias aprobadas</span></div><div class="stat"><b>${Math.round(apr.length/tot*100)} %</b><span>de la carrera</span></div><div class="stat"><b>${tot-apr.length}</b><span>te faltan</span></div><div class="stat"><b>${reg.length}</b><span>regulares, falta el final</span></div><div class="stat"><b>${avg(notas)}</b><span>promedio sin aplazos</span></div><div class="stat"><b>${avg(notas.concat(apl))}</b><span>promedio con aplazos</span></div></div>
+  <div class="cprog">${years.map(y=>{const a=pl.mats.filter(x=>x.anio===y),k=a.filter(x=>APROK.has(st(x.id))).length;return `<div><span>${y}.º año</span><div class="prog"><i style="width:${Math.round(k/a.length*100)}%"></i></div><span>${k}/${a.length}</span></div>`}).join('')}</div>
+  <h2>Podés anotarte a cursar</h2><div class="ccl">${habC.length?habC.map(chip).join(''):'<span class="cmeta">Nada por ahora: cargá tus materias abajo.</span>'}</div>
+  <h2>Podés rendir el final</h2><div class="ccl">${habR.length?habR.map(chip).join(''):'<span class="cmeta">Ninguna todavía (tiene que estar regular y con las correlativas aprobadas).</span>'}</div>
+  ${cur.length?`<h2>Estás cursando</h2><div class="ccl">${cur.map(chip).join('')}</div>`:''}
+  <p class="cmeta">Regla usada (Reglamento de Estudiantes): para <b>cursar</b> alcanza con las correlativas regularizadas; para <b>rendir el final</b> tenés que estar regular y tener las correlativas aprobadas. Confirmá siempre en el sistema de gestión de la facultad.</p>
+  ${years.map(y=>`<h2>${y}.º año</h2><div class="clist">${pl.mats.filter(x=>x.anio===y).map(row).join('')}</div>`).join('')}
+  <p><button class="btn" id="creset" style="color:var(--ko)">Borrar lo cargado en este plan</button></p>`;
+  $('#cpl').onchange=e=>{car().plan=e.target.value;carSave();viewCarrera()};
+  $('#creset').onclick=()=>{if(confirm('¿Borrar todo lo que cargaste en este plan?')){delete car().m[pl.id];carSave();viewCarrera()}};
+  app.querySelectorAll('.crow').forEach(el=>{const id=el.dataset.id;const r=()=>M[id]||(M[id]={});
+    el.querySelector('.cs').onchange=e=>{r().e=e.target.value;if(!r().e)delete M[id];carSave();const y=scrollY;viewCarrera().then(()=>scrollTo(0,y))};
+    const n=el.querySelector('.cn');if(n)n.onchange=e=>{const v=parseFloat(e.target.value.replace(',','.'));r().nota=(!isNaN(v)&&v>=1&&v<=10)?String(v).replace('.',','):'';carSave();const y=scrollY;viewCarrera().then(()=>scrollTo(0,y))};
+    const a=el.querySelector('.ca');if(a)a.onchange=e=>{r().ap=numList(e.target.value).map(String).join(', ');carSave();const y=scrollY;viewCarrera().then(()=>scrollTo(0,y))};
+    const b=el.querySelector('.lnk');if(b)b.onclick=()=>{P.mat=b.dataset.m;save();S=null;location.hash='practicar';route()};
+  });
+}
+async function viewConsultas(){
+  app.innerHTML='<p class="loading">Cargando…</p>';const I=await loadInfo();if(location.hash!=='#consultas')return;
+  const L=(u,t)=>/^https:\/\//.test(u)?`<a class="dl" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:'';
+  const grp=['Documento','Formulario','Tutorial'],nm={Documento:'Documentos y normativa',Formulario:'Formularios',Tutorial:'Tutoriales'};
+  app.innerHTML=`<h1>Consultas generales</h1><p class="lead">Para qué sirve cada documento, formulario y tutorial del portal de la Kennedy, y las fechas clave del año. Al final de cada uno está el enlace para abrirlo o descargarlo.</p>
+  <h2>Calendario académico 2027</h2><p class="cmeta">${esc(I.calnota||'')} ${L(I.calurl,'Descargar el calendario completo ↗')}</p>
+  <div class="cal">${I.cal.map(c=>`<div class="calc"><h3>${esc(c.t)}</h3><dl>${c.i.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>`).join('')}</div>
+  <h2>Buscar</h2><input id="dq" class="inp" placeholder="Ej: analítico, beca, SUMADI, final…" style="max-width:420px">
+  <div id="dlist">${grp.map(g=>`<h2 data-g="${g}">${nm[g]}</h2><div class="docs">${I.docs.filter(d=>d.tipo===g).map(d=>`<div class="doc" data-s="${esc((d.t+' '+d.d).toLowerCase())}"><b>${esc(d.t)}</b><p>${esc(d.d)}</p>${L(d.url,/youtu|vimeo|sharepoint|\.mp4/.test(d.url)?'Ver el video ↗':'Abrir / descargar ↗')}</div>`).join('')}</div>`).join('')}</div>
+  <p class="cmeta">Los archivos son públicos del portal de la Universidad Kennedy (miportal.kennedy.edu.ar). Si un enlace deja de funcionar, buscalo en Mi Portal → Estudiante.</p>`;
+  $('#dq').oninput=e=>{const w=e.target.value.toLowerCase().trim();app.querySelectorAll('.doc').forEach(d=>d.style.display=!w||d.dataset.s.includes(w)?'':'none')};
+}
+async function viewFaq(){
+  app.innerHTML='<p class="loading">Cargando…</p>';const I=await loadInfo();if(location.hash!=='#faq')return;
+  const cats=[...new Set(I.faq.map(f=>f.cat))];
+  app.innerHTML=`<h1>Preguntas frecuentes</h1><p class="lead">Las dudas que más aparecen sobre cursada, regularidad, finales, correlativas y trámites, respondidas a partir del Reglamento de Estudiantes, el calendario y los documentos del portal. Ante cualquier diferencia, vale lo que diga la facultad.</p>
+  <input id="fq" class="inp" placeholder="Buscar: regularidad, recuperatorio, libre…" style="max-width:420px">
+  ${cats.map(c=>`<h2>${esc(c)}</h2>${I.faq.filter(f=>f.cat===c).map(f=>`<details class="faq" data-s="${esc((f.q+' '+f.a).toLowerCase())}"><summary>${esc(f.q)}</summary><p class="serif">${esc(f.a)}</p><p class="cmeta">Fuente: ${esc(f.src)}${/^https:\/\//.test(f.url||'')?` · <a href="${esc(f.url)}" target="_blank" rel="noopener">Ver documento ↗</a>`:''}</p></details>`).join('')}`).join('')}`;
+  $('#fq').oninput=e=>{const w=e.target.value.toLowerCase().trim();app.querySelectorAll('.faq').forEach(d=>{const m=!w||d.dataset.s.includes(w);d.style.display=m?'':'none';if(w&&m)d.open=true})};
+}
+async function viewCursada(){
+  app.innerHTML='<p class="loading">Cargando horarios…</p>';const I=await loadInfo();if(location.hash!=='#cursada')return;
+  const CU=I.cursada;const pl=I.planes.find(p=>p.id==='uk45');if(!CU||!pl){app.innerHTML='<div class="empty">No se pudieron cargar los horarios.</div>';return}
+  const C=car();const K=C.cur||(C.cur={q:'1',f:'pend',s:{'1':{},'2':{}}});K.s=K.s||{'1':{},'2':{}};
+  const q=K.q||'1',sel=K.s[q]||(K.s[q]={});
+  const M=(C.m&&C.m.uk45)||{};const st=id=>(M[id]&&M[id].e)||'';
+  const canC=x=>x.req.every(r=>REGOK.has(st(r)));const hayDatos=Object.keys(M).length>0;
+  const DIAS=['Lun','Mar','Mié','Jue','Vie','Sáb'],TUR=['Mañana','Tarde','Noche'];
+  const coms=x=>(CU.m[x.id]||[]).map((c,i)=>({...c,i})).filter(c=>String(c.c)===q);
+  const lbl=c=>{const d=[...new Set(c.s.map(s=>s[0]))],t=[...new Set(c.s.map(s=>s[1]))];return d.join(' y ')+' · '+t.join('/')+(c.doc?' · '+c.doc:'')+(c.n?' · '+c.n:'')};
+  const filt={todas:x=>true,pend:x=>!APROK.has(st(x.id)),hab:x=>!APROK.has(st(x.id))&&!REGOK.has(st(x.id))&&canC(x)}[K.f||'pend']||(x=>true);
+  const list=pl.mats.filter(filt);const con=list.filter(x=>coms(x).length),sin=list.filter(x=>!coms(x).length);
+  // grilla
+  const G={};const chosen=pl.mats.filter(x=>sel[x.id]!=null&&(CU.m[x.id]||[])[sel[x.id]]);
+  for(const x of chosen){const c=CU.m[x.id][sel[x.id]];for(const[d,t]of c.s){(G[d+'|'+t]=G[d+'|'+t]||[]).push(x)}}
+  const choques=Object.entries(G).filter(([k,v])=>v.length>1);
+  const pis=new Set(choques.flatMap(([k,v])=>v.map(x=>x.id)));
+  const conflictsWith=(x,c)=>c.s.flatMap(([d,t])=>(G[d+'|'+t]||[]).filter(y=>y.id!==x.id)).map(y=>y.nombre);
+  const grid=`<div class="cgw"><table class="cg"><thead><tr><th></th>${DIAS.map(d=>`<th>${d}</th>`).join('')}</tr></thead><tbody>${TUR.map(t=>`<tr><th>${t}</th>${DIAS.map(d=>{const v=G[d+'|'+t]||[];return `<td class="${v.length>1?'pisa':v.length?'oc':''}">${v.map(x=>`<span>${esc(x.nombre)}</span>`).join('')}${v.length>1?'<em>Se pisan</em>':''}</td>`}).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const estN=s=>(CST.find(c=>c[0]===s)||['',''])[1];
+  const row=x=>{const cs=coms(x),s=st(x.id);const ok=canC(x);
+    return `<div class="crow" data-id="${esc(x.id)}"><div class="cname"><b>${esc(x.nombre)}</b> <span class="cmeta">· ${x.anio}.º año${s?' · '+esc(estN(s)):''}</span>
+    ${hayDatos&&!APROK.has(s)&&!REGOK.has(s)&&!ok?'<div><span class="cb no">Todavía no la podés cursar por correlativas</span></div>':''}
+    <div class="ccoms">${cs.map(c=>{const on=sel[x.id]===c.i;const cw=on?[]:conflictsWith(x,c);return `<button class="ccom${on?' on':''}${cw.length?' warn':''}" data-i="${c.i}" title="${cw.length?'Se pisa con: '+esc([...new Set(cw)].join(', ')):''}">${on?'✓ ':''}${esc(lbl(c))}${cw.length?' ⚠':''}</button>`}).join('')}</div></div></div>`};
+  app.innerHTML=`<h1>Armá tu cursada</h1><p class="lead">Elegí el cuatrimestre, tocá la comisión de cada materia que quieras cursar y mirá en la grilla si los días y turnos se pisan.</p>
+  <div class="cbar"><label>Cuatrimestre <select class="inp" id="kq" style="width:auto"><option value="1"${q==='1'?' selected':''}>1.º cuatrimestre</option><option value="2"${q==='2'?' selected':''}>2.º cuatrimestre</option></select></label>
+  <label>Mostrar <select class="inp" id="kf" style="width:auto"><option value="pend"${K.f==='pend'?' selected':''}>Solo las que no aprobé</option><option value="hab"${K.f==='hab'?' selected':''}>Solo las que puedo cursar ahora</option><option value="todas"${K.f==='todas'?' selected':''}>Todas las materias</option></select></label>
+  <button class="btn" id="kclr">Vaciar este cuatrimestre</button></div>
+  <p class="cmeta">«Aprobada» y «puedo cursar» salen de lo que marcaste en <a href="#carrera">Mi carrera</a> (plan de 45 materias). Si no marcaste nada, todas cuentan como pendientes.</p>
+  <h2>Tu semana (${q}.º cuatrimestre)</h2>
+  <div class="csum">${chosen.length?`${chosen.length} materia${chosen.length>1?'s':''} elegida${chosen.length>1?'s':''}. `:'Todavía no elegiste ninguna comisión. '}${choques.length?`<b class="ko">Se pisan:</b> ${choques.map(([k,v])=>`${esc(k.replace('|',' '))}: ${esc(v.map(x=>x.nombre).join(' y '))}`).join(' · ')}`:chosen.length?'<b class="okc">No se pisa ninguna.</b>':''}</div>
+  ${grid}
+  <h2>Materias con horario cargado (${con.length})</h2><div class="clist">${con.map(row).join('')||'<p class="cmeta">No hay materias con horario para este filtro.</p>'}</div>
+  ${sin.length?`<h2>Sin horario cargado este cuatrimestre (${sin.length})</h2><p class="cmeta">${esc(sin.map(x=>x.nombre).join(' · '))}</p>`:''}
+  <p class="cmeta">Fuente: ${esc(CU.fuente)}. La completan los alumnos, así que puede estar incompleta o cambiar; confirmá la oferta en la inscripción. Los turnos son mañana (TM), tarde (TT) y noche (TN). <a href="${esc(CU.url)}" target="_blank" rel="noopener">Ver la planilla ↗</a></p>`;
+  const re=()=>{carSave();const y=scrollY;viewCursada().then(()=>scrollTo(0,y))};
+  $('#kq').onchange=e=>{K.q=e.target.value;re()};$('#kf').onchange=e=>{K.f=e.target.value;re()};
+  $('#kclr').onclick=()=>{K.s[q]={};re()};
+  app.querySelectorAll('.crow').forEach(el=>el.querySelectorAll('.ccom').forEach(b=>b.onclick=()=>{const id=el.dataset.id,i=+b.dataset.i;if(sel[id]===i)delete sel[id];else sel[id]=i;re()}));
+}
+
 function route(){
   const v=(location.hash||'#practicar').slice(1);
   document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-current',t.dataset.v===v?'page':'false'));
   if(v!=='progreso')app.onclick=null;
-  if(v==='plan')viewPlan();else if(v==='teoria')viewTeoria();else if(v==='buscar')viewBuscar();else if(v==='progreso')viewProgreso();else if(v==='ranking')viewRanking();else if(v==='ajustes')viewAjustes();else (S?viewCard():viewSetup());
+  if(v==='carrera')viewCarrera();else if(v==='cursada')viewCursada();else if(v==='consultas')viewConsultas();else if(v==='faq')viewFaq();else if(v==='plan')viewPlan();else if(v==='teoria')viewTeoria();else if(v==='buscar')viewBuscar();else if(v==='progreso')viewProgreso();else if(v==='ranking')viewRanking();else if(v==='ajustes')viewAjustes();else (S?viewCard():viewSetup());
 }
 document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('.tab');if(!b)return;if(b.dataset.v==='practicar'&&location.hash==='#practicar'&&S&&S.i>=S.list.length)S=null;location.hash=b.dataset.v;route()};
 $('#home').onclick=()=>{S=null;location.hash='practicar';route()};
@@ -680,7 +828,7 @@ async function boot(){
   load2();route();
   const use=window.claude?.use;if(!use)return;
   use('sample').then(f=>{if(f){sampleFn=f;if(S?.ans)route()}}).catch(()=>{});
-  use('tts').then(t=>{if(t){tts=t;if(!S||!S.ans)route()}}).catch(()=>{});
+  use('tts').then(t=>{if(t){tts=t;try{t.onLine(({id})=>{if(SAY&&id!=null)SAY.idx=+id});t.onState(({state})=>{ttsState=state})}catch(e){}if(!S||!S.ans)route()}}).catch(()=>{});
   try{
     const [db,user]=await Promise.all([use('db'),use('user')]);if(!db||!user)return;
     const id=await user.id();dbDoc=db.collection('data/users/'+id).doc('progreso');rkDb=db;myId=id;rkUser=user;loadPref();
